@@ -1,0 +1,5 @@
+data/
+tools/
+pdfs/
+.venv/
+batc_train.jsonl
