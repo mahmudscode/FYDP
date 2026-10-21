@@ -3,3 +3,5 @@ tools/
 pdfs/
 .venv/
 batc_train.jsonl
+models/
+logs/
