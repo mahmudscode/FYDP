@@ -1,0 +1,22 @@
+# Python packages for the notebooks. Versions match the environment the notebooks were written against.
+# torch is NOT listed here: it needs a CUDA-specific build, so tools/install_torch.py installs it
+# (setup_windows.bat runs that first, then this file).
+transformers==5.20.2
+peft==0.21.2
+accelerate==1.15.0
+bitsandbytes==0.50.2
+datasets==5.1.0
+huggingface_hub==2.2.0
+hf-xet==1.7.0
+tokenizers==0.23.3
+safetensors==0.8.0
+sentencepiece==0.2.2
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tqdm==4.70.1
+requests==2.34.2
+jupyterlab==4.6.4
+ipykernel==7.4.0
