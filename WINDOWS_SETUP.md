@@ -39,6 +39,7 @@ Double-click **`start_jupyter.bat`** (it also stops the PC from sleeping, and ke
 | 5 | `05_stage1_continued_pretraining` | Starts with `SMOKE_TEST = True` (20 steps). Check peak memory and tokens/s, then set `SMOKE_TEST = False` for the real run. |
 | 6 | `06_stage2_instruction_tuning` | Same: smoke test first. Needs the Stage 1 output. Hand-made pairs go in `data/instruct/pairs_manual.jsonl`. |
 | 7 | `04_evaluation` again | Point it at the trained adapter, compare with step 3. |
+| 8 | `07_generation_eval` | Fixed prompts and blind human rating, once per model state. See README.md. |
 
 Notebooks 05 and 06 choose the micro-batch from the GPU memory (4 on a 16 GB card, 1 on 8 GB); the effective batch size stays the same. If the smoke test reports CUDA out-of-memory, set `MICRO_BS = 2` (and `GRAD_ACCUM = 32 // MICRO_BS`).
 
