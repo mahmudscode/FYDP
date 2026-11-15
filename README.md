@@ -1,6 +1,6 @@
 # FYDP: Bangla academic/technical LLM (Llama-3.1-8B, QLoRA)
 
-**Read this first when you sit down at the RTX 5070 Ti PC.** It says what is already done, what to do, in what order, and what to check at each step. First-time setup (Python, drivers, packages) is in [WINDOWS_SETUP.md](WINDOWS_SETUP.md).
+**Read this first.** The RTX 5070 Ti PC is no longer available, so training runs go to Kaggle: use `notebooks/05k_stage1_kaggle.ipynb` in place of notebook 05 (it has its own setup steps). This file says what is already done, in what order to run the notebooks, and what to check at each step. Where it says "the 5070 Ti PC", read "Kaggle".
 
 Everything is run from notebooks in `notebooks/`. There are no separate scripts to run.
 
@@ -21,9 +21,9 @@ Everything is run from notebooks in `notebooks/`. There are no separate scripts 
 
 Corpus used for training: `data/batc_v5` (200,012 train / 4,226 val chunks). Model: `meta-llama/Llama-3.1-8B` (gated; the Hugging Face account `mahmud1419` has access).
 
-## 2. What to do on the 5070 Ti PC, in order
+## 2. What to do next, in order (written for the 5070 Ti; on Kaggle use notebook 05k)
 
-**Before you start, check the project folder has:** `data/batc_v5/`, `data/benchmarks/`, and `models/tokenizer_ext_llama3.1-8b_8000/` (notebook 05 stops without it). Then run `setup_windows.bat` once and `start_jupyter.bat` each session.
+**Before you start, check the project folder has:** `data/batc_v5/`, `data/benchmarks/`, and `models/tokenizer_ext_llama3.1-8b_8000/` (notebook 05 stops without it). On Kaggle the setup cell in `05k_stage1_kaggle.ipynb` downloads these from your private Hugging Face repo.
 
 1. **`00_environment_check`.** Every line must say OK. Log in to Hugging Face when it asks (read token of the account with Llama access). If PyTorch cannot use the GPU, use the fix cell in that notebook, restart the kernel, run it again.
 2. **`04_evaluation` (baseline), only if the baseline result is missing.** Keep `ADAPTER_DIR = None`, `BENCH = 'somajgyaan'`. It downloads the 16 GB model the first time. It writes `results/baseline_llama3.1-8b.json`. Do this **before** training, otherwise there is no "before" number.
