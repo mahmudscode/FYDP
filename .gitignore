@@ -10,3 +10,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .cache/
+
+# RAG corpus: large generated data (code in rag_corpus/build is kept)
+rag_corpus/raw/
+rag_corpus/passages/
+rag_corpus/build/seen_keys.pkl

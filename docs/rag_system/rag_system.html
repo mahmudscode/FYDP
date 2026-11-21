@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FYDP RAG System</title>
+<style>
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  :root {
+    --ink: #1d232b; --muted: #5b6573; --line: #d5dae1; --soft: #f3f5f8;
+    --accent: #1f5f8b; --accent-soft: #e6f0f7; --good: #2e7d4f; --bad: #b3412f; --warn: #9a6b00;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "Noto Sans", "Noto Sans Bengali", "DejaVu Sans", sans-serif; color: var(--ink);
+         font-size: 10.3pt; line-height: 1.45; margin: 0; background: #fff; }
+  .bn { font-family: "Noto Sans Bengali", "Noto Sans", sans-serif; }
+  h1 { font-size: 21pt; line-height: 1.2; margin: 0 0 4pt; color: var(--accent); }
+  h2 { font-size: 13.5pt; margin: 18pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5px solid var(--accent); break-after: avoid; }
+  h3 { font-size: 11pt; margin: 12pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  .sub { color: var(--muted); font-size: 10pt; margin-bottom: 12pt; }
+  .lead { font-size: 11pt; background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 9pt 12pt; margin: 10pt 0 6pt; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9.4pt; break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 4pt 6pt; vertical-align: top; text-align: left; }
+  th { background: var(--soft); font-weight: 600; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  ul, ol { margin: 0 0 8pt; padding-left: 16pt; }
+  li { margin-bottom: 3pt; }
+  .bad { color: var(--bad); font-weight: 600; }
+  .good { color: var(--good); font-weight: 600; }
+  .note { font-size: 9pt; color: var(--muted); }
+  .box { border: 1px solid var(--line); border-radius: 4px; padding: 8pt 10pt; margin: 8pt 0; break-inside: avoid; background: #fff; }
+  .box.warn { border-color: #e2c87a; background: #fdf8ea; }
+  .cols { display: flex; gap: 10pt; }
+  .cols > div { flex: 1; }
+  .tag { display: inline-block; font-size: 8pt; padding: 0 5pt; border-radius: 3px; background: var(--soft); border: 1px solid var(--line); color: var(--muted); }
+  .tag.new { background: #e7f4ec; border-color: #a9d3b8; color: var(--good); }
+  .tag.old { background: #f1f1f1; }
+  figure { margin: 8pt 0 10pt; break-inside: avoid; }
+  figcaption { font-size: 9pt; color: var(--muted); margin-top: 3pt; }
+  .pb { break-before: page; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.8pt; background: var(--soft); padding: 0 2pt; }
+</style>
+</head>
+<body>
+
+<h1>A Retrieval-Augmented Bangla Academic Assistant</h1>
+<div class="sub">FYDP · RAG system design, the problem it solves, and how the novelty changes · 21 November 2026</div>
+
+<div class="lead">
+The project has shown that fine-tuning can teach the model <b>how</b> to answer in formal Bangla, but cannot teach it <b>what</b> is true.
+The proposed RAG system keeps the fine-tuned model as the writer, and gives it the facts at question time:
+it searches a 4.87-million-passage Bangla corpus (NCTB textbooks, Wikipedia, Wikisource, BATC), passes the best passages to the model,
+and the model answers from them, citing the source. Everything runs locally on a consumer PC.
+</div>
+
+<h2>1. The problem</h2>
+
+<p>The work so far produced three measured results:</p>
+<table>
+  <tr><th>Step</th><th>What was done</th><th>Result</th></tr>
+  <tr><td>Base model</td><td>Llama-3.1-8B, no training</td><td>SOMAJGYAAN MCQ <b>45.6%</b>; bits per character 1.288. Rambles, loops on 18/24 prompts, never stops by itself.</td></tr>
+  <tr><td>Stage 1</td><td>Continued pretraining with 8,000 new Bangla tokens (3 runs)</td><td class="bad">Worse than base: MCQ 39.6% and 33.9% (McNemar p &lt; 0.001); bpc 1.387 and 1.502.</td></tr>
+  <tr><td>Stage 2</td><td>274 hand-written Bangla instruction pairs</td><td><span class="good">Style fixed:</span> stops 24/24, no loops, Latin script 8.7% → 0.3%.<br><span class="bad">Facts not fixed:</span> about 10 of 24 answers good, 5 partial, 9 wrong.</td></tr>
+</table>
+
+<p>Examples of what Stage 2 still gets wrong:</p>
+<ul>
+  <li>Gives Newton's second law as <i>W = Fd</i> (that is work, not force).</li>
+  <li>Says an O(n²) algorithm is faster than an O(log n) one.</li>
+  <li>Defines database normalisation as "converting text to uppercase".</li>
+  <li>Gets basic arithmetic wrong.</li>
+</ul>
+
+<h3>Why fine-tuning cannot fix this</h3>
+<ul>
+  <li><b>An 8B model has limited memory.</b> Facts it saw rarely in pretraining are stored weakly or not at all, especially for Bangla, which was a small share of Llama's training data.</li>
+  <li><b>Teaching a fact needs many examples.</b> Fine-tuning studies report that a model needs roughly 5–10 differently worded examples of the same fact before it reliably learns it. Covering one subject's textbook would need tens of thousands of instruction pairs.</li>
+  <li><b>It can make hallucination worse.</b> Gekhman et al. (2024) showed that fine-tuning a model on facts it did not already know increases confident wrong answers.</li>
+  <li><b>It is frozen.</b> A fine-tuned model cannot be corrected or updated without retraining, and it cannot show where an answer came from.</li>
+</ul>
+<p>So the problem to solve is: <b>give a small, locally run Bangla model reliable access to academic facts, and make its answers checkable.</b></p>
+
+<h2>2. The solution: retrieval-augmented generation (RAG)</h2>
+
+<p>RAG splits the job in two. A <b>search engine</b> finds the passages that contain the answer; the <b>language model</b> reads them and writes the answer.
+The model no longer has to remember the facts, only to read and explain them, which is exactly what Stage 2 taught it to do well.</p>
+
+<div class="box">
+<b>Why the LLM is still needed.</b> The search returns 5–8 raw passages: some OCR-damaged, some only partly relevant, written in different styles (old-style সাধু ভাষা, textbook, Wikipedia).
+The model picks the relevant parts, combines them, answers the actual question in clear formal Bangla, and says "the sources do not cover this" when they don't.
+Search alone gives the student a pile of paragraphs; the model gives an answer.
+</div>
+
+<figure>
+<svg viewBox="0 0 700 330" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans, sans-serif" font-size="11">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6573"/></marker>
+  </defs>
+  <!-- offline lane -->
+  <rect x="5" y="5" width="690" height="110" rx="6" fill="#f3f5f8" stroke="#d5dae1"/>
+  <text x="15" y="22" font-weight="700" fill="#1f5f8b">Built once (offline)</text>
+  <g>
+    <rect x="15" y="35" width="140" height="66" rx="5" fill="#fff" stroke="#9aa5b3"/>
+    <text x="85" y="55" text-anchor="middle" font-weight="600">Sources</text>
+    <text x="85" y="71" text-anchor="middle" font-size="9.5">NCTB books, Wikipedia,</text>
+    <text x="85" y="84" text-anchor="middle" font-size="9.5">Wikisource, BATC</text>
+    <rect x="190" y="35" width="140" height="66" rx="5" fill="#fff" stroke="#9aa5b3"/>
+    <text x="260" y="55" text-anchor="middle" font-weight="600">Clean + split</text>
+    <text x="260" y="71" text-anchor="middle" font-size="9.5">~450-char passages,</text>
+    <text x="260" y="84" text-anchor="middle" font-size="9.5">dedup, OCR score</text>
+    <rect x="365" y="35" width="150" height="66" rx="5" fill="#fff" stroke="#9aa5b3"/>
+    <text x="440" y="55" text-anchor="middle" font-weight="600">Two indexes</text>
+    <text x="440" y="71" text-anchor="middle" font-size="9.5">meaning: bge-m3 + FAISS</text>
+    <text x="440" y="84" text-anchor="middle" font-size="9.5">words: Bangla BM25</text>
+    <rect x="550" y="35" width="135" height="66" rx="5" fill="#e7f4ec" stroke="#2e7d4f"/>
+    <text x="617" y="55" text-anchor="middle" font-weight="600">Done</text>
+    <text x="617" y="71" text-anchor="middle" font-size="9.5">corpus: 4.87M passages</text>
+    <text x="617" y="84" text-anchor="middle" font-size="9.5">indexes: next step</text>
+    <line x1="155" y1="68" x2="188" y2="68" stroke="#5b6573" marker-end="url(#a)"/>
+    <line x1="330" y1="68" x2="363" y2="68" stroke="#5b6573" marker-end="url(#a)"/>
+    <line x1="515" y1="68" x2="548" y2="68" stroke="#5b6573" marker-end="url(#a)"/>
+  </g>
+  <!-- online lane -->
+  <rect x="5" y="130" width="690" height="195" rx="6" fill="#fff" stroke="#d5dae1"/>
+  <text x="15" y="147" font-weight="700" fill="#1f5f8b">For every question (online)</text>
+  <rect x="15" y="160" width="120" height="70" rx="5" fill="#fff" stroke="#9aa5b3"/>
+  <text x="75" y="182" text-anchor="middle" font-weight="600">Question</text>
+  <text x="75" y="198" text-anchor="middle" font-size="9.5">Bangla, or mixed</text>
+  <text x="75" y="211" text-anchor="middle" font-size="9.5">with English terms</text>
+  <rect x="160" y="160" width="130" height="70" rx="5" fill="#e6f0f7" stroke="#1f5f8b"/>
+  <text x="225" y="182" text-anchor="middle" font-weight="600">1. Prepare query</text>
+  <text x="225" y="198" text-anchor="middle" font-size="9.5">strip Bangla suffixes,</text>
+  <text x="225" y="211" text-anchor="middle" font-size="9.5">add EN↔BN terms</text>
+  <rect x="315" y="160" width="120" height="70" rx="5" fill="#e6f0f7" stroke="#1f5f8b"/>
+  <text x="375" y="182" text-anchor="middle" font-weight="600">2. Search</text>
+  <text x="375" y="198" text-anchor="middle" font-size="9.5">BM25 + vectors,</text>
+  <text x="375" y="211" text-anchor="middle" font-size="9.5">top 50 merged</text>
+  <rect x="460" y="160" width="105" height="70" rx="5" fill="#e6f0f7" stroke="#1f5f8b"/>
+  <text x="512" y="182" text-anchor="middle" font-weight="600">3. Rerank</text>
+  <text x="512" y="198" text-anchor="middle" font-size="9.5">cross-encoder,</text>
+  <text x="512" y="211" text-anchor="middle" font-size="9.5">source priority</text>
+  <rect x="590" y="160" width="95" height="70" rx="5" fill="#e6f0f7" stroke="#1f5f8b"/>
+  <text x="637" y="182" text-anchor="middle" font-weight="600">4. Top 5</text>
+  <text x="637" y="198" text-anchor="middle" font-size="9.5">passages +</text>
+  <text x="637" y="211" text-anchor="middle" font-size="9.5">titles/links</text>
+  <line x1="135" y1="195" x2="158" y2="195" stroke="#5b6573" marker-end="url(#a)"/>
+  <line x1="290" y1="195" x2="313" y2="195" stroke="#5b6573" marker-end="url(#a)"/>
+  <line x1="435" y1="195" x2="458" y2="195" stroke="#5b6573" marker-end="url(#a)"/>
+  <line x1="565" y1="195" x2="588" y2="195" stroke="#5b6573" marker-end="url(#a)"/>
+  <rect x="330" y="252" width="200" height="62" rx="5" fill="#fff4e0" stroke="#9a6b00"/>
+  <text x="430" y="272" text-anchor="middle" font-weight="600">5. Stage 2 model (LM Studio)</text>
+  <text x="430" y="288" text-anchor="middle" font-size="9.5">"answer only from these passages,</text>
+  <text x="430" y="301" text-anchor="middle" font-size="9.5">cite them, or say it is not covered"</text>
+  <path d="M637,230 L637,283 L532,283" fill="none" stroke="#5b6573" marker-end="url(#a)"/>
+  <rect x="80" y="252" width="200" height="62" rx="5" fill="#e7f4ec" stroke="#2e7d4f"/>
+  <text x="180" y="272" text-anchor="middle" font-weight="600">Answer</text>
+  <text x="180" y="288" text-anchor="middle" font-size="9.5">formal Bangla, with</text>
+  <text x="180" y="301" text-anchor="middle" font-size="9.5">[1] [2] source citations</text>
+  <line x1="330" y1="283" x2="282" y2="283" stroke="#5b6573" marker-end="url(#a)"/>
+</svg>
+<figcaption>Figure 1. The RAG pipeline. Blue boxes are the retrieval steps where the Bangla-specific work (and most of the new novelty) sits.</figcaption>
+</figure>
+
+<h3>Step by step</h3>
+<ol>
+  <li><b>Prepare the query.</b> Bangla attaches case endings and particles to words (<span class="bn">ত্বরণের, বলকে, সূত্রটি, মুক্তিযুদ্ধে</span>), so the plain word form in the question often differs from the one in the textbook.
+      The query is reduced to word stems (<span class="bn">ত্বরণ, বল, সূত্র, মুক্তিযুদ্ধ</span>). English terms that students mix in ("Newton's second law", "normalization") are expanded with their Bangla equivalents
+      (<span class="bn">নিউটনের গতির দ্বিতীয় সূত্র</span>) from a term list, so textbook passages written fully in Bangla are found.</li>
+  <li><b>Search two ways.</b> <i>Keyword search</i> (BM25 on the stems) finds exact terms, names and dates. <i>Meaning search</i> (the multilingual bge-m3 embedding model with a FAISS index) finds passages that say the same thing in different words, and works across Bangla and English.
+      The top 50 from each are merged.</li>
+  <li><b>Rerank.</b> A cross-encoder (bge-reranker-v2-m3) reads the question together with each candidate and scores how well the passage answers it.
+      When scores are close, textbooks rank above Wikipedia, and Wikipedia above web text; OCR-damaged passages (low <code>ocr_quality</code>) are demoted.</li>
+  <li><b>Build the prompt.</b> The 5 best passages, with their titles, go into the prompt with the instruction: answer only from these, cite them by number, and say so if they do not contain the answer.</li>
+  <li><b>Generate.</b> The Stage 2 model (4.9 GB GGUF in LM Studio, through its local OpenAI-compatible server) writes the answer. The user sees the answer and the sources it came from.</li>
+</ol>
+
+<h3>The corpus (built, 21 Nov 2026)</h3>
+<table>
+  <tr><th>Source</th><th class="n">Passages</th><th class="n">Characters</th><th>Content</th></tr>
+  <tr><td>BATC v5 (project corpus)</td><td class="n">2,143,906</td><td class="n">829M</td><td>Journals, textbooks, Wikipedia, Wikibooks, news, filtered web</td></tr>
+  <tr><td>Bangla Wikipedia (Nov 2026, new articles only)</td><td class="n">258,598</td><td class="n">96M</td><td>43,841 articles not in BATC</td></tr>
+  <tr><td>Bangla Wikibooks (new)</td><td class="n">16,439</td><td class="n">6M</td><td>Books not in BATC</td></tr>
+  <tr><td>Bangla Wikisource, proofread</td><td class="n">313,560</td><td class="n">119M</td><td>Histories, literature, an encyclopedia</td></tr>
+  <tr><td>NCTB textbooks (TigerLLM, 163 books)</td><td class="n">192,148</td><td class="n">77M</td><td>Classes 6–12, MIT licence</td></tr>
+  <tr><td>NCTB textbooks (archive.org, 253 scans)</td><td class="n">162,323</td><td class="n">65M</td><td>OCR text, with quality score</td></tr>
+  <tr><td>Wikisource, not proofread</td><td class="n">1,784,553</td><td class="n">695M</td><td>Raw OCR; excluded by default</td></tr>
+  <tr><th>Total</th><th class="n">4,871,527</th><th class="n">1.89B</th><th>Default search set: 3,067,128 passages, 1.19B characters</th></tr>
+</table>
+<p class="note">Every passage has an id, source type, title and link (for citations). Exact duplicates were removed across all files and near-duplicates among textbooks (39,237 removed).
+The corpus contains the facts the model got wrong, for example 78 passages on the acceleration formula, 22 on the Mujibnagar government's date and 90 on the 11 sectors of the Liberation War.</p>
+
+<h3>Runs on the hardware we have</h3>
+<table>
+  <tr><th>Part</th><th>Where it runs</th><th>Cost</th></tr>
+  <tr><td>Embedding the 3.07M passages (once)</td><td>RTX 4060, LM Studio closed</td><td>About 9–13 hours, one night</td></tr>
+  <tr><td>Vector index</td><td>RAM / disk, compressed (FAISS IVF-PQ or 8-bit)</td><td>About 0.5–3 GB instead of 12.6 GB uncompressed</td></tr>
+  <tr><td>Query: embed + BM25 + rerank</td><td>CPU</td><td>A few seconds; leaves the GPU to the model</td></tr>
+  <tr><td>Answer generation</td><td>LM Studio: GPU (≈49 tok/s) or CPU-only laptop</td><td>Same GGUF file as now</td></tr>
+</table>
+<p>No Kaggle and no new training are needed to build or run the RAG system.</p>
+
+<h2>3. What problem each part solves</h2>
+<table>
+  <tr><th style="width:34%">Problem now</th><th>How the RAG system handles it</th></tr>
+  <tr><td>Wrong facts (about 9 of 24 answers)</td><td>The answer is written from retrieved textbook passages, not from the model's memory.</td></tr>
+  <tr><td>Confident hallucination</td><td>The model is instructed to answer only from sources and to say when they do not cover the question; this "abstention" is measured.</td></tr>
+  <tr><td>Answers cannot be checked</td><td>Every answer cites the passage titles and links it used.</td></tr>
+  <tr><td>Knowledge frozen at training time</td><td>Adding a new textbook means adding passages to the index: minutes, no retraining.</td></tr>
+  <tr><td>Bangla word endings break keyword search</td><td>Stemming the query and passages before BM25.</td></tr>
+  <tr><td>Students mix English terms into Bangla questions</td><td>English–Bangla term expansion, plus a multilingual embedding model.</td></tr>
+  <tr><td>Only 17M characters of real academic text in training</td><td>The search can reach 1.19B characters, including about 400 NCTB textbook files.</td></tr>
+</table>
+<p class="note">RAG does not fix arithmetic: retrieving a formula does not make the model calculate correctly. That limitation is reported, not hidden; a calculator tool is possible future work.</p>
+
+<h2>4. Novelty: old compared with new</h2>
+
+<h3>Old novelty (before the RAG pivot)</h3>
+<p>A controlled study of adapting an 8B model to Bangla academic writing on free hardware. Four findings:</p>
+<ol>
+  <li><b>Tokenizer extension hurts at 8B</b> although it cuts term fragmentation by 71% (MCQ 45.6% → 39.6% / 33.9%).</li>
+  <li><b>A tokenizer-fair evaluation protocol</b> (bits per character on identical text, paired tests).</li>
+  <li><b>A small instruction set teaches register, not knowledge</b> (274 pairs: style fixed, about a third of facts still wrong).</li>
+  <li><b>BATC</b>, a tiered Bangla academic and technical corpus.</li>
+</ol>
+<p>Its weakness: two of the four findings are <i>negative</i> results, and the project ends with a model that writes well but is still wrong a third of the time.
+It explains a problem but does not solve it, which is why the supervisor asked for more.</p>
+
+<h3>New novelty (with RAG)</h3>
+<ol>
+  <li><b>Bangla-aware hybrid retrieval for academic questions.</b> Keyword search with Bangla suffix stripping, combined with multilingual vector search and a reranker, with each part measured on its own (ablation). Most RAG work is in English; Bangla's attached word endings are the specific problem addressed here.</li>
+  <li><b>English–Bangla academic term expansion</b> for code-mixed questions, which is how Bangladeshi students actually ask about science and technology. Measured by retrieval recall with and without it.</li>
+  <li><b>Fine-tuning versus retrieval for Bangla facts: a controlled comparison.</b> On the same model and the same questions, compare (a) facts taught by fine-tuning (a fact-teaching Stage 2 built from NCTB textbooks) with (b) facts supplied by retrieval, and (c) both. This turns the old negative finding 3 into one side of a direct experiment.</li>
+  <li><b>A Bangla academic retrieval corpus and test set.</b> 4.87M passages with source, licence notes and an OCR quality score per passage, plus a question set where each question is linked to the textbook passage that answers it (for measuring retrieval, not just final answers).</li>
+  <li><b>Source-aware ranking for noisy Bangla data:</b> ranking textbooks above web text and demoting OCR-damaged passages, measured as an ablation.</li>
+  <li><b>Fully local and verifiable:</b> the whole system runs on a consumer PC, or CPU-only, with cited answers. Useful where internet access or paid APIs are not available.</li>
+</ol>
+
+<h3>Side by side</h3>
+<table>
+  <tr><th style="width:20%">Aspect</th><th style="width:40%"><span class="tag old">Old</span></th><th><span class="tag new">New (with RAG)</span></th></tr>
+  <tr><td>Main question</td><td>What helps when adapting an 8B model to Bangla academic writing?</td><td>How can a small, local model give <b>correct, checkable</b> Bangla academic answers?</td></tr>
+  <tr><td>Kind of contribution</td><td>Analysis; mostly negative results</td><td>A working system plus measured comparisons; the old findings become the motivation</td></tr>
+  <tr><td>Factual accuracy</td><td>Not solved (about 9/24 wrong)</td><td>Targeted directly, and measured</td></tr>
+  <tr><td>Bangla-specific technique</td><td>Tokenizer extension (did not help)</td><td>Suffix-stripped keyword search, EN↔BN term expansion, source priority</td></tr>
+  <tr><td>Knowledge source</td><td>Model weights only</td><td>4.87M-passage corpus, updatable without training</td></tr>
+  <tr><td>Data contribution</td><td>BATC training corpus</td><td>BATC plus a retrieval corpus with provenance and OCR scores, plus a retrieval test set</td></tr>
+  <tr><td>Trust</td><td>No sources shown</td><td>Citations and "not covered" answers</td></tr>
+  <tr><td>Compute</td><td>Needs Kaggle GPU time</td><td>Built and run locally; no further training required</td></tr>
+  <tr><td>Practical use</td><td>A model that writes well</td><td>A usable study assistant over the NCTB curriculum</td></tr>
+</table>
+<p>The old work is not thrown away: findings 1–3 explain <i>why</i> retrieval is needed, the evaluation protocol is reused, and BATC is part of the search corpus.</p>
+
+<div class="box">
+<b>Proposed title.</b> <i>Retrieval-Augmented Generation for Bangla Academic Question Answering with a Locally Run 8B Model.</i><br>
+<span class="note">Alternative: "When Fine-Tuning Is Not Enough: Retrieval-Augmented Bangla Academic Question Answering". To be agreed with the supervisor.</span>
+</div>
+
+<h2>5. How it will be evaluated</h2>
+<p>Five systems answer the same questions:</p>
+<table>
+  <tr><th>System</th><th>Model</th><th>Retrieval</th><th>Tests</th></tr>
+  <tr><td>A</td><td>Base Llama-3.1-8B</td><td>No</td><td>Starting point</td></tr>
+  <tr><td>B</td><td>Stage 2 (current)</td><td>No</td><td>What fine-tuning alone gives</td></tr>
+  <tr><td>C</td><td>Base</td><td>Yes</td><td>What retrieval alone gives</td></tr>
+  <tr><td>D</td><td>Stage 2</td><td>Yes</td><td><b>The proposed system</b></td></tr>
+  <tr><td>E</td><td>Fact-teaching Stage 2</td><td>No / Yes</td><td>Fine-tuning facts vs retrieving them</td></tr>
+</table>
+<table>
+  <tr><th>Measure</th><th>On what</th></tr>
+  <tr><td>Answer accuracy</td><td>SOMAJGYAAN MCQ (1,050 questions, base 45.6%), plus a new set of about 200 NCTB science and history questions</td></tr>
+  <tr><td>Retrieval quality: Recall@5, MRR</td><td>The NCTB question set, each question linked to its answering passage</td></tr>
+  <tr><td>Citation correctness</td><td>Does the cited passage actually support the answer?</td></tr>
+  <tr><td>Correct abstention</td><td>Questions the corpus cannot answer; does the model say so?</td></tr>
+  <tr><td>Ablations</td><td>BM25 only / vectors only / hybrid; with and without suffix stripping, term expansion, reranker, source priority; with and without Wikisource</td></tr>
+  <tr><td>Speed</td><td>Seconds per answer on the RTX 4060 PC and on a CPU-only laptop</td></tr>
+</table>
+<p>Paired significance tests (McNemar, bootstrap) are used as in the earlier work, and the earlier blind human rating by two raters is extended to system D.</p>
+
+<div class="box warn">
+<b>Honest status.</b> The corpus is built; the search index and the RAG results are <b>not measured yet</b>. Expected gains (higher accuracy on factual questions, fewer hallucinations) are hypotheses until the evaluation above is run.
+SOMAJGYAAN tests cultural and social knowledge, so the corpus's Wikipedia and Wikisource parts matter there; the NCTB set tests the science side.
+</div>
+
+<h2>6. Plan</h2>
+<table>
+  <tr><th>Step</th><th>Work</th><th>Status</th></tr>
+  <tr><td>1</td><td>Build the RAG corpus (4.87M passages)</td><td class="good">Done</td></tr>
+  <tr><td>2</td><td>Embed the default set, build FAISS + Bangla BM25 indexes (notebook <code>13_rag_local</code>)</td><td>Next; one night on the RTX 4060</td></tr>
+  <tr><td>3</td><td>Connect to the Stage 2 model in LM Studio; simple chat app with citations</td><td>After step 2</td></tr>
+  <tr><td>4</td><td>Write the ~200-question NCTB test set with answering passages; EN↔BN term list</td><td>Can run in parallel</td></tr>
+  <tr><td>5</td><td>Run systems A–D, ablations, speed tests</td><td>After 2–4</td></tr>
+  <tr><td>6</td><td>Fact-teaching Stage 2 (small ~4k-pair test first) for system E</td><td>Optional; needs Kaggle</td></tr>
+  <tr><td>7</td><td>Blind human rating; write-up</td><td>Last</td></tr>
+</table>
+
+</body>
+</html>

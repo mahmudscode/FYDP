@@ -1,0 +1,91 @@
+{
+ "files": {
+  "batc_v5.jsonl": {
+   "passages": 2143906,
+   "chars": 829408885,
+   "mb": 2703,
+   "by_kind": {
+    "wikipedia": 1438590,
+    "wikibooks": 106667,
+    "textbook": 42922,
+    "journal": 6240,
+    "news": 72388,
+    "web": 355249,
+    "web_translated": 121850
+   }
+  },
+  "bnwiki_fresh.jsonl": {
+   "passages": 258598,
+   "chars": 96293063,
+   "mb": 321,
+   "by_kind": {
+    "wikipedia": 258598
+   }
+  },
+  "bnwikibooks_fresh.jsonl": {
+   "passages": 16439,
+   "chars": 6380971,
+   "mb": 23,
+   "by_kind": {
+    "wikibooks": 16439
+   }
+  },
+  "bnwikisource_fresh.jsonl": {
+   "passages": 313560,
+   "chars": 119064439,
+   "mb": 491,
+   "by_kind": {
+    "wikisource": 313560
+   }
+  },
+  "bnwikisource_unproofread.jsonl": {
+   "passages": 1784553,
+   "chars": 694630492,
+   "mb": 2771,
+   "by_kind": {
+    "wikisource_unproofread": 1784553
+   }
+  },
+  "nctb_archive.jsonl": {
+   "passages": 162323,
+   "chars": 65356739,
+   "mb": 198,
+   "by_kind": {
+    "textbook": 162323
+   }
+  },
+  "nctb_tigerllm.jsonl": {
+   "passages": 192148,
+   "chars": 77443167,
+   "mb": 251,
+   "by_kind": {
+    "textbook": 192148
+   }
+  }
+ },
+ "by_kind": {
+  "wikisource_unproofread": 1784553,
+  "wikipedia": 1697188,
+  "textbook": 397393,
+  "web": 355249,
+  "wikisource": 313560,
+  "wikibooks": 123106,
+  "web_translated": 121850,
+  "news": 72388,
+  "journal": 6240
+ },
+ "by_kind_chars": {
+  "wikisource_unproofread": 694630492,
+  "wikipedia": 652905062,
+  "textbook": 159945956,
+  "web": 138158852,
+  "wikisource": 119064439,
+  "wikibooks": 47842221,
+  "web_translated": 45743774,
+  "news": 27822140,
+  "journal": 2464820
+ },
+ "total_passages": 4871527,
+ "total_chars": 1888577756,
+ "bad_or_duplicate_id_lines": 0
+}
