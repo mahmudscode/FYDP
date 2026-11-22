@@ -1,0 +1,66 @@
+# Master Configuration for Rag_llm
+
+project:
+  name: "Rag_llm"
+  version: "1.0.0"
+  description: "Retrieval-Augmented Generation for Bangla Academic QA"
+  language: "bn"
+
+corpus:
+  base_dir: "/home/rashedul/project/FYDP/rag_corpus/passages"
+  default_files:
+    - "batc_v5.jsonl"
+    - "bnwiki_fresh.jsonl"
+    - "bnwikibooks_fresh.jsonl"
+    - "nctb_tigerllm.jsonl"
+    - "nctb_archive.jsonl"
+    - "bnwikisource_fresh.jsonl"
+  min_ocr_quality: 0.80
+  source_priority_weights:
+    textbook: 1.20
+    journal: 1.15
+    wikipedia: 1.00
+    wikibooks: 1.00
+    wikisource: 0.90
+    news: 0.85
+    web: 0.70
+
+retrieval:
+  bm25:
+    k1: 1.5
+    b: 0.75
+    top_k: 50
+    index_path: "Rag_llm/indices/bm25_index"
+  dense:
+    model_name: "BAAI/bge-m3"
+    dimension: 1024
+    max_length: 512
+    device: "cuda" # or "cpu"
+    batch_size: 64
+    index_type: "IVF1024,PQ32"
+    index_path: "Rag_llm/indices/faiss_bge_m3.index"
+    top_k: 50
+  hybrid:
+    rrf_k: 60
+    top_candidates: 50
+  reranker:
+    model_name: "BAAI/bge-reranker-v2-m3"
+    top_k: 5
+    batch_size: 16
+    device: "cuda"
+
+generator:
+  lm_studio:
+    base_url: "http://localhost:1234/v1"
+    model_name: "fydp-stage2-bn"
+    timeout: 60
+  parameters:
+    temperature: 0.2
+    top_p: 0.9
+    max_tokens: 1400
+    repetition_penalty: 1.1
+
+evaluation:
+  benchmark_dir: "Rag_llm/benchmarks"
+  facts_test_path: "/home/rashedul/project/FYDP/data/instruct/facts_test.csv"
+  results_output_dir: "/home/rashedul/project/FYDP/results/rag_llm"
