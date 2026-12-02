@@ -1,0 +1,395 @@
+{
+ "files": {
+  "nctb_archive.jsonl": {
+   "lines": 162323,
+   "pair_mentions": 1588
+  },
+  "nctb_tigerllm.jsonl": {
+   "lines": 192148,
+   "pair_mentions": 3737
+  }
+ },
+ "english_terms": 2084,
+ "pairs": 3014,
+ "english_terms_with_labelled_or_title_pair": 10,
+ "coverage": {
+  "photosynthesis": {
+   "exact": [
+    [
+     "হওয়ার এ প্রক্রিয়াকে সালোকসংশ্লেষণ",
+     2,
+     0,
+     0
+    ],
+    [
+     "উদ্ভিদ সালোকসংশ্লেষণ",
+     2,
+     0,
+     0
+    ],
+    [
+     "সালোকসংশ্লেষণ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "chlorophyll": {
+   "exact": [
+    [
+     "এই আবদ্ধ সৌরশক্তি ক্লোরোফিল",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "hypotenuse": {
+   "exact": [
+    [
+     "অতিভুজ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "battle of plassey": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "plassey": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "queue": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "stack": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "foreign key": {
+   "exact": [
+    [
+     "ফরেন কী",
+     1,
+     0,
+     0
+    ],
+    [
+     "ও বিদেশী কী",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "primary key": {
+   "exact": [
+    [
+     "টেবিলের মধ্যে সাধারণ কী",
+     2,
+     0,
+     0
+    ],
+    [
+     "প্রাইমারি কী",
+     2,
+     0,
+     0
+    ],
+    [
+     "৮৭০৮১৪৫ একটি ইউনিক আইডেন্টিফায়ার",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "relational database": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "database": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "neural network": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "probability": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "acid": {
+   "exact": [
+    [
+     "এসিড",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "acid rain",
+    "fatty acid",
+    "abscisic acid"
+   ]
+  },
+  "base": {
+   "exact": [
+    [
+     "কে বলা হয় ভিত্তি",
+     2,
+     0,
+     0
+    ],
+    [
+     "ক্ষার",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "balance of acid-base",
+    "base and alkali"
+   ]
+  },
+  "neutral": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "ionic bond": {
+   "exact": null,
+   "longer_terms": [
+    "ionic bond or electrovalent bond"
+   ]
+  },
+  "covalent bond": {
+   "exact": [
+    [
+     "সমযোজী বন্ধন",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "resistance": {
+   "exact": [
+    [
+     "রোধ",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "equivalent resistance"
+   ]
+  },
+  "acceleration": {
+   "exact": [
+    [
+     "ত্বরণ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "binary search": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "state language": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "language movement": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "algorithm": {
+   "exact": null,
+   "longer_terms": [
+    "division algorithm"
+   ]
+  },
+  "blockchain": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "thermodynamics": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "momentum": {
+   "exact": [
+    [
+     "ভরবেগ",
+     5,
+     0,
+     0
+    ],
+    [
+     "গতিশক্তি",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "velocity": {
+   "exact": [
+    [
+     "বেগ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "wave velocity",
+    "speed and velocity"
+   ]
+  },
+  "force": {
+   "exact": [
+    [
+     "বল",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "electromagnetic force",
+    "strong nuclear force",
+    "gravitational force"
+   ]
+  },
+  "electron": {
+   "exact": null,
+   "longer_terms": [
+    "electron transport chain",
+    "electron transport 59561",
+    "electron microscope"
+   ]
+  },
+  "proton": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "atom": {
+   "exact": null,
+   "longer_terms": [
+    "donor atom"
+   ]
+  },
+  "molecule": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "derivative": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "integral": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "triangle": {
+   "exact": [
+    [
+     "ত্ৰিভুজ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "pascal's triangle",
+    "scalene triangle",
+    "triangle inequality"
+   ]
+  },
+  "circle": {
+   "exact": [
+    [
+     "বৃত্ত",
+     2,
+     0,
+     0
+    ],
+    [
+     "অধ্যায় ৮ বৃত্ত",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "prime number": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "operating system": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "computer network": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "machine learning": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "artificial intelligence": {
+   "exact": [
+    [
+     "অর্থ হলো কৃত্রিম বুদ্ধিমত্তা",
+     4,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "cryptography": {
+   "exact": null,
+   "longer_terms": [
+    "asymmetric key cryptography",
+    "symmetric key cryptography"
+   ]
+  },
+  "internet": {
+   "exact": null,
+   "longer_terms": [
+    "internet of things"
+   ]
+  },
+  "ph": {
+   "exact": null,
+   "longer_terms": [
+    "the conception of ph",
+    "ph paper"
+   ]
+  }
+ }
+}

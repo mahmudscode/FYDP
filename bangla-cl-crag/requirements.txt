@@ -1,0 +1,16 @@
+# Core (lite mode and the unit tests need only the standard library plus pytest)
+pytest>=8
+
+# API / UI
+fastapi
+uvicorn
+
+# Full system (Phases 2 to 6)
+torch
+transformers==5.20.2
+sentencepiece
+numpy
+qdrant-client      # Phase 2: check the installed version against crag/stores.py before use
+
+# optional: the query agent (crag/agent.py, CRAG_AGENT=1)
+anthropic

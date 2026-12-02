@@ -1,76 +1,136 @@
-# FYDP: Bangla academic/technical LLM (Llama-3.1-8B, QLoRA)
+# FYDP: Bangla academic and technical writing assistant
 
-**Read this first.** The RTX 5070 Ti PC is no longer available, so training runs go to Kaggle: use `notebooks/05k_stage1_kaggle.ipynb` in place of notebook 05 (it has its own setup steps). This file says what is already done, in what order to run the notebooks, and what to check at each step. Where it says "the 5070 Ti PC", read "Kaggle".
+Final-year design project (Daffodil International University). The project builds a system that writes formal Bangla for academic and technical topics (computer science, physics, chemistry, mathematics, research methods) without inventing facts.
 
-Everything is run from notebooks in `notebooks/`. There are no separate scripts to run.
+It has two parts:
 
-## 1. Where things stand
+1. **A fine-tuned writer.** `Qwen/Qwen3-8B-Base` is trained in two stages with QLoRA: Stage 1 continues pre-training on a Bangla corpus (BATC), Stage 2 instruction-tunes it. Training runs on Kaggle GPUs.
+2. **Bangla CL-CRAG, a retrieval system around the writer.** The model never supplies facts. Facts come from a 3-million-passage Bangla corpus (plus a key-free Wikipedia lookup), every sentence is checked against the retrieved evidence, and when evidence is missing the system says so.
 
-| Step | Notebook | Status |
-|---|---|---|
-| Environment check | `00_environment_check` | Run on every new PC |
-| Corpus audit | `01_corpus_audit` | Done (optional) |
-| Decontamination | `02_decontamination` | **Done.** 248 chunks flagged (about 0.12%), 184 of 4,235 SOMAJGYAAN questions (4.3%) have a matching 6-word phrase in the corpus. **Left in the data on purpose** (`WRITE_CLEAN = False`). BnMMLU was **not** checked (gated). Report this overlap in the write-up. Evidence: `data/decontam/flagged.csv` |
-| Tokenizer extension | `03_tokenizer_extension` | **Done.** `N_NEW = 8000`, saved in `models/tokenizer_ext_llama3.1-8b_8000/` (136,256 tokens). Technical-term fragmentation 10.57 to 3.05 sub-tokens per term on held-out text, round-trip failures 0.0%. Llama-3.1-8B has separate input and output embeddings (`tied = False`) |
-| Baseline evaluation | `04_evaluation` | **Check:** if `results/baseline_llama3.1-8b.json` does not exist, run it first (see step 2 below) |
-| Stage 1 training | `05_stage1_continued_pretraining` | Not run yet. Written and checked for syntax only |
-| Stage 2 training | `06_stage2_instruction_tuning` | Not run yet |
-| Generation quality | `07_generation_eval` | Written and tested on fake data only. 24 fixed prompts, automatic checks (repetition etc.), blind rating sheet and rubric. **Review the prompts and the rubric before the first real run** |
-| Final evaluation | `04_evaluation` again | After training |
-| Corpus rebuild | `10_corpus_pipeline` | Not needed. Only for rebuilding the corpus |
+Current results, open problems and the to-do list are in [docs/STATUS.md](docs/STATUS.md).
 
-Corpus used for training: `data/batc_v5` (200,012 train / 4,226 val chunks). Model: `meta-llama/Llama-3.1-8B` (gated; the Hugging Face account `mahmud1419` has access).
+## Where the files live
 
-## 2. What to do next, in order (written for the 5070 Ti; on Kaggle use notebook 05k)
-
-**Before you start, check the project folder has:** `data/batc_v5/`, `data/benchmarks/`, and `models/tokenizer_ext_llama3.1-8b_8000/` (notebook 05 stops without it). On Kaggle the setup cell in `05k_stage1_kaggle.ipynb` downloads these from your private Hugging Face repo.
-
-1. **`00_environment_check`.** Every line must say OK. Log in to Hugging Face when it asks (read token of the account with Llama access). If PyTorch cannot use the GPU, use the fix cell in that notebook, restart the kernel, run it again.
-2. **`04_evaluation` (baseline), only if the baseline result is missing.** Keep `ADAPTER_DIR = None`, `BENCH = 'somajgyaan'`. It downloads the 16 GB model the first time. It writes `results/baseline_llama3.1-8b.json`. Do this **before** training, otherwise there is no "before" number.
-3. **`05` smoke test.** Leave `SMOKE_TEST = True` and run all cells (20 steps). It picks the micro-batch from the GPU memory (4 on 16 GB). Read the last lines it prints:
-   - `peak GPU memory`: must stay well under 16 GB. If you see a CUDA out-of-memory error, set `MICRO_BS = 2` and `GRAD_ACCUM = 32 // MICRO_BS`, restart the kernel, run again.
-   - `tokens/s` and `20M tokens would take ~X h`: decide from this whether the 20M-token default (`TARGET_TOKENS`) fits the time you have.
-   - The loss in the logs should go down, not stay flat or show `nan`.
-   - The three sample sentences at the end are only a sanity check after 20 steps. Gibberish is expected here.
-4. **`05` real run.** Set `SMOKE_TEST = False`, restart the kernel, run all cells. This is the long run. Checkpoints are saved every 100 steps in `models/stage1_llama3.1-8b/ckpt`. If it is interrupted, restart the kernel and run all cells again; it resumes from the last checkpoint. Do not let the PC sleep or restart. The result is `models/stage1_llama3.1-8b/final` (adapter plus tokenizer).
-5. **Before `06`, make the instruction data (optional but strongly advised).** Without it, `06` uses only 3,000 template pairs (a title and the first paragraph of a Wikipedia article), which teach the model to restate article openings. Add hand-written pairs to `data/instruct/pairs_manual.jsonl`, one JSON object per line: `{"instruction": "...", "input": "", "output": "..."}`. Hand-check a sample.
-6. **`06` smoke test, then real run.** Same pattern: `SMOKE_TEST = True` first (10 steps), then `False`. Needs the Stage 1 output. Result: `models/stage2_llama3.1-8b/final`.
-7. **Ablations (needed for the report).** Notebook 05 has two switches: `EXTEND_TOKENIZER = False` (plain base tokenizer, same amount of text) and `SHARE = {'core': 0.75, 'general': 0.25}` (no `web_tech`). Each gets its own folder (`_noext`, `_noweb`). Keep `TARGET_TOKENS`, `SEED` and `MAX_LEN` identical to the main run. These are two more full runs, so if time is short use a smaller `TARGET_TOKENS`, but the **same** value for all three runs.
-8. **`04_evaluation` on the trained model.** Set `ADAPTER_DIR = ROOT / 'models' / 'stage1_llama3.1-8b' / 'final'` (or the stage 2 path) and change `RUN_NAME` (for example `stage1_llama3.1-8b`) so it does not overwrite the baseline. The last cell lists all runs side by side: accuracy and bits per character. Compare with the baseline.
-9. **`07_generation_eval` for every model state** (base, Stage 1, Stage 2, each ablation). Change `RUN_NAME` and `ADAPTER_DIR` each time; it never overwrites a finished run. Then set `RUNS` and `BUILD_SHEET = True` to make the blind sheet, give a copy to at least **two raters** (`results/rating_sheet_<name>.csv`), and run the last cell. The rubric is inside the notebook. Technical Consistency = the `terminology` score.
-
-## 3. How to read the results
-
-- **Bits per character** is the fair comparison between the base and the extended tokenizer. Lower after training means the model fits Bangla academic text better.
-- **Accuracy** is on SOMAJGYAAN (social studies, so it is not a STEM test). Look at the `+/-` figure; small differences inside it mean nothing. Remember the 4.3% overlap noted above.
-- **Generation quality** (notebook 07) is the measure closest to the project goal. Look first at `distinct_4gram` (low means looping) and how many answers stopped by themselves.
-- Do not claim the model beats GPT-4o or TigerLLM. The honest claim is improvement over its own base on these measures.
-- If accuracy or bits per character gets **worse** after Stage 1, stop and send the numbers to Claude before running Stage 2.
-
-## 4. When you are done
-
-1. Copy back to the HDD: `models/` (adapters and tokenizer), `results/`, and any notebook outputs you want to keep.
-2. Do not copy `.hf_cache/` (16 GB) unless you want it.
-3. **Log out of Hugging Face on the friend's PC.** In a notebook: `from huggingface_hub import logout; logout()`. Revoke the token at huggingface.co/settings/tokens if you will not use it again.
-4. Send the printed outputs (smoke test numbers, final loss, `results/*.json`) to Claude to check.
-
-## 5. Known gaps (not done)
-
-- `web_tech` (34,959 docs) is noisy; only a 12-document spot check was done.
-- Only 164 journal/textbook records (about 17M characters) are real academic text. More is needed.
-- BnMMLU contamination and evaluation need gated access (https://huggingface.co/datasets/samanjoy2/BnMMLU).
-- Instruction data does not exist yet apart from the templates. **Still to do by hand: 200 to 500 pairs** in `data/instruct/pairs_manual.jsonl`. Do not copy the notebook 07 prompts into it.
-- Raters for notebook 07 must be found, and the 24 prompts reviewed.
-- The Stage 1 recipe has never been run end to end, so treat the smoke test as the real test of the code.
-
-## 6. Where things are
-
-| What | Path |
+| Place | What is in it |
 |---|---|
-| Training data | `data/batc_v5/train.jsonl`, `val.jsonl` |
-| Data cards | `data/README.md`, `data/batc_v5/README.md` |
-| Benchmarks | `data/benchmarks/` |
-| Extended tokenizer | `models/tokenizer_ext_llama3.1-8b_8000/` |
-| Stage 1 / Stage 2 outputs | `models/stage1_llama3.1-8b/final`, `models/stage2_llama3.1-8b/final` |
-| Evaluation results | `results/*.json`, `results/generations_*.json`, `results/rating_sheet*.csv` |
-| Pipeline and to-do list | `docs/PIPELINE.md` |
+| **GitHub** (this repo, private) | All code, notebooks, docs, the report, small result files |
+| **Hugging Face** dataset repo `mahmud1419/fydp-large-files` (private) | Everything too large for GitHub: datasets, the RAG corpus and index, the model files (about 25 GB) |
+
+The Hugging Face repo mirrors the folder layout of this repo. Downloading it into the cloned folder puts every large file where the code expects it. The setup script below does both steps for you.
+
+## Quick start (any computer)
+
+Needs: Git, Python 3.11 or newer, and about 25 GB of free disk (about 12 GB for the app only). Because both repos are private, you will be asked to log in to GitHub, and to paste a Hugging Face token (create one at https://huggingface.co/settings/tokens, role *read*).
+
+**Linux / macOS**
+
+```bash
+git clone --branch rag-system https://github.com/mahmudscode/FYDP.git
+cd FYDP
+./setup.sh          # everything (about 25 GB)
+./setup.sh app      # or: only what the RAG app needs (about 12 GB)
+```
+
+On macOS you can also double-click `setup.command` (first time: right-click, then Open).
+
+**Windows** (Command Prompt)
+
+```bat
+git clone --branch rag-system https://github.com/mahmudscode/FYDP.git
+cd FYDP
+setup.bat
+setup.bat app
+```
+
+Already have only the script? Put `setup.sh` (or `setup.bat`) in an empty folder and run it. It clones the repo first, then does the rest.
+
+What the script does: clones the repo (if needed), creates `.venv`, installs the Python packages, downloads the large files from Hugging Face into the right folders, and creates `bangla-cl-crag/.env` from the example.
+
+## Run the RAG app
+
+1. **Install LM Studio** (https://lmstudio.ai) and make sure its command line tool `lms` works.
+2. **Load the writer model** (a 5 GB Q4_K_M file that setup downloaded to `models/fydp-stage2-qwen3-gguf/`):
+
+   ```bash
+   lms import -L --user-repo mahmud1419/fydp-stage2-qwen3 models/fydp-stage2-qwen3-gguf/qwen3-8b-fydp-v6-Q4_K_M.gguf
+   lms load fydp-stage2-qwen3 --identifier fydp-stage2-qwen3 --context-length 4096 --gpu max -y
+   lms server start --port 1234
+   ```
+3. **Optional API keys.** Edit `bangla-cl-crag/.env` and fill `GEMINI_API_KEY` and/or `GROQ_API_KEY` to enable the backend model that picks and checks quotes (free tiers). Without keys the app still runs in its offline mode. Never commit `.env`.
+4. **Start the app:**
+
+   ```bash
+   ./run_app.sh        # Linux / macOS
+   run_app.bat         # Windows
+   ```
+
+5. Open http://127.0.0.1:5000 (set `PORT=5001` first if 5000 is busy; on macOS AirPlay uses 5000).
+6. Check it: `curl http://127.0.0.1:5000/api/health`
+
+Run the unit tests (no models or network needed):
+
+```bash
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+cd bangla-cl-crag && python -m pytest -q
+```
+
+## Run the notebooks
+
+```bash
+source .venv/bin/activate
+pip install torch                # pick the CUDA build for your GPU: https://pytorch.org/get-started/locally/
+jupyter lab notebooks/
+```
+
+Kaggle notebooks (`*k_*`, `*q_*`) are meant to run on Kaggle with Internet on and `HF_TOKEN` in Kaggle Secrets. Order and what to check at each step: [docs/TRAINING_GUIDE.md](docs/TRAINING_GUIDE.md).
+
+## How to navigate the project
+
+```
+FYDP/
+├── README.md              this file
+├── setup.sh / setup.bat / setup.command    one-command setup (code + large files)
+├── run_app.sh / run_app.bat                start the RAG web app
+├── requirements.txt       packages for the notebooks (install torch separately)
+├── scripts/
+│   └── hf_assets.py       upload / download the large files to / from Hugging Face
+├── bangla-cl-crag/        the RAG system (the main deliverable)
+│   ├── crag/              the pipeline: router, retriever, grader, writer client, verifier
+│   ├── app.py, web/       FastAPI backend and the web page
+│   ├── kb/, data/         verified knowledge base and its sources
+│   ├── rag_corpus/        corpus build scripts; passages/ and index/ come from Hugging Face
+│   ├── evaluation/, reports/, scripts/   evaluation sets, measured results, helper scripts
+│   ├── tests/             228 unit tests
+│   ├── docs/              architecture, verification, evaluation, deployment
+│   └── mac_bundle/        extra notes for a MacBook launcher
+├── notebooks/             training and evaluation, in numbered order
+│   ├── 00-04              environment check, corpus audit, decontamination, tokenizer, baseline eval
+│   ├── 05q, 06q           Stage 1 and Stage 2 training (Qwen3, Kaggle)
+│   ├── 07, 08k, 11q, 12   generation eval, evaluation, rating analysis
+│   └── 13q                merge the adapter and make the GGUF file
+├── tools/                 scripts that build the BATC corpus and the technical-text classifier
+├── data/                  datasets (from Hugging Face): BATC v5, instruction pairs, benchmarks
+├── models/                model files (from Hugging Face): GGUF writer, bge reranker
+├── results/               evaluation outputs and rating sheets
+├── docs/                  STATUS.md, PIPELINE.md, TRAINING_GUIDE.md, CONTRIBUTIONS.md
+└── report/                the final report (docx and pdf) and the scripts that build it
+```
+
+Start reading here: [docs/STATUS.md](docs/STATUS.md) (what is done), then [bangla-cl-crag/README.md](bangla-cl-crag/README.md) (how the RAG system works), then [bangla-cl-crag/docs/ARCHITECTURE.md](bangla-cl-crag/docs/ARCHITECTURE.md).
+
+## For the project owner: update the large files
+
+After adding or changing anything big (data, models, corpus), upload it again. The upload resumes if it is interrupted.
+
+```bash
+source .venv/bin/activate
+python scripts/hf_assets.py upload      # asks for a write token the first time
+```
+
+Code changes go to GitHub with the usual `git add`, `git commit`, `git push`.
+
+## Notes
+
+- `.env` holds API keys and is never committed. `bangla-cl-crag/.env.example` shows the variables.
+- The earlier Llama-3.1 training notebooks were removed from the tree; they remain in the git history (commit `4d7c8a2`). Their recorded results are still under `results/`.
+- Do not claim the model beats larger models. The honest claim is improvement over its own base on the measures in `docs/STATUS.md`.

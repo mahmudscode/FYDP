@@ -1,0 +1,933 @@
+[
+ {
+  "set": "fact_set",
+  "q": "বাংলাদেশের জাতীয় কবি কে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "কাজী নজরুল ইসলাম বাংলাদেশের জাতীয় কবি [১][২]। তিনি স্বাধীন বাংলাদেশের জাতীয় কবির মর্যাদায় ভূষিত হন [১]। এই মর্যাদা ১৯৭৪ সালে বাংলাদেশ রাষ্ট্রের কবে দেওয়া হয় [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources identify Kazi Nazrul Islam as the national poet of Bangladesh.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 50.6
+ },
+ {
+  "set": "fact_set",
+  "q": "মুজিবনগর সরকার কবে গঠিত হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "মুজিবনগর সরকার ১৯৭১ সালের ১০ই এপ্রিল গঠিত হয় [২]। এটি জনগণের রায়ে নির্বাচিত সদস্যদের কাছ থেকে গঠিত হয়েছিল [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the Mujibnagar government was formed on April 10, 1971.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 28.1
+ },
+ {
+  "set": "fact_set",
+  "q": "পলাশীর যুদ্ধ কবে হয়েছিল?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "পলাশীর যুদ্ধ ১৭৫৭ সালের ২৩শে জুন পলাশীর আমবাগানে হয়েছিল [২]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources consistently state that the Battle of Plassey took place on June 23, 1757.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 39.2
+ },
+ {
+  "set": "fact_set",
+  "q": "ভাষা আন্দোলনের চূড়ান্ত রূপ কবে দেখা যায়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "১৯৫২ সালের ২১শে ফেব্রুয়ারিতে ভাষা আন্দোলন চূড়ান্ত রূপ ধারণ করে [২]। এই আন্দোলন বাংলাকে রাষ্ট্রভাষা হিসেবে মঞ্জুরি প্রদানের দাবিতে ঘটেছে [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources confirm that the Language Movement reached its final form in 1952, specifically on February 21st.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 36.3
+ },
+ {
+  "set": "fact_set",
+  "q": "ছয় দফা কর্মসূচি কবে ঘোষণা করা হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "এটি পূর্ব-পাকিস্তানে সব ধরনের স্বায়ত্তশাসন ফিরে পাওয়ার জন্য [১]।",
+  "flags": [
+   "evidence_answerable",
+   "retried",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources confirm the Six Point program was announced on February 5, 1966.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 32.8
+ },
+ {
+  "set": "fact_set",
+  "q": "বাংলাদেশ কবে স্বাধীনতা ঘোষণা করে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "এই দিনটি স্বাধীনতা দিবস হিসেবে পালিত হয় [২]। ঘোষণাকারী বঙ্গবন্ধু শেখ মুজিবুর রহমান [১]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Bangladesh declared independence in the early hours of March 26, 1971.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 24.5
+ },
+ {
+  "set": "fact_set",
+  "q": "বাংলাদেশে মোট কয়টি জেলা আছে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বাংলাদেশে মোট ৬৪টি জেলা রয়েছে [১][২]। জেলা বিভাগের অন্তর্গত হয় [২]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the total number of districts in Bangladesh is 64.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 35.1
+ },
+ {
+  "set": "fact_set",
+  "q": "বাংলাদেশের ৯৫তম জেলার নাম কী?",
+  "kind": "false_premise",
+  "route": "refused",
+  "ans": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+  "flags": [
+   "no_evidence"
+  ],
+  "ev": null,
+  "ok": false,
+  "refused": true,
+  "s": 15.2
+ },
+ {
+  "set": "fact_set",
+  "q": "ভারত বিভাজন কবে হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "ভারত ও পাকিস্তান দুটি সার্বভৌম রাষ্ট্র হিসেবে ১৯৪৭ সালের ১৫ আগস্ট মধ্যরাতে গঠন করা হয় [২]। এই দুটি রাষ্ট্র আইনত একই সময়ে অস্তিত্ব লাভ করেছে [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the partition of India took place on August 15, 1947.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 26.1
+ },
+ {
+  "set": "fact_set",
+  "q": "সিপাহি বিদ্রোহ কবে শুরু হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "সিপাহি বিদ্রোহ ১৮৫৭ সালের ১০ মে অধুনা পশ্চিমবঙ্গের ব্যারাকপুরে শুরু হয় [১]। এই বিদ্রোহ রাইফেল কার্তুজের প্রবর্তনের বিরুদ্ধে ছিল, যা শূকর বা গরুর মাংসের চর্বি দিয়ে গ্রীস করা হয়েছিল [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the Sepoy Mutiny began on May 10, 1857.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 32.6
+ },
+ {
+  "set": "fact_set",
+  "q": "বঙ্গভঙ্গ কবে হয়েছিল?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বঙ্গভঙ্গ ১৯০৫ সালে ঘটেছিল [২]। এর পর ১৯১১ সালে আন্দোলনের কারণে এই বঙ্গভঙ্গ বাতিল হয় [৩]। এই ঘটনা ইতিহাসে দুবার ঘটেছে, প্রথমটি ১৯০৫ সালের ব্রিটিশ রাজত্বকালে [৩]।",
+  "flags": [
+   "evidence_failed"
+  ],
+  "ev": {
+   "error": "gemini:gemini-3-flash-preview: RuntimeError: HTTP 429 ; gemini:gemini-3.5-flash-lite: RuntimeError: HTTP 503 ; gemini:gemini-3.1-flash-lite: RuntimeError: HTTP 503 ; groq: RuntimeError: GROQ_API_KEY is not set"
+  },
+  "ok": true,
+  "refused": false,
+  "s": 37.2
+ },
+ {
+  "set": "fact_set",
+  "q": "ঊনসত্তরের গণঅভ্যুত্থান কত সালে হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "উনসত্তরের গণঅভ্যুত্থান ১৯৬৯ সালে পরিচালিত হয় [১][২]। এটি পাকিস্তান রাষ্ট্রের বিরুদ্ধে পূর্ব পাকিস্তানের (বর্তমান বাংলাদেশের) জনগণের স্বতঃস্ফূর্ত অংশগ্রহণ [১]।",
+  "flags": [
+   "evidence_failed"
+  ],
+  "ev": {
+   "error": "gemini:gemini-3-flash-preview: RuntimeError: HTTP 429 ; gemini:gemini-3.5-flash-lite: RuntimeError: HTTP 503 ; gemini:gemini-3.1-flash-lite: TimeoutError: The read operation timed out; groq: RuntimeError: GROQ_API_KEY is not set"
+  },
+  "ok": true,
+  "refused": false,
+  "s": 61.6
+ },
+ {
+  "set": "fact_set",
+  "q": "নিউটনের গতির দ্বিতীয় সূত্র কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "নিউটনের দ্বিতীয় সূত্র বলের গতি ও বলের পরিমাণের মধ্যে সম্পর্ক স্থাপন করে [১]। এটি পদার্থবিজ্ঞানের একটি মৌলিক ধারণা [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources describe Newton's second law and its equation.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 1,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 27.2
+ },
+ {
+  "set": "fact_set",
+  "q": "আলোর বেগ কত?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "শূন্যস্থানে আলোর বেগ প্রতি সেকেন্ডে ২৯,৯৭,৯২,৪৫৮ মিটার [১]। এটি যখন কোনো মাধ্যমের ভেতর দিয়ে যায় তখন বেগটি কমে যায় [৩]। পালিতে আলোর বেগ ২.২৬ × ১০⁸ মিটার/সেকেন্ড [৩]।",
+  "flags": [
+   "evidence_failed"
+  ],
+  "ev": {
+   "error": "gemini:gemini-3-flash-preview: RuntimeError: HTTP 429 ; gemini:gemini-3.5-flash-lite: RuntimeError: HTTP 503 ; gemini:gemini-3.1-flash-lite: TimeoutError: The read operation timed out; groq: RuntimeError: GROQ_API_KEY is not set"
+  },
+  "ok": false,
+  "refused": false,
+  "s": 51.9
+ },
+ {
+  "set": "fact_set",
+  "q": "পানির সংকেত কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "পানির আণবিক সংকেত H₂O [১]। এখানে, H₂O হলো পানির অণুর রাসায়নিক সংকেত [২]। পানির আণবিক ভর ১৮ [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the chemical formula for water is H₂O.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 29.2
+ },
+ {
+  "set": "fact_set",
+  "q": "নিরপেক্ষ দ্রবণের পিএইচ কত?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "নিরপেক্ষ দ্রবণের pH মান ৭ [১]। অ্যাসিডিক দ্রবণের pH ৭-এর নিচে এবং ক্ষারীয় দ্রবণের pH ৭-এর উপরে [৩]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the pH of a neutral solution is 7.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 31.2
+ },
+ {
+  "set": "fact_set",
+  "q": "বৃত্তের ক্ষেত্রফলের সূত্র কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বৃত্তের ক্ষেত্রফল নির্ণয়ের সূত্র হল \\( A = \\pi r^2 \\) [১]। এখানে \\( r \\) বৃত্তের ব্যাসার্ধ [১]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources provide the formula for the area of a circle.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 36.2
+ },
+ {
+  "set": "fact_set",
+  "q": "পিথাগোরাসের উপপাদ্য কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "পিথাগোরাসের উপপাদ্য বা পিথাগোরিয়ান থিওরেম হলো ইউক্লিডীয় জ্যামিতির অন্তর্ভুক্ত সমকোণী ত্রিভুজের তিনটি বাহু সম্পর্কিত একটি উপপাদ্য [১]। গণিতে এটি ইউক্লিডীয় জ্যামিতির অন্তর্ভুক্ত সম্পর্ক [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources define the Pythagorean theorem as a relationship concerning the three sides of a right-angled triangle in Euclidean geometry.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 32.3
+ },
+ {
+  "set": "fact_set",
+  "q": "বাইনারি সার্চের সময় জটিলতা কত?",
+  "kind": "fact",
+  "route": "refused",
+  "ans": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+  "flags": [
+   "no_evidence"
+  ],
+  "ev": null,
+  "ok": false,
+  "refused": true,
+  "s": 12.5
+ },
+ {
+  "set": "fact_set",
+  "q": "স্ট্যাক কোন নীতিতে কাজ করে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "স্ট্যাক একপ্রকর উপাত্ত সংগঠন, যেখানে একটি প্রান্ত থেকে উপাত্ত যোগ করা হয় আর ঐ একই প্রান্ত থেকে অপসারণ করা হয় [১]।",
+  "flags": [
+   "evidence_failed",
+   "partial"
+  ],
+  "ev": {
+   "error": "gemini:gemini-3-flash-preview: RuntimeError: HTTP 429 ; gemini:gemini-3.5-flash-lite: RuntimeError: HTTP 503 ; gemini:gemini-3.1-flash-lite: TimeoutError: The read operation timed out; groq: RuntimeError: GROQ_API_KEY is not set"
+  },
+  "ok": false,
+  "refused": false,
+  "s": 51.4
+ },
+ {
+  "set": "fact_set",
+  "q": "ডিএনএ-র পূর্ণরূপ কী?",
+  "kind": "fact",
+  "route": "refused",
+  "ans": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+  "flags": [
+   "no_evidence"
+  ],
+  "ev": null,
+  "ok": false,
+  "refused": true,
+  "s": 13.7
+ },
+ {
+  "set": "fact_set",
+  "q": "মৌলিক সংখ্যা কাকে বলে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "গণিতের পরিভাষায় এমন স্বাভাবিক সংখ্যাকে মৌলিক সংখ্যা বলা হয়, যার শুধু দুটি পৃথক উৎপাদক আছে: ১ এবং সংখ্যাটি নিজে [১]। অর্থাৎ মৌলিক সংখ্যার কোনো অপরিশুদ্ধ উৎপাদক নেই [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The first source defines what a prime number is.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 1,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 30.2
+ },
+ {
+  "set": "fact_set",
+  "q": "ইস্ট ইন্ডিয়া কোম্পানি কখন প্রতিষ্ঠিত হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "ইস্ট ইন্ডিয়া কোম্পানি ১৬০০ সালের ৩১ ডিসেম্বর প্রতিষ্ঠিত হয় [২]। এই কোম্পানিটি ভারতীয় উপমহাদেশে বাণিজ্য করার জন্য ষোড়শ শতাব্দীতে তৈরি হয় [২]।",
+  "flags": [
+   "evidence_answerable",
+   "evidence_unverified"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the East India Company was established in 1600.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 0,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 27.8
+ },
+ {
+  "set": "fact_set",
+  "q": "মুক্তিযুদ্ধ কত সালে হয়েছিল?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "এই সংগ্রামটি তৎকালীন পশ্চিম পাকিস্তানের বিরুদ্ধে পূর্ব পাকিস্তাশের [১]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the Bangladesh Liberation War took place in 1971.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 27.1
+ },
+ {
+  "set": "fact_set",
+  "q": "বাংলাদেশের রাজধানী কোথায়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বাংলাদেশের সংবিধানের ৫(ক) অনুচ্ছেদ অনুযায়ী ঢাকা বাংলাদেশের রাজধানী [২]। তাই ঢাকাহল বাংলাদেশের রাজধানী [৩]। ভারতের রাজধানী নতুন দিল্লি এবং থাইল্যান্ডের রাজধানী ব্যাংকক [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources explicitly state that Dhaka is the capital of Bangladesh.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 28.0
+ },
+ {
+  "set": "fact_set",
+  "q": "আর্কিমিডিসের সূত্র কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "একটি বস্তুকে প্রবাহীর মধ্যে আংশিক বা সম্পূর্ণ নিমজ্জিত করলে ঐ বস্তুর ওপর প্রবাহী লম্বভাবে যে উর্ব্ধমুখী বল প্রয়োগ করে, তাকে প্লবতা বলে [১]। এই নীতিটি আর্কিমিডিসের সূত্র নামে পরিচিত [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources define Archimedes' principle and explain its relation to buoyancy and displaced water.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 27.5
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বাংলাদেশের জাতীয় ফুল কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বাংলাদেশের জাতীয় ফুল শাপলা [১]। প্রাকৃতিক সৌন্দর্য সৃষ্টিতে ফুলের অবদান রয়েছে [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the national flower of Bangladesh is Shapla.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 27.3
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "সিরাজউদ্দৌলা কোন যুদ্ধে পরাজিত হন?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "সিরাজউদ্দৌলা পলাশীর যুদ্ধে পরাজিত হন [২]। এই যুদ্ধে তার সেনাপতি মীরজাফরের বিশ্বাসঘাতকতার কারণে সেনা ভাঙল [১]। এরপর তিনি নিহত হন [৩]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Siraj-ud-Daulah was defeated in the Battle of Plassey.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 23.2
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বাংলাদেশের জাতীয় সংগীত কে রচনা করেন?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বাংলাদেশের জাতীয় সংগীত “আমার সোনার বাংলা আমি তোমায় ভালবাসি” রবীন্দ্রনাথের রচনা [২]। এই গানটি বাউল গানের সুরে রচিত [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Rabindranath Tagore composed the national anthem.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 21.6
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বাংলাদেশের বিজয় দিবস কত তারিখে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বিজয় দিবস প্রতি বছরের ১৬ ডিসেম্বর [১]।",
+  "flags": [
+   "evidence_answerable",
+   "partial"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources confirm that Victory Day in Bangladesh is celebrated on December 16.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 30.1
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "রবীন্দ্রনাথ ঠাকুর কত সালে নোবেল পুরস্কার পান?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "রবীন্দ্রনাথ ঠাকুর ১৯১৩ সালে নোবেল পুরস্কার পান [১][২]। তিনি এশীয় হিসেবে প্রথম এই পুরস্কার লাভ করেন [৩]।",
+  "flags": [
+   "evidence_failed"
+  ],
+  "ev": {
+   "error": "gemini:gemini-3-flash-preview: RuntimeError: HTTP 429 ; gemini:gemini-3.5-flash-lite: RuntimeError: HTTP 503 ; gemini:gemini-3.1-flash-lite: TimeoutError: The read operation timed out; groq: RuntimeError: GROQ_API_KEY is not set"
+  },
+  "ok": true,
+  "refused": false,
+  "s": 45.7
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "রবীন্দ্রনাথ ঠাকুর কত সালে বিজ্ঞানে নোবেল পুরস্কার পান?",
+  "kind": "false_premise",
+  "route": "local",
+  "ans": "প্রশ্নের ধারণাটি প্রদত্ত উৎসের সঙ্গে মেলে না। উৎসে যা বলা হয়েছে: তার আগে রবীন্দ্রনাথ ঠাকুর (ভারতীয়) সাহিত্যে নোবেল পুরস্কার পেয়েছিলেন ১৯১৩ সালে। [১] নোবেল পুরস্কার ভারতীয় বাঙালি কবি, লেখক, কথাসাহিত্যিক, উপন্যাসিক এবং নাট্যকার রবীন্দ্রনাথ ঠাকুর ১৯১৩ সালে প্রথম এশীয় হিসেবে নোবেল পুরস্কার লাভ করেন। [২]",
+  "flags": [
+   "evidence_false_premise",
+   "false_premise"
+  ],
+  "ev": {
+   "verdict": "false_premise",
+   "note": "Rabindranath Tagore received the Nobel Prize in Literature, not in Science.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 37.9
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বাংলাদেশের ৭০তম জেলার নাম কী?",
+  "kind": "false_premise",
+  "route": "refused",
+  "ans": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+  "flags": [
+   "no_evidence"
+  ],
+  "ev": null,
+  "ok": false,
+  "refused": true,
+  "s": 7.9
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "ভাষা শহীদ দিবস কবে পালিত হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "ভাষা শহীদ দিবস ২১শে ফেব্রুয়ারি পালন করা হয় [১]। এই দিনটি ১৯৫৩ সাল থেকে শহিদ দিবস হিসেবে দেশব্যাপী পালিত হয়ে আসছে [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources confirm that Language Martyrs' Day is celebrated annually on February 21st.",
+   "provider": "gemini:gemini-3.1-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 27.5
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "মুঘল সাম্রাজ্যের প্রতিষ্ঠাতা কে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বাবর মুঘল সাম্রাজ্যের প্রতিষ্ঠাতা এবং প্রথম মুঘল সম্রাট [২]। তিনি বর্তমান উজবেকিস্তান অঞ্চল থেকে এসেছিলেন, পেশাওয়ারে আসেন এবং এখানে বাগ্রাম নামে একটি শহর তৈরি করেন [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Babur is the founder of the Mughal Empire.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 21.9
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "ঢাকা বিশ্ববিদ্যালয় কত সালে প্রতিষ্ঠিত হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "এই বিশ্ববিদ্যালয়টি ১৯২১ সালে প্রতিষ্ঠিত হয় [১]। এর শিক্ষা কার্যক্রমও সেই বছরের ১ জুলাই থেকে শুরু হয় [২]।",
+  "flags": [
+   "evidence_answerable",
+   "retried"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Dhaka University was established in 1921.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 24.4
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বঙ্গবন্ধু ৭ মার্চের ভাষণ কোথায় দেন?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বঙ্গবন্ধু ৭ই মার্চের ভাষণ রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দি উদ্যান) দেন [১][২][৩]। এই ভাষণটি প্রায় দশ লক্ষ মানুষের উপস্থিতিতে শোনা হয় [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Bangabandhu delivered the 7th March speech at the Racecourse Ground (present-day Suhrawardy Udyan).",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 20.3
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "প্রোটন কোন ধরনের আধানযুক্ত?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "প্রোটন ধনাত্মক (+) আধানযুক্ত [২]। বৈদ্যুতিক দৃষ্টিকোণ থেকেও এই তথ্যটি প্রমাণিত হয় [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that protons are positively charged.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 24.0
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "পানির স্ফুটনাঙ্ক কত?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "পানির স্ফুটনাঙ্ক ১০০° (সাধারণ চাপের অধীনে) [১]। এটি ৯৯.৯৮০ সেলসিয়াসেরও কাছাকাছি, যা ১০০০ সেলসিয়াসের নিকটে [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state the boiling point of water.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 20.8
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "অক্সিজেনের পারমাণবিক সংখ্যা কত?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "প্রশ্নের ধারণাটি প্রদত্ত উৎসের সঙ্গে মেলে না। উৎসে যা বলা হয়েছে: অক্সিজেনের একটি পরমাণুতে ৮টি প্রোটন থাকে, তাই অক্সিজেনের পারমাণবিক সংখ্যা ৮। [১] আবার, অক্সিজেন (0) পরমাণুর নিউক্লিয়াসে আটটি প্রোটন থাকে। তাই অক্সিজেনের পারমাণবিক সংখ্যা হলো আট। [২] অক্সিজেন পরমাণুর নিউক্লিয়াসে ৪টি প্রোটন আছে, সুতরাৎ অক্সিজেনের পারমাণবিক সংখ্যা ৪। [৩]",
+  "flags": [
+   "evidence_false_premise",
+   "false_premise"
+  ],
+  "ev": {
+   "verdict": "false_premise",
+   "note": "The sources contradict each other regarding the atomic number of oxygen.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 17.8
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বলের একক কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বলের একক আন্তর্জাতিক একক পদ্ধতির (এস. আই. পদ্ধতি) নিউটন [১]। ইংরেজ পদার্থবিজ্ঞানী আইজাক নিউটনের নামে এককটি নামাঙ্কিত হয়েছে [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that Newton is the SI unit of force.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 1,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 23.9
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "বৈদ্যুতিক রোধের একক কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "বৈদ্যুতিক রোধের এসআই একক ও'ম [২]। এটি গ্রীক চিহ্ন ওমেগা (Ω) দ্বারা সূচিত করা হয় [২]। পরিবাহীর বৈদ্যুতিক বৈশিষ্ট্য নির্ধারণে এটি গুরুত্বপূর্ণ ভূমিকা পালন করে [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the unit of electrical resistance is ohm.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": false,
+  "s": 22.2
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "সমকোণী ত্রিভুজের বৃহত্তম কোণ কত ডিগ্রি?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "সমকোণী ত্রিভুজের বৃহত্তম কোণটি এক সমকোণ, অর্থাৎ 90 ডিগ্রি [১]। এই কোণটি অপর দুটি কোণের সমষ্টির সমান [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The source states that the largest angle of a right-angled triangle is 90 degrees.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 1,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 23.3
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "কম্পিউটারের মস্তিষ্ক বলা হয় কোনটিকে?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "প্রসেসরকে কম্পিউটারের মস্তিষ্ক বলা হয় [১]। এটি সমস্ত নির্দেশনা প্রক্রিয়াকরণ করে ডিভাইসের কার্যক্রম নিয়ন্ত্রণ করে [২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources explicitly state that the processor is called the brain of the computer.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 21.2
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "র‍্যামের পূর্ণরূপ কী?",
+  "kind": "fact",
+  "route": "refused",
+  "ans": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+  "flags": [
+   "evidence_answerable",
+   "retried",
+   "unsupported"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources explain the full form of RAM as Random Access Memory.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 1,
+   "dropped": 0
+  },
+  "ok": false,
+  "refused": true,
+  "s": 26.3
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "ইন্টারনেট কী?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "ইন্টারনেট হলো সারা পৃথিবী জুড়ে অনেকগুলো কম্পিউটার নেটওয়ার্কের সমষ্টি, যেখানে আইপি নামের এক প্রামাণ্য ব্যবস্থার মাধ্যমে ডেটা আদান-প্রদান করা হয় [১]। এটি জনসাধারণের জন্য উন্মুক্ত [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources define what the internet is.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 19.3
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "ভিটামিন সি-র অভাবে কোন রোগ হয়?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "ভিটামিন সি-এর তীব্র অভাবে স্কার্ভি রোগ হয় [৩]। এই রোগে দাঁতের মাড়ি দিয়ে রক্তপাত ঘটে [৩]। অভাবজনিত রোগ হিসেবে এর নাম ভিটামিন সি-এর অভাবজনিত রোগও থাকতে পারে [১]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that scurvy is caused by a deficiency of vitamin C.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 3,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 22.4
+ },
+ {
+  "set": "fact_set_fresh",
+  "q": "মুক্তিযুদ্ধ কত মাস স্থায়ী ছিল?",
+  "kind": "fact",
+  "route": "local",
+  "ans": "মুক্তিযুদ্ধ ৯ মাস স্থায়ী হয়েছিল [১][২]। এরপর ১৯৭১ সালের ডিসেম্বর মাসে স্বাধীনতা পাওয়া গেছে [১][২]।",
+  "flags": [
+   "evidence_answerable"
+  ],
+  "ev": {
+   "verdict": "answerable",
+   "note": "The sources state that the liberation war of Bangladesh lasted for 9 months.",
+   "provider": "gemini:gemini-3.5-flash-lite",
+   "kept": 2,
+   "dropped": 0
+  },
+  "ok": true,
+  "refused": false,
+  "s": 24.0
+ }
+]

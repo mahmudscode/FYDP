@@ -1,0 +1,41 @@
+====================================================================
+BANGLA CL-CRAG — MACBOOK M4 QUICK COMMANDS
+====================================================================
+
+1. COPY FOLDER FROM PENDRIVE TO DOCUMENTS:
+   Copy the 'Bangla-CL-CRAG' folder from your USB drive into:
+   ~/Documents/Bangla-CL-CRAG
+
+2. ONE-TIME COMMAND TO MAKE THE CLICKABLE LAUNCHER EXECUTABLE:
+   chmod +x ~/Documents/Bangla-CL-CRAG/Run_Bangla_CL_CRAG.command ~/Documents/Bangla-CL-CRAG/run_mac.sh
+
+3. RUN BY DOUBLE-CLICKING (FINDER):
+   Open Documents -> Bangla-CL-CRAG -> Double-click:
+   Run_Bangla_CL_CRAG.command
+   (First time: Right-click -> Open -> Open)
+
+4. OR RUN FROM TERMINAL:
+   bash ~/Documents/Bangla-CL-CRAG/run_mac.sh
+
+5. IF PORT 5000 IS BUSY ON MAC (AIRPLAY RECEIVER):
+   PORT=5001 bash ~/Documents/Bangla-CL-CRAG/run_mac.sh
+
+6. IF YOU WANT CPU MODE FOR RERANKER:
+   CRAG_RERANKER_DEVICE=cpu bash ~/Documents/Bangla-CL-CRAG/run_mac.sh
+
+7. OPEN IN BROWSER:
+   http://127.0.0.1:5000
+   (or http://127.0.0.1:5001 if using PORT=5001)
+
+8. MANUAL LM STUDIO COMMANDS (IF NEEDED):
+   ~/.lmstudio/bin/lms server start --port 1234
+   ~/.lmstudio/bin/lms load fydp-stage2-qwen3 --identifier fydp-stage2-qwen3 --context-length 4096 --gpu max -y
+   ~/.lmstudio/bin/lms ps
+   ~/.lmstudio/bin/lms unload --all
+
+9. RUN UNIT TESTS:
+   cd ~/Documents/Bangla-CL-CRAG/bangla-cl-crag && ~/Documents/Bangla-CL-CRAG/.venv_mac/bin/python -m pytest -q
+
+10. CHECK APP HEALTH:
+    curl -s http://127.0.0.1:5000/api/health
+====================================================================

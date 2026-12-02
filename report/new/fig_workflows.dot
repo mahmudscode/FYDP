@@ -1,0 +1,11 @@
+digraph W {
+  rankdir=TB; nodesep=0.5; ranksep=0.28; fontname="Helvetica"; bgcolor="white"; compound=true;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=13, color="#555555", fillcolor="#deebf7", margin="0.14,0.07", width=2.6];
+  edge [color="#555555", arrowsize=0.7];
+  subgraph cluster_t { label="Translation of an English paragraph"; fontname="Helvetica-Bold"; fontsize=14; style="rounded,dashed"; color="#6baed6";
+    t1 [label="Split into sentences"]; t2 [label="Find glossary terms,\nadd the hint to the instruction"]; t3 [label="Writer translates\none sentence", fillcolor="#c7e9c0"]; t4 [label="Preferred term missing?\nretry once with the term named"]; t5 [label="Repair known garbled forms\n(13 rules)"]; t6 [label="Meaning check by the backend\n(optional)", fillcolor="#fdd0a2"]; t7 [label="Join the sentences"];
+    t1 -> t2 -> t3 -> t4 -> t5 -> t6 -> t7; }
+  subgraph cluster_e { label="Long essay"; fontname="Helvetica-Bold"; fontsize=14; style="rounded,dashed"; color="#6baed6";
+    e1 [label="Retrieve passages\nabout the topic"]; e2 [label="Outline step (backend):\nsections the sources support", fillcolor="#fdd0a2"]; e3 [label="Fixed list of sections\nif the outline fails"]; e4 [label="Run the question pipeline\nfor each section"]; e5 [label="Skip sections\nwithout evidence"]; e6 [label="Join the sections\nunder their headings"];
+    e1 -> e2 -> e4; e2 -> e3 [style=dashed, label=" fails", fontsize=11]; e3 -> e4 [style=dashed]; e4 -> e5 -> e6; }
+}

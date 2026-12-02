@@ -1,0 +1,3 @@
+# Curated pages for the researcher (crag/research.py), one per line: domain<TAB>topic<TAB>url
+# The topic must be a name from kb/topics.tsv. The URL's host must be on the list for that domain in kb/sources.tsv, or it is refused.
+# Why a list: geeksforgeeks, libretexts, mathworld and banglapedia have no key-free search API, and scraping a search engine is not allowed.

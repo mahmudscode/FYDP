@@ -1,0 +1,944 @@
+{
+ "files": {
+  "bnwikibooks_fresh.jsonl": {
+   "lines": 16439,
+   "pair_mentions": 2540
+  },
+  "nctb_archive.jsonl": {
+   "lines": 162323,
+   "pair_mentions": 1588
+  },
+  "nctb_tigerllm.jsonl": {
+   "lines": 192148,
+   "pair_mentions": 3737
+  },
+  "bnwiki_fresh.jsonl": {
+   "lines": 258598,
+   "pair_mentions": 16726
+  },
+  "batc_v5.jsonl": {
+   "lines": 2143906,
+   "pair_mentions": 91411
+  }
+ },
+ "english_terms": 61430,
+ "pairs": 129691,
+ "english_terms_with_labelled_or_title_pair": 38472,
+ "coverage": {
+  "photosynthesis": {
+   "exact": [
+    [
+     "হওয়ার এ প্রক্রিয়াকে সালোকসংশ্লেষণ",
+     3,
+     0,
+     0
+    ],
+    [
+     "সালোকসংশ্লেষণ",
+     2,
+     0,
+     0
+    ],
+    [
+     "যে উদ্ভিদের জীবনে সালোকসংশ্লেষণ",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "dark photosynthesis"
+   ]
+  },
+  "chlorophyll": {
+   "exact": [
+    [
+     "এই আবদ্ধ সৌরশক্তি ক্লোরোফিল",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "hypotenuse": {
+   "exact": [
+    [
+     "অতিভুজ",
+     1,
+     0,
+     0
+    ],
+    [
+     "সমকোণের বিপরীত বাহু অতিভুজ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "battle of plassey": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "plassey": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "queue": {
+   "exact": [
+    [
+     "ও কিউ",
+     1,
+     0,
+     0
+    ],
+    [
+     "কিউ কিউ",
+     1,
+     0,
+     0
+    ],
+    [
+     "সি প্রোগ্রামিং ভাষায় উপাত্ত সংগঠন/সূচনা",
+     1,
+     0,
+     1
+    ]
+   ],
+   "longer_terms": [
+    "queue ticketing"
+   ]
+  },
+  "stack": {
+   "exact": [
+    [
+     "স্ট্যাক",
+     2,
+     0,
+     0
+    ],
+    [
+     "স্ট্যাক স্ট্যাক",
+     1,
+     0,
+     0
+    ],
+    [
+     "সি প্রোগ্রামিং ভাষায় উপাত্ত সংগঠন/সূচনা",
+     1,
+     0,
+     1
+    ]
+   ],
+   "longer_terms": [
+    "call stack",
+    "protocol stack",
+    "stack underflow"
+   ]
+  },
+  "foreign key": {
+   "exact": [
+    [
+     "ফরেন কী",
+     1,
+     0,
+     0
+    ],
+    [
+     "ও বিদেশী কী",
+     1,
+     0,
+     0
+    ],
+    [
+     "বহিরাগত চাবি",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "primary key": {
+   "exact": [
+    [
+     "টেবিলের মধ্যে সাধারণ কী",
+     2,
+     0,
+     0
+    ],
+    [
+     "প্রাইমারি কী",
+     2,
+     0,
+     0
+    ],
+    [
+     "৮৭০৮১৪৫ একটি ইউনিক আইডেন্টিফায়ার",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "relational database": {
+   "exact": [
+    [
+     "রিলেশনাল ডেটাবেজ",
+     3,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "relational database management system"
+   ]
+  },
+  "database": {
+   "exact": [
+    [
+     "ডাটাবেস",
+     2,
+     0,
+     0
+    ],
+    [
+     "কম্পিউটার বিজ্ঞান",
+     2,
+     0,
+     2
+    ],
+    [
+     "ডাটাবেজ ম্যানেজমেন্ট এপ্লিকেশন ডাটাবেজ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "database record",
+    "relational database",
+    "relational database management system"
+   ]
+  },
+  "neural network": {
+   "exact": [
+    [
+     "স্নায়বীয় জালতন্ত্র",
+     4,
+     0,
+     2
+    ]
+   ],
+   "longer_terms": [
+    "artificial neural network",
+    "feed-forward neural network"
+   ]
+  },
+  "probability": {
+   "exact": [
+    [
+     "তার আগেই তিনি সম্ভাবনার",
+     1,
+     0,
+     0
+    ],
+    [
+     "আব্রাআম দ্য মোয়াভ্র্‌",
+     1,
+     0,
+     1
+    ],
+    [
+     "সম্ভাবনা",
+     1,
+     1,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "probability density function",
+    "probability theory",
+    "probability distribution"
+   ]
+  },
+  "acid": {
+   "exact": [
+    [
+     "এসিড",
+     3,
+     0,
+     0
+    ],
+    [
+     "উৎপন্ন করে তাকে অম্ল",
+     1,
+     0,
+     0
+    ],
+    [
+     "অ্যাসিড",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "acid rain",
+    "lipoteichoic acid",
+    "fatty acid"
+   ]
+  },
+  "base": {
+   "exact": [
+    [
+     "ডানার গোড়া",
+     10,
+     0,
+     0
+    ],
+    [
+     "ক্ষার",
+     3,
+     0,
+     0
+    ],
+    [
+     "ডার্ক ক্লাউডেড ইয়েলো",
+     3,
+     0,
+     3
+    ]
+   ],
+   "longer_terms": [
+    "kilo base-pair",
+    "extreme base",
+    "secure base"
+   ]
+  },
+  "neutral": {
+   "exact": [
+    [
+     "অন্যটি ভোল্টেজহীন নিরপেক্ষ",
+     2,
+     0,
+     0
+    ],
+    [
+     "হল এটি বৈদ্যুতিকভাবে নিরপেক্ষ",
+     2,
+     0,
+     0
+    ],
+    [
+     "এবং নিরপেক্ষ",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "charge neutral",
+    "neutral solution",
+    "cyclically neutral"
+   ]
+  },
+  "ionic bond": {
+   "exact": null,
+   "longer_terms": [
+    "ionic bond or electrovalent bond"
+   ]
+  },
+  "covalent bond": {
+   "exact": [
+    [
+     "সমযোজী বন্ধন",
+     3,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "resistance": {
+   "exact": [
+    [
+     "রোধ",
+     3,
+     0,
+     0
+    ],
+    [
+     "নির্ভর করে তার রোধের",
+     1,
+     0,
+     0
+    ],
+    [
+     "একটি অ্যান্টিবায়োটিকের বিরুদ্ধে প্রতিরোধ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "insulin resistance",
+    "equivalent resistance",
+    "shock resistance"
+   ]
+  },
+  "acceleration": {
+   "exact": [
+    [
+     "ত্বরণ",
+     4,
+     0,
+     1
+    ],
+    [
+     "বলবিজ্ঞানে ত্বরণ",
+     1,
+     1,
+     0
+    ],
+    [
+     "দিকে ত্বরণ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "constant acceleration",
+    "angular acceleration",
+    "centripetal acceleration"
+   ]
+  },
+  "binary search": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "state language": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "language movement": {
+   "exact": null,
+   "longer_terms": []
+  },
+  "algorithm": {
+   "exact": [
+    [
+     "র পর্যায়কালের সফল পূর্বাভাস",
+     1,
+     0,
+     0
+    ],
+    [
+     "গাণিতিক প্রক্রিয়াদির এক সমন্বয়",
+     1,
+     0,
+     0
+    ],
+    [
+     "অ্যালগোরিদম",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "division algorithm",
+    "maximum likelihood algorithm",
+    "symmetric-key algorithm"
+   ]
+  },
+  "blockchain": {
+   "exact": [
+    [
+     "ক্রিপ্টোকারেন্সির বিকেন্দ্রীভূত নিয়ন্ত্রণ ব্লকচেইনের",
+     3,
+     0,
+     0
+    ],
+    [
+     "বিটকয়েন ব্লকচেইনের",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": []
+  },
+  "thermodynamics": {
+   "exact": [
+    [
+     "করা হয় তাকে তাপগতিবিদ্যা",
+     3,
+     0,
+     0
+    ],
+    [
+     "তাপগতিবিদ্যা",
+     1,
+     0,
+     0
+    ],
+    [
+     "শব্দ উষ্মগতিবিদ্যা",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "geometro-thermodynamics",
+    "the 1st low of thermodynamics",
+    "zeroth law of thermodynamics"
+   ]
+  },
+  "momentum": {
+   "exact": [
+    [
+     "ভরবেগ",
+     6,
+     0,
+     0
+    ],
+    [
+     "গতিশক্তি",
+     2,
+     0,
+     0
+    ],
+    [
+     "এবং ভরবেগ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "angular momentum",
+    "law of moment of momentum",
+    "conservation of momentum and energy"
+   ]
+  },
+  "velocity": {
+   "exact": [
+    [
+     "বেগ",
+     6,
+     0,
+     0
+    ],
+    [
+     "গতিবেগ",
+     3,
+     0,
+     1
+    ],
+    [
+     "ম্যাক্স কিউ",
+     1,
+     0,
+     1
+    ]
+   ],
+   "longer_terms": [
+    "recessional velocity",
+    "retinal velocity",
+    "greater velocity"
+   ]
+  },
+  "force": {
+   "exact": [
+    [
+     "বল",
+     6,
+     0,
+     0
+    ],
+    [
+     "পদার্থবিজ্ঞান অধ্যয়ন নির্দেশিকা/বল",
+     2,
+     0,
+     2
+    ],
+    [
+     "মধ্যে পরমাণুগুলো বিভিন্ন বল",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "strong nuclear force",
+    "electromagnetic force",
+    "weak nuclear force"
+   ]
+  },
+  "electron": {
+   "exact": [
+    [
+     "ইলেকট্রন",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "electron transport chain",
+    "electron affinity",
+    "electron skirt"
+   ]
+  },
+  "proton": {
+   "exact": [
+    [
+     "প্রোটন",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "proton donor",
+    "proton gradient",
+    "proton acceptor"
+   ]
+  },
+  "atom": {
+   "exact": [
+    [
+     "কণার নাম দেন পরমাণু",
+     2,
+     0,
+     0
+    ],
+    [
+     "এটম",
+     2,
+     0,
+     0
+    ],
+    [
+     "যেটা পরমাণুর",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "donor atom",
+    "gram - atom",
+    "limitations of rutherford atom model"
+   ]
+  },
+  "molecule": {
+   "exact": [
+    [
+     "অণু",
+     2,
+     0,
+     0
+    ],
+    [
+     "প্রাণ-পদার্থবিজ্ঞান",
+     1,
+     0,
+     1
+    ],
+    [
+     "ইংরেজিতে মলিক্যুল",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "small molecule",
+    "polar molecule",
+    "co molecule"
+   ]
+  },
+  "derivative": {
+   "exact": [
+    [
+     "ভেক্টর ব্যবকলন এর মাধ্যমেও",
+     2,
+     0,
+     0
+    ],
+    [
+     "সদিক রাশি",
+     1,
+     0,
+     1
+    ],
+    [
+     "দ্বাদশ শতাব্দীতে অন্তরকলজের",
+     1,
+     1,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "directional derivative",
+    "covariant derivative",
+    "exterior derivative"
+   ]
+  },
+  "integral": {
+   "exact": [
+    [
+     "ফলে যোগজটি",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "integral yoga",
+    "line integral",
+    "integral calculus"
+   ]
+  },
+  "triangle": {
+   "exact": [
+    [
+     "ত্রিভুজ",
+     2,
+     0,
+     0
+    ],
+    [
+     "পলিহেড্রনকে বলা হয় ত্রিভুজ",
+     2,
+     0,
+     0
+    ],
+    [
+     "ত্ৰিভুজ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "pascal's triangle",
+    "triangle inequality",
+    "encyclopedia of triangle centers"
+   ]
+  },
+  "circle": {
+   "exact": [
+    [
+     "বৃত্ত",
+     3,
+     0,
+     0
+    ],
+    [
+     "অধ্যায় ৮ বৃত্ত",
+     1,
+     0,
+     0
+    ],
+    [
+     "এবং সার্কেল",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "unit circle",
+    "national book critics circle award",
+    "vega circle mall"
+   ]
+  },
+  "prime number": {
+   "exact": [
+    [
+     "সংখ্যার প্যাটার্ন মৌলিক সংখ্যা",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "prime number savants"
+   ]
+  },
+  "operating system": {
+   "exact": [
+    [
+     "অপারেটিং সিস্টেম",
+     7,
+     3,
+     1
+    ],
+    [
+     "অপারেটিং সিস্টেমকে",
+     2,
+     0,
+     0
+    ],
+    [
+     "জন্য একটি অপারেটিং সিস্টেম",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "operating system or os",
+    "disc operating system",
+    "windows operating system"
+   ]
+  },
+  "computer network": {
+   "exact": [
+    [
+     "কম্পিউটার নেটওয়ার্ক",
+     3,
+     0,
+     0
+    ],
+    [
+     "নেটওয়ার্কের ব্যবহার কম্পিউটার নেটওয়ার্ক",
+     1,
+     0,
+     0
+    ],
+    [
+     "কম্পিউটার নেটওয়ার্কিং",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "international computer network service",
+    "computer network features"
+   ]
+  },
+  "machine learning": {
+   "exact": [
+    [
+     "মধ্যে রয়েছে যান্ত্রিক জ্ঞানার্জন",
+     1,
+     0,
+     0
+    ],
+    [
+     "কম্পিউটার বিজ্ঞান",
+     1,
+     0,
+     1
+    ],
+    [
+     "যন্ত্র শিক্ষণ",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "machine learning theory"
+   ]
+  },
+  "artificial intelligence": {
+   "exact": [
+    [
+     "অর্থ হলো কৃত্রিম বুদ্ধিমত্তা",
+     4,
+     0,
+     0
+    ],
+    [
+     "আর্টিফিশিয়াল ইন্টেলিজেন্স",
+     2,
+     0,
+     0
+    ],
+    [
+     "করতে সক্ষম কৃত্রিম বুদ্ধিমত্তা",
+     2,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "artificial intelligence-ai",
+    "artificial intelligence visual art"
+   ]
+  },
+  "cryptography": {
+   "exact": [
+    [
+     "এসব ক্ষেত্রে ক্রিপ্টোগ্রাফি",
+     2,
+     0,
+     0
+    ],
+    [
+     "সুপ্রাচীনকাল থেকেই তথ্যগুপ্তিবিদ্যার",
+     1,
+     0,
+     0
+    ],
+    [
+     "ক্রিপ্টোগ্রাফি",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "quantum cryptography",
+    "public-key cryptography",
+    "asymmetric key cryptography"
+   ]
+  },
+  "internet": {
+   "exact": [
+    [
+     "ইন্টারনেট",
+     7,
+     0,
+     0
+    ],
+    [
+     "অন্যতম সুবিধা হলো ইন্টারনেট",
+     2,
+     0,
+     0
+    ],
+    [
+     "থেকে ইন্টারনেট",
+     1,
+     0,
+     0
+    ]
+   ],
+   "longer_terms": [
+    "internet of things",
+    "alexa internet",
+    "internet of things-iot"
+   ]
+  },
+  "ph": {
+   "exact": null,
+   "longer_terms": [
+    "ph3",
+    "ph meter",
+    "ph indicator"
+   ]
+  }
+ }
+}

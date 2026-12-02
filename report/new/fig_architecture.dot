@@ -1,0 +1,32 @@
+digraph G {
+  rankdir=TB; splines=true; nodesep=0.45; ranksep=0.5; fontname="Helvetica"; bgcolor="white"; newrank=true;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#555555", fillcolor="#f2f2f2", margin="0.16,0.09"];
+  edge [fontname="Helvetica", fontsize=10, color="#555555", arrowsize=0.75];
+
+  user [label="User  (web page, Bangla)", fillcolor="#fff5eb", color="#d95f02"];
+  router [label="Router\nrules + optional router agent", fillcolor="#deebf7"];
+
+  direct [label="Direct writing route\ntranslation: glossary hint, retry,\none sentence at a time, meaning check\neveryday text: reviewer", fillcolor="#e5f5e0"];
+  longr  [label="Long-text route\noutline step, then one\npipeline run per section", fillcolor="#e5f5e0"];
+
+  subgraph cluster_ret { label="Retrieve, grade and correct"; fontsize=11; style="rounded,dashed"; color="#6baed6";
+    ret   [label="Hybrid retriever\nBM25 over 2.2M passages\n+ verified KB + pending store", fillcolor="#deebf7"];
+    grade [label="Grader  (bge-reranker-v2-m3)\ncorrect / ambiguous / incorrect", fillcolor="#deebf7"];
+    web   [label="Web fallback\nBangla / English Wikipedia\n+ NLLB translation", fillcolor="#deebf7"];
+    refine[label="Refiner\nsentence strips, dangling-pronoun drop", fillcolor="#deebf7"];
+  }
+  backend [label="Backend model  (Gemini / GPT-OSS API)\nquotes checked word for word in code\nverdict: answerable / false premise / insufficient", fillcolor="#fdd0a2", color="#d95f02"];
+  writer  [label="Writer  Qwen3-8B (QLoRA), Q4_K_M GGUF\nLM Studio, local GPU", fillcolor="#c7e9c0", color="#238b45"];
+  verify  [label="Verifier\nnumbers, terms, citation marks", fillcolor="#deebf7"];
+  out     [label="Answer with source numbers [1] [2]\nor an honest refusal", fillcolor="#fff5eb", color="#d95f02"];
+
+  user -> router;
+  router -> ret [label=" question"]; router -> direct [label=" translate / rewrite"]; router -> longr [label=" essay"];
+  ret -> grade; grade -> refine [label=" good"]; grade -> web [label=" weak"]; web -> refine;
+  longr -> ret [style=dashed, label=" each section"];
+  refine -> backend; backend -> writer [label=" verified quotes only"];
+  backend -> out [style=dashed, label=" false premise:\n correction + quote"];
+  direct -> writer [style=dashed];
+  writer -> verify; verify -> out; verify -> writer [style=dashed, label=" one retry", constraint=false];
+  {rank=same; direct; ret; longr}
+}

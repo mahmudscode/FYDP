@@ -1,0 +1,15 @@
+digraph T {
+  rankdir=TB; nodesep=0.4; ranksep=0.45; fontname="Helvetica"; bgcolor="white";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#555555", fillcolor="#f2f2f2", margin="0.16,0.09"];
+  edge [fontname="Helvetica", fontsize=10, color="#555555", arrowsize=0.75];
+  src  [label="Sources\nBangla Wikipedia, Wikibooks, NCTB textbooks,\njournals, mined technical web text", fillcolor="#fff5eb", color="#d95f02"];
+  clean[label="Clean and split\nNFC, digits, OCR filter, 3-gram de-duplication\n200,012 train / 4,226 validation chunks (BATC)", fillcolor="#deebf7"];
+  dec  [label="Decontamination\ncheck against a Bangla social-knowledge benchmark", fillcolor="#deebf7"];
+  s1   [label="Stage 1: continued pretraining\nQwen3-8B-Base + LoRA (r = 32), 4-bit, Kaggle T4\n199 steps, sequence length 512", fillcolor="#c7e9c0", color="#238b45"];
+  ev   [label="Evaluation on held-out text\nbits per character, 1,050 multiple-choice questions", fillcolor="#deebf7"];
+  pairs[label="Instruction data\n2,062 ChatML conversations: write from sources,\nrefuse, everyday text, translation", fillcolor="#fff5eb", color="#d95f02"];
+  s2   [label="Stage 2: instruction tuning\nloss on assistant text only, 3 epochs", fillcolor="#c7e9c0", color="#238b45"];
+  merge[label="Merge adapter and quantise\nQ4_K_M GGUF (about 5 GB)", fillcolor="#deebf7"];
+  lm   [label="LM Studio on the local GPU\nOpenAI-compatible API, port 1234", fillcolor="#fdd0a2", color="#d95f02"];
+  src -> clean -> dec -> s1 -> ev; ev -> s2 [label=" Stage 1 helps on Qwen3 (not on Llama)"]; pairs -> s2; s2 -> merge -> lm;
+}
