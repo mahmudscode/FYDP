@@ -1,0 +1,299 @@
+[
+ {
+  "q": "ব্লকচেইন সম্পর্কে ৪০০ শব্দের প্রবন্ধ লিখুন",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "৫০০ শব্দে কম্পিউটার নেটওয়ার্ক বিষয়ে লিখুন",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "তথ্যের নিরাপত্তা নিয়ে ৩০০ শব্দের একটি রচনা লিখে দিন",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "পানিদূষণ নিয়ে চারশ শব্দে কিছু লিখে দাও",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "ইন্টারনেট সম্পর্কে ২০০ শব্দের মধ্যে লিখুন",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "আমাকে ৩০০ শব্দে নিউটনের সূত্র বুঝিয়ে লিখুন",
+  "expected": "long",
+  "rule": "long",
+  "with_agent": "long",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "বর্ষাকাল নিয়ে একটি অনুচ্ছেদ লিখুন",
+  "expected": "write",
+  "rule": "write",
+  "with_agent": "write",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "আমার বন্ধুকে একটি চিঠি লিখুন",
+  "expected": "write",
+  "rule": "write",
+  "with_agent": "write",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "একটি গল্প লিখুন",
+  "expected": "write",
+  "rule": "write",
+  "with_agent": "write",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "স্তরায়িত নমুনায়ন কী?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "ভরবেগ কাকে বলে?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "অ্যালগরিদম বলতে কী বোঝায়?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "পলাশীর যুদ্ধ কেন গুরুত্বপূর্ণ?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "মুক্তিযুদ্ধ সম্পর্কে বলুন",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "অ্যাসিড আর ক্ষারের পার্থক্য কী?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "কম্পিউটার নেটওয়ার্ক কীভাবে কাজ করে",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "নিচের লেখাটি প্রমিত বাংলায় রূপান্তর করুন: ইন্টারনেট এখন সবার জীবনের অংশ। আমরা এটা দিয়ে পড়াশোনা করি।",
+  "expected": "document",
+  "rule": "document",
+  "with_agent": "document",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এই অনুচ্ছেদটি আনুষ্ঠানিক ভাষায় পুনর্লিখন করুন: আমরা একটা অ্যাপ বানাইছি, ছাত্ররা এটা দিয়ে নোট দেখে।",
+  "expected": "document",
+  "rule": "document",
+  "with_agent": "document",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "A database is an organized collection of data stored in a computer. It allows users to search, update and manage information efficiently.",
+  "expected": "document",
+  "rule": "document",
+  "with_agent": "document",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এই লেখাটি শুদ্ধ বাংলায় লিখে দিন: আজকাল সবাই ক্লাউডে ডাটা রাখে, কারণ এতে জায়গা লাগে না।",
+  "expected": "document",
+  "rule": "document",
+  "with_agent": "document",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এই অনুচ্ছেদটি সারসংক্ষেপ করুন: কম্পিউটার নেটওয়ার্ক হলো পরস্পর যুক্ত কম্পিউটারের সমষ্টি। এর মাধ্যমে তথ্য আদান-প্রদান করা যায়।",
+  "expected": "transform",
+  "rule": "transform",
+  "with_agent": "transform",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "হ্যালো",
+  "expected": "chat",
+  "rule": "chat",
+  "with_agent": "chat",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "ধন্যবাদ",
+  "expected": "chat",
+  "rule": "chat",
+  "with_agent": "chat",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "সংক্ষেপে দুই বাক্যে লিখুন।",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "আরও সহজ করে বলুন",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এটি আবার লিখুন",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "একটু ছোট করে দিন",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "তিন বাক্যে বলুন",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "আরও বিস্তারিত লিখুন",
+  "expected": "followup",
+  "rule": "followup",
+  "with_agent": "followup",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এর প্রকারভেদ কী?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "এটির সুবিধা কী কী?",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "ধন্যবাদ আপনাকে",
+  "expected": "chat",
+  "rule": "chat",
+  "with_agent": "chat",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ },
+ {
+  "q": "সংক্ষেপে দুই বাক্যে লিখুন।",
+  "expected": "qa",
+  "rule": "qa",
+  "with_agent": "qa",
+  "asked": false,
+  "agent": null,
+  "error": ""
+ }
+]

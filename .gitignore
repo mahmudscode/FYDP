@@ -1,5 +1,5 @@
 data/
-tools/
+
 pdfs/
 .venv/
 batc_train.jsonl
@@ -11,7 +11,32 @@ __pycache__/
 .ipynb_checkpoints/
 .cache/
 
-# RAG corpus: large generated data (code in rag_corpus/build is kept)
-rag_corpus/raw/
-rag_corpus/passages/
-rag_corpus/build/seen_keys.pkl
+# RAG corpus: large generated data (code in bangla-cl-crag/rag_corpus/build is kept)
+bangla-cl-crag/rag_corpus/raw/
+bangla-cl-crag/rag_corpus/passages/
+bangla-cl-crag/rag_corpus/build/seen_keys.pkl
+bangla-cl-crag/rag_corpus/index/
+
+# Rag_llm generated indices (can be rebuilt using scripts/build_index.py)
+Rag_llm/indices/*.json.gz
+Rag_llm/indices/*.npy
+Rag_llm/indices/*.index
+Rag_llm/indices/*.compact/
+
+
+# secrets: API keys live here, never committed
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Large files live on Hugging Face (dataset repo), see scripts/upload_to_hf.py
+bangla-cl-crag/rag_corpus/raw/
+docs/reference/
+.vscode/
+.playwright-mcp/
+.venv*/
+report/render/
+report/new/render/
+setup.log

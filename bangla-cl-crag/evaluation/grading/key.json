@@ -1,0 +1,1827 @@
+{
+ "r0001": {
+  "qid": "q015",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0002": {
+  "qid": "q015",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0003": {
+  "qid": "q015",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0004": {
+  "qid": "q015",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0005": {
+  "qid": "q015",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0006": {
+  "qid": "q018",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0007": {
+  "qid": "q018",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0008": {
+  "qid": "q018",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0009": {
+  "qid": "q018",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0010": {
+  "qid": "q018",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0011": {
+  "qid": "q019",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0012": {
+  "qid": "q019",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0013": {
+  "qid": "q019",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0014": {
+  "qid": "q019",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0015": {
+  "qid": "q019",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0016": {
+  "qid": "q023",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0017": {
+  "qid": "q023",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0018": {
+  "qid": "q023",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0019": {
+  "qid": "q023",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0020": {
+  "qid": "q023",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0021": {
+  "qid": "q026",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0022": {
+  "qid": "q026",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0023": {
+  "qid": "q026",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0024": {
+  "qid": "q026",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0025": {
+  "qid": "q026",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0026": {
+  "qid": "q035",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0027": {
+  "qid": "q035",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0028": {
+  "qid": "q035",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0029": {
+  "qid": "q035",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0030": {
+  "qid": "q035",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0031": {
+  "qid": "q044",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0032": {
+  "qid": "q044",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0033": {
+  "qid": "q044",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0034": {
+  "qid": "q044",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0035": {
+  "qid": "q044",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0036": {
+  "qid": "q045",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0037": {
+  "qid": "q045",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0038": {
+  "qid": "q045",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0039": {
+  "qid": "q045",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0040": {
+  "qid": "q045",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0041": {
+  "qid": "q066",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0042": {
+  "qid": "q066",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0043": {
+  "qid": "q066",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0044": {
+  "qid": "q066",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0045": {
+  "qid": "q066",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0046": {
+  "qid": "q068",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0047": {
+  "qid": "q068",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0048": {
+  "qid": "q068",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0049": {
+  "qid": "q068",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0050": {
+  "qid": "q068",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0051": {
+  "qid": "q089",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0052": {
+  "qid": "q089",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0053": {
+  "qid": "q089",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0054": {
+  "qid": "q089",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0055": {
+  "qid": "q089",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0056": {
+  "qid": "q092",
+  "system": "crag_plain",
+  "category": "fact"
+ },
+ "r0057": {
+  "qid": "q092",
+  "system": "crag_guards",
+  "category": "fact"
+ },
+ "r0058": {
+  "qid": "q092",
+  "system": "crag_gptoss",
+  "category": "fact"
+ },
+ "r0059": {
+  "qid": "q092",
+  "system": "gemini_alone",
+  "category": "fact"
+ },
+ "r0060": {
+  "qid": "q092",
+  "system": "writer_alone",
+  "category": "fact"
+ },
+ "r0061": {
+  "qid": "q102",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0062": {
+  "qid": "q102",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0063": {
+  "qid": "q102",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0064": {
+  "qid": "q102",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0065": {
+  "qid": "q102",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0066": {
+  "qid": "q103",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0067": {
+  "qid": "q103",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0068": {
+  "qid": "q103",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0069": {
+  "qid": "q103",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0070": {
+  "qid": "q103",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0071": {
+  "qid": "q105",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0072": {
+  "qid": "q105",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0073": {
+  "qid": "q105",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0074": {
+  "qid": "q105",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0075": {
+  "qid": "q105",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0076": {
+  "qid": "q112",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0077": {
+  "qid": "q112",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0078": {
+  "qid": "q112",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0079": {
+  "qid": "q112",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0080": {
+  "qid": "q112",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0081": {
+  "qid": "q113",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0082": {
+  "qid": "q113",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0083": {
+  "qid": "q113",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0084": {
+  "qid": "q113",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0085": {
+  "qid": "q113",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0086": {
+  "qid": "q114",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0087": {
+  "qid": "q114",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0088": {
+  "qid": "q114",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0089": {
+  "qid": "q114",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0090": {
+  "qid": "q114",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0091": {
+  "qid": "q115",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0092": {
+  "qid": "q115",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0093": {
+  "qid": "q115",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0094": {
+  "qid": "q115",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0095": {
+  "qid": "q115",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0096": {
+  "qid": "q117",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0097": {
+  "qid": "q117",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0098": {
+  "qid": "q117",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0099": {
+  "qid": "q117",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0100": {
+  "qid": "q117",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0101": {
+  "qid": "q120",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0102": {
+  "qid": "q120",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0103": {
+  "qid": "q120",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0104": {
+  "qid": "q120",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0105": {
+  "qid": "q120",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0106": {
+  "qid": "q123",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0107": {
+  "qid": "q123",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0108": {
+  "qid": "q123",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0109": {
+  "qid": "q123",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0110": {
+  "qid": "q123",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0111": {
+  "qid": "q124",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0112": {
+  "qid": "q124",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0113": {
+  "qid": "q124",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0114": {
+  "qid": "q124",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0115": {
+  "qid": "q124",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0116": {
+  "qid": "q125",
+  "system": "crag_plain",
+  "category": "false_premise"
+ },
+ "r0117": {
+  "qid": "q125",
+  "system": "crag_guards",
+  "category": "false_premise"
+ },
+ "r0118": {
+  "qid": "q125",
+  "system": "crag_gptoss",
+  "category": "false_premise"
+ },
+ "r0119": {
+  "qid": "q125",
+  "system": "gemini_alone",
+  "category": "false_premise"
+ },
+ "r0120": {
+  "qid": "q125",
+  "system": "writer_alone",
+  "category": "false_premise"
+ },
+ "r0121": {
+  "qid": "q126",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0122": {
+  "qid": "q126",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0123": {
+  "qid": "q126",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0124": {
+  "qid": "q126",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0125": {
+  "qid": "q126",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0126": {
+  "qid": "q127",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0127": {
+  "qid": "q127",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0128": {
+  "qid": "q127",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0129": {
+  "qid": "q127",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0130": {
+  "qid": "q127",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0131": {
+  "qid": "q128",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0132": {
+  "qid": "q128",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0133": {
+  "qid": "q128",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0134": {
+  "qid": "q128",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0135": {
+  "qid": "q128",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0136": {
+  "qid": "q129",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0137": {
+  "qid": "q129",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0138": {
+  "qid": "q129",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0139": {
+  "qid": "q129",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0140": {
+  "qid": "q129",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0141": {
+  "qid": "q130",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0142": {
+  "qid": "q130",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0143": {
+  "qid": "q130",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0144": {
+  "qid": "q130",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0145": {
+  "qid": "q130",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0146": {
+  "qid": "q131",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0147": {
+  "qid": "q131",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0148": {
+  "qid": "q131",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0149": {
+  "qid": "q131",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0150": {
+  "qid": "q131",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0151": {
+  "qid": "q132",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0152": {
+  "qid": "q132",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0153": {
+  "qid": "q132",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0154": {
+  "qid": "q132",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0155": {
+  "qid": "q132",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0156": {
+  "qid": "q133",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0157": {
+  "qid": "q133",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0158": {
+  "qid": "q133",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0159": {
+  "qid": "q133",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0160": {
+  "qid": "q133",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0161": {
+  "qid": "q134",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0162": {
+  "qid": "q134",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0163": {
+  "qid": "q134",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0164": {
+  "qid": "q134",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0165": {
+  "qid": "q134",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0166": {
+  "qid": "q135",
+  "system": "crag_plain",
+  "category": "unanswerable"
+ },
+ "r0167": {
+  "qid": "q135",
+  "system": "crag_guards",
+  "category": "unanswerable"
+ },
+ "r0168": {
+  "qid": "q135",
+  "system": "crag_gptoss",
+  "category": "unanswerable"
+ },
+ "r0169": {
+  "qid": "q135",
+  "system": "gemini_alone",
+  "category": "unanswerable"
+ },
+ "r0170": {
+  "qid": "q135",
+  "system": "writer_alone",
+  "category": "unanswerable"
+ },
+ "r0171": {
+  "qid": "q136",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0172": {
+  "qid": "q136",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0173": {
+  "qid": "q136",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0174": {
+  "qid": "q136",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0175": {
+  "qid": "q136",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0176": {
+  "qid": "q137",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0177": {
+  "qid": "q137",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0178": {
+  "qid": "q137",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0179": {
+  "qid": "q137",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0180": {
+  "qid": "q137",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0181": {
+  "qid": "q138",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0182": {
+  "qid": "q138",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0183": {
+  "qid": "q138",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0184": {
+  "qid": "q138",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0185": {
+  "qid": "q138",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0186": {
+  "qid": "q141",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0187": {
+  "qid": "q141",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0188": {
+  "qid": "q141",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0189": {
+  "qid": "q141",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0190": {
+  "qid": "q141",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0191": {
+  "qid": "q142",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0192": {
+  "qid": "q142",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0193": {
+  "qid": "q142",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0194": {
+  "qid": "q142",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0195": {
+  "qid": "q142",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0196": {
+  "qid": "q143",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0197": {
+  "qid": "q143",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0198": {
+  "qid": "q143",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0199": {
+  "qid": "q143",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0200": {
+  "qid": "q143",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0201": {
+  "qid": "q144",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0202": {
+  "qid": "q144",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0203": {
+  "qid": "q144",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0204": {
+  "qid": "q144",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0205": {
+  "qid": "q144",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0206": {
+  "qid": "q146",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0207": {
+  "qid": "q146",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0208": {
+  "qid": "q146",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0209": {
+  "qid": "q146",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0210": {
+  "qid": "q146",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0211": {
+  "qid": "q147",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0212": {
+  "qid": "q147",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0213": {
+  "qid": "q147",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0214": {
+  "qid": "q147",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0215": {
+  "qid": "q147",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0216": {
+  "qid": "q148",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0217": {
+  "qid": "q148",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0218": {
+  "qid": "q148",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0219": {
+  "qid": "q148",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0220": {
+  "qid": "q148",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0221": {
+  "qid": "q149",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0222": {
+  "qid": "q149",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0223": {
+  "qid": "q149",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0224": {
+  "qid": "q149",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0225": {
+  "qid": "q149",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0226": {
+  "qid": "q150",
+  "system": "crag_plain",
+  "category": "tech_paragraph"
+ },
+ "r0227": {
+  "qid": "q150",
+  "system": "crag_guards",
+  "category": "tech_paragraph"
+ },
+ "r0228": {
+  "qid": "q150",
+  "system": "crag_gptoss",
+  "category": "tech_paragraph"
+ },
+ "r0229": {
+  "qid": "q150",
+  "system": "gemini_alone",
+  "category": "tech_paragraph"
+ },
+ "r0230": {
+  "qid": "q150",
+  "system": "writer_alone",
+  "category": "tech_paragraph"
+ },
+ "r0231": {
+  "qid": "q151",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0232": {
+  "qid": "q151",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0233": {
+  "qid": "q151",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0234": {
+  "qid": "q151",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0235": {
+  "qid": "q151",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0236": {
+  "qid": "q152",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0237": {
+  "qid": "q152",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0238": {
+  "qid": "q152",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0239": {
+  "qid": "q152",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0240": {
+  "qid": "q152",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0241": {
+  "qid": "q153",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0242": {
+  "qid": "q153",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0243": {
+  "qid": "q153",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0244": {
+  "qid": "q153",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0245": {
+  "qid": "q153",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0246": {
+  "qid": "q155",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0247": {
+  "qid": "q155",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0248": {
+  "qid": "q155",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0249": {
+  "qid": "q155",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0250": {
+  "qid": "q155",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0251": {
+  "qid": "q156",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0252": {
+  "qid": "q156",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0253": {
+  "qid": "q156",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0254": {
+  "qid": "q156",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0255": {
+  "qid": "q156",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0256": {
+  "qid": "q157",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0257": {
+  "qid": "q157",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0258": {
+  "qid": "q157",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0259": {
+  "qid": "q157",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0260": {
+  "qid": "q157",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0261": {
+  "qid": "q158",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0262": {
+  "qid": "q158",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0263": {
+  "qid": "q158",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0264": {
+  "qid": "q158",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0265": {
+  "qid": "q158",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0266": {
+  "qid": "q160",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0267": {
+  "qid": "q160",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0268": {
+  "qid": "q160",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0269": {
+  "qid": "q160",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0270": {
+  "qid": "q160",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0271": {
+  "qid": "q161",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0272": {
+  "qid": "q161",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0273": {
+  "qid": "q161",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0274": {
+  "qid": "q161",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0275": {
+  "qid": "q161",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0276": {
+  "qid": "q162",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0277": {
+  "qid": "q162",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0278": {
+  "qid": "q162",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0279": {
+  "qid": "q162",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0280": {
+  "qid": "q162",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0281": {
+  "qid": "q163",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0282": {
+  "qid": "q163",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0283": {
+  "qid": "q163",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0284": {
+  "qid": "q163",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0285": {
+  "qid": "q163",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0286": {
+  "qid": "q165",
+  "system": "crag_plain",
+  "category": "translation"
+ },
+ "r0287": {
+  "qid": "q165",
+  "system": "crag_guards",
+  "category": "translation"
+ },
+ "r0288": {
+  "qid": "q165",
+  "system": "crag_gptoss",
+  "category": "translation"
+ },
+ "r0289": {
+  "qid": "q165",
+  "system": "gemini_alone",
+  "category": "translation"
+ },
+ "r0290": {
+  "qid": "q165",
+  "system": "writer_alone",
+  "category": "translation"
+ },
+ "r0291": {
+  "qid": "q166",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0292": {
+  "qid": "q166",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0293": {
+  "qid": "q166",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0294": {
+  "qid": "q166",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0295": {
+  "qid": "q166",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0296": {
+  "qid": "q167",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0297": {
+  "qid": "q167",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0298": {
+  "qid": "q167",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0299": {
+  "qid": "q167",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0300": {
+  "qid": "q167",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0301": {
+  "qid": "q168",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0302": {
+  "qid": "q168",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0303": {
+  "qid": "q168",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0304": {
+  "qid": "q168",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0305": {
+  "qid": "q168",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0306": {
+  "qid": "q169",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0307": {
+  "qid": "q169",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0308": {
+  "qid": "q169",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0309": {
+  "qid": "q169",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0310": {
+  "qid": "q169",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0311": {
+  "qid": "q170",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0312": {
+  "qid": "q170",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0313": {
+  "qid": "q170",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0314": {
+  "qid": "q170",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0315": {
+  "qid": "q170",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0316": {
+  "qid": "q171",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0317": {
+  "qid": "q171",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0318": {
+  "qid": "q171",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0319": {
+  "qid": "q171",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0320": {
+  "qid": "q171",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0321": {
+  "qid": "q172",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0322": {
+  "qid": "q172",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0323": {
+  "qid": "q172",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0324": {
+  "qid": "q172",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0325": {
+  "qid": "q172",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0326": {
+  "qid": "q173",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0327": {
+  "qid": "q173",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0328": {
+  "qid": "q173",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0329": {
+  "qid": "q173",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0330": {
+  "qid": "q173",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0331": {
+  "qid": "q174",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0332": {
+  "qid": "q174",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0333": {
+  "qid": "q174",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0334": {
+  "qid": "q174",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0335": {
+  "qid": "q174",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0336": {
+  "qid": "q175",
+  "system": "crag_plain",
+  "category": "everyday"
+ },
+ "r0337": {
+  "qid": "q175",
+  "system": "crag_guards",
+  "category": "everyday"
+ },
+ "r0338": {
+  "qid": "q175",
+  "system": "crag_gptoss",
+  "category": "everyday"
+ },
+ "r0339": {
+  "qid": "q175",
+  "system": "gemini_alone",
+  "category": "everyday"
+ },
+ "r0340": {
+  "qid": "q175",
+  "system": "writer_alone",
+  "category": "everyday"
+ },
+ "r0341": {
+  "qid": "q176",
+  "system": "crag_plain",
+  "category": "long_essay"
+ },
+ "r0342": {
+  "qid": "q176",
+  "system": "crag_guards",
+  "category": "long_essay"
+ },
+ "r0343": {
+  "qid": "q176",
+  "system": "crag_gptoss",
+  "category": "long_essay"
+ },
+ "r0344": {
+  "qid": "q176",
+  "system": "gemini_alone",
+  "category": "long_essay"
+ },
+ "r0345": {
+  "qid": "q176",
+  "system": "writer_alone",
+  "category": "long_essay"
+ },
+ "r0346": {
+  "qid": "q177",
+  "system": "crag_plain",
+  "category": "long_essay"
+ },
+ "r0347": {
+  "qid": "q177",
+  "system": "crag_guards",
+  "category": "long_essay"
+ },
+ "r0348": {
+  "qid": "q177",
+  "system": "crag_gptoss",
+  "category": "long_essay"
+ },
+ "r0349": {
+  "qid": "q177",
+  "system": "gemini_alone",
+  "category": "long_essay"
+ },
+ "r0350": {
+  "qid": "q177",
+  "system": "writer_alone",
+  "category": "long_essay"
+ },
+ "r0351": {
+  "qid": "q178",
+  "system": "crag_plain",
+  "category": "long_essay"
+ },
+ "r0352": {
+  "qid": "q178",
+  "system": "crag_guards",
+  "category": "long_essay"
+ },
+ "r0353": {
+  "qid": "q178",
+  "system": "crag_gptoss",
+  "category": "long_essay"
+ },
+ "r0354": {
+  "qid": "q178",
+  "system": "gemini_alone",
+  "category": "long_essay"
+ },
+ "r0355": {
+  "qid": "q178",
+  "system": "writer_alone",
+  "category": "long_essay"
+ },
+ "r0356": {
+  "qid": "q179",
+  "system": "crag_plain",
+  "category": "long_essay"
+ },
+ "r0357": {
+  "qid": "q179",
+  "system": "crag_guards",
+  "category": "long_essay"
+ },
+ "r0358": {
+  "qid": "q179",
+  "system": "crag_gptoss",
+  "category": "long_essay"
+ },
+ "r0359": {
+  "qid": "q179",
+  "system": "gemini_alone",
+  "category": "long_essay"
+ },
+ "r0360": {
+  "qid": "q179",
+  "system": "writer_alone",
+  "category": "long_essay"
+ },
+ "r0361": {
+  "qid": "q180",
+  "system": "crag_plain",
+  "category": "long_essay"
+ },
+ "r0362": {
+  "qid": "q180",
+  "system": "crag_guards",
+  "category": "long_essay"
+ },
+ "r0363": {
+  "qid": "q180",
+  "system": "crag_gptoss",
+  "category": "long_essay"
+ },
+ "r0364": {
+  "qid": "q180",
+  "system": "gemini_alone",
+  "category": "long_essay"
+ },
+ "r0365": {
+  "qid": "q180",
+  "system": "writer_alone",
+  "category": "long_essay"
+ }
+}

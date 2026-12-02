@@ -1,0 +1,563 @@
+{
+ "qwen3_24_prompts": {
+  "n": 24,
+  "all_pass": 12,
+  "rules": {
+   "R0.clean_end": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R0.no_repeat": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R0.no_leak": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.person": {
+    "pass_": 21,
+    "fail": 1,
+    "na": 2,
+    "info": 0,
+    "rate": 0.9545454545454546
+   },
+   "R1.sadhu": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.colloquial": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.danda": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.spelling": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_words": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_gloss": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.direct_open": {
+    "pass_": 24,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.refusal_exact": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 24,
+    "info": 0,
+    "rate": null
+   },
+   "R3.cited": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 24,
+    "info": 0,
+    "rate": null
+   },
+   "R3.supported": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 24,
+    "info": 0,
+    "rate": null
+   },
+   "R4.format": {
+    "pass_": 11,
+    "fail": 11,
+    "na": 2,
+    "info": 0,
+    "rate": 0.5
+   }
+  },
+  "tasks": {
+   "definition": {
+    "n": 5,
+    "all_pass": 1
+   },
+   "explain": {
+    "n": 8,
+    "all_pass": 7
+   },
+   "comparison": {
+    "n": 5,
+    "all_pass": 0
+   },
+   "list": {
+    "n": 1,
+    "all_pass": 0
+   },
+   "process": {
+    "n": 1,
+    "all_pass": 0
+   },
+   "rewrite": {
+    "n": 2,
+    "all_pass": 2
+   },
+   "other": {
+    "n": 2,
+    "all_pass": 2
+   }
+  },
+  "worst": {
+   "R4.format": [
+    [
+     "cs4",
+     "মেশিন লার্নিং হলো কৃত্রিম বুদ্ধিমত্তার একটি শাখা, যেখানে কম্পিউটার প্রশিক্ষণের মাধ্যমে নিজ",
+     "comparison: needs 2+ numbered parallel points '১।  ২।' on separate lines (found 0)"
+    ],
+    [
+     "cs5",
+     "অপারেটিং সিস্টেমের প্রধান কাজগুলো হলো হার্ডওয়্যার ও সফটওয়্যারের মধ্যে যোগসূত্র স্থাপন, ম",
+     "needs a numbered list '১।  ২।  ৩।' on separate lines (found 0)"
+    ],
+    [
+     "ph2",
+     "তাপগতিবিদ্যার প্রথম সূত্র অনুযায়ী, তাপ স্বতঃস্ফূর্তভাবে উত্তপ্ত বস্তু থেকে ঠান্ডা বস্তুতে",
+     "definition should be 1-2 sentences opening with a defining verb (got 2 sentences)"
+    ]
+   ],
+   "R1.person": [
+    [
+     "ma2",
+     "অন্তরীকরণ হলো এমন গণিতের একটি শাখা যা একটি ফাংশনের অন্তরজ বা পরিবর্তনের হার নির্ণয় করে। অ",
+     "first / second person: আমরা"
+    ]
+   ]
+  }
+ },
+ "qwen3_26_probe": {
+  "n": 26,
+  "all_pass": 14,
+  "rules": {
+   "R0.clean_end": {
+    "pass_": 24,
+    "fail": 2,
+    "na": 0,
+    "info": 0,
+    "rate": 0.9230769230769231
+   },
+   "R0.no_repeat": {
+    "pass_": 22,
+    "fail": 4,
+    "na": 0,
+    "info": 0,
+    "rate": 0.8461538461538461
+   },
+   "R0.no_leak": {
+    "pass_": 26,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.person": {
+    "pass_": 21,
+    "fail": 0,
+    "na": 5,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.sadhu": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.colloquial": {
+    "pass_": 24,
+    "fail": 1,
+    "na": 1,
+    "info": 0,
+    "rate": 0.96
+   },
+   "R1.danda": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.spelling": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_words": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_gloss": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.direct_open": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.refusal_exact": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R3.cited": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R3.supported": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R4.format": {
+    "pass_": 4,
+    "fail": 7,
+    "na": 15,
+    "info": 0,
+    "rate": 0.36363636363636365
+   }
+  },
+  "tasks": {
+   "other": {
+    "n": 10,
+    "all_pass": 8
+   },
+   "definition": {
+    "n": 7,
+    "all_pass": 1
+   },
+   "explain": {
+    "n": 2,
+    "all_pass": 2
+   },
+   "creative": {
+    "n": 4,
+    "all_pass": 1
+   },
+   "list": {
+    "n": 1,
+    "all_pass": 1
+   },
+   "chat": {
+    "n": 1,
+    "all_pass": 1
+   },
+   "comparison": {
+    "n": 1,
+    "all_pass": 0
+   }
+  },
+  "worst": {
+   "R0.no_repeat": [
+    [
+     "fmt_para",
+     "বর্ষাকাল হলো বাংলা মাস বৈশাখ থেকে আশার মাস আশ্বিন পর্যন্ত অবস্থানকারী ঋতু। এ ঋতুতে বৃষ্টির",
+     "repeated sentence: বন্যার ফলে বনাঞ্চলে প্রাণীরা বিপর্যস্ত হয়।"
+    ],
+    [
+     "fmt_dlg2",
+     "মোবাইল ফোন ব্যবহারের সুবিধা ও অসুবিধা নিয়ে দুই বন্ধুর মধ্যে একটি কথোপকথন নিন্মরূপ:  বন্ধু",
+     "repeated sentence: আমি যখন চাই তখন সাইটে যেতে পারি।"
+    ],
+    [
+     "fmt_story",
+     "কাঠুরিয়া বাড়ির সামনে বসে আছে। এটি একটি সৎ কাঠুরিয়া। এটি কখনো কাঁদে না। এটি কখনো ক্ষুধার",
+     "repeated sentence: এটি সবসময় সামান্য খায়।"
+    ]
+   ],
+   "R0.clean_end": [
+    [
+     "fmt_dlg2",
+     "মোবাইল ফোন ব্যবহারের সুবিধা ও অসুবিধা নিয়ে দুই বন্ধুর মধ্যে একটি কথোপকথন নিন্মরূপ:  বন্ধু",
+     "answer is empty or cut off (no closing ।)"
+    ],
+    [
+     "fmt_letter",
+     "প্রিয় প্রধান শিক্ষক সাহেব,  আমি আপনার কাছে একটি আবেদনপত্র পাঠাচ্ছি। আমার বাবা আমার জন্মদি",
+     "answer is empty or cut off (no closing ।)"
+    ]
+   ],
+   "R1.colloquial": [
+    [
+     "fmt_letter",
+     "প্রিয় প্রধান শিক্ষক সাহেব,  আমি আপনার কাছে একটি আবেদনপত্র পাঠাচ্ছি। আমার বাবা আমার জন্মদি",
+     "colloquial form: করছি"
+    ]
+   ],
+   "R4.format": [
+    [
+     "fmt_table",
+     "১। স্কেলার রাশি কেবল মান বা পরিমাণ নির্দেশ করে, দিক নির্দেশ করে না; যেমন দূরত্ব, দ্রুতি ও ",
+     "comparison: no introductory sentence before the numbered points"
+    ],
+    [
+     "fact2",
+     "নিউটনের গতির দ্বিতীয় সূত্র অনুযায়ী, কোনো বস্তুর ওপর ক্রিয়াশীল বলের ফলে বস্তুটির ত্বরণ ব",
+     "definition should be 1-2 sentences opening with a defining verb (got 3 sentences)"
+    ],
+    [
+     "fact3",
+     "পানির রাসায়নিক সংকেত H₂O। এটি দুটি হাইড্রোজেন পরমাণু ও একটি অক্সিজেন পরমাণুর সমন্বয়ে গঠি",
+     "definition should be 1-2 sentences opening with a defining verb (got 4 sentences)"
+    ]
+   ]
+  }
+ },
+ "llama_v2_probe": {
+  "n": 26,
+  "all_pass": 14,
+  "rules": {
+   "R0.clean_end": {
+    "pass_": 22,
+    "fail": 4,
+    "na": 0,
+    "info": 0,
+    "rate": 0.8461538461538461
+   },
+   "R0.no_repeat": {
+    "pass_": 26,
+    "fail": 0,
+    "na": 0,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R0.no_leak": {
+    "pass_": 25,
+    "fail": 1,
+    "na": 0,
+    "info": 0,
+    "rate": 0.9615384615384616
+   },
+   "R1.person": {
+    "pass_": 20,
+    "fail": 1,
+    "na": 5,
+    "info": 0,
+    "rate": 0.9523809523809523
+   },
+   "R1.sadhu": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.colloquial": {
+    "pass_": 24,
+    "fail": 1,
+    "na": 1,
+    "info": 0,
+    "rate": 0.96
+   },
+   "R1.danda": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R1.spelling": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_words": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R2.english_gloss": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.direct_open": {
+    "pass_": 25,
+    "fail": 0,
+    "na": 1,
+    "info": 0,
+    "rate": 1.0
+   },
+   "R3.refusal_exact": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R3.cited": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R3.supported": {
+    "pass_": 0,
+    "fail": 0,
+    "na": 26,
+    "info": 0,
+    "rate": null
+   },
+   "R4.format": {
+    "pass_": 4,
+    "fail": 7,
+    "na": 15,
+    "info": 0,
+    "rate": 0.36363636363636365
+   }
+  },
+  "tasks": {
+   "other": {
+    "n": 10,
+    "all_pass": 8
+   },
+   "definition": {
+    "n": 7,
+    "all_pass": 3
+   },
+   "explain": {
+    "n": 2,
+    "all_pass": 0
+   },
+   "creative": {
+    "n": 4,
+    "all_pass": 2
+   },
+   "list": {
+    "n": 1,
+    "all_pass": 0
+   },
+   "chat": {
+    "n": 1,
+    "all_pass": 1
+   },
+   "comparison": {
+    "n": 1,
+    "all_pass": 0
+   }
+  },
+  "worst": {
+   "R0.clean_end": [
+    [
+     "len3",
+     "সালোকসংশ্লেষণ হলো উদ্ভিদের সবচেয়ে গুরুত্বপূর্ণ জৈব রাসায়নিক প্রক্রিয়া, যেখানে সূর্যের আ",
+     "answer is empty or cut off (no closing ।)"
+    ],
+    [
+     "fmt_para",
+     "বর্ষাকাল হলো বছরের একটি মৌসুম, যখন বৃষ্টি বেশি হয় এবং প্রকৃতি নতুন জীবন ফিরিয়ে আনে। বাংল",
+     "answer is empty or cut off (no closing ।)"
+    ],
+    [
+     "fmt_letter",
+     "তারিখ: ১০ জানুয়ারি, ২০২৬  বরাবর প্রধান শিক্ষক সরকারি বালিকা উচ্চ বিদ্যালয়, ময়মনসিংহ  বি",
+     "answer is empty or cut off (no closing ।)"
+    ]
+   ],
+   "R4.format": [
+    [
+     "len3",
+     "সালোকসংশ্লেষণ হলো উদ্ভিদের সবচেয়ে গুরুত্বপূর্ণ জৈব রাসায়নিক প্রক্রিয়া, যেখানে সূর্যের আ",
+     "explanation should be 1-5 plain sentences (got 6, 0 numbered points)"
+    ],
+    [
+     "fmt_list",
+     "১. বায়ুদূষক যানবাহন ব্যবহার কমানো। ২. বায়ুদূষক কারখানা ও শিল্পকেন্দ্রে পরিচ্ছন্নতা বাড়া",
+     "needs a numbered list '১।  ২।  ৩।' on separate lines (found 0)"
+    ],
+    [
+     "fmt_table",
+     "১. স্কেলার রাশি মাত্র একটি মান ধারণ করে, যেমন তাপমাত্রা; ভেক্টর রাশি দৈর্ঘ্য, দিক ও কোণ সব",
+     "comparison: needs 2+ numbered parallel points '১।  ২।' on separate lines (found 0)"
+    ]
+   ],
+   "R1.person": [
+    [
+     "fmt_child",
+     "আকাশে বৃষ্টির মাঝে বৃষ্টির মাঝে অনেক ছোট ছোট পানির বৃত্ত আছে। সূর্যের গরম এই বৃত্তগুলোকে চ",
+     "first / second person: আমাদের"
+    ]
+   ],
+   "R1.colloquial": [
+    [
+     "fmt_story",
+     "এক সময় এক গ্রামে একটি বৃক্ষরোপণ অনুষ্ঠান হয়। সবাই নতুন গাছ লাগানোর জন্য এগিয়ে আসে, কিন্",
+     "colloquial form: করছি"
+    ]
+   ],
+   "R0.no_leak": [
+    [
+     "math2",
+     "দূরত্ব = বেগ × সময় = ৬০ কিলোমিটার/ঘণ্টা × ৩ ঘণ্টা = ১৮০ কিলোমিটার  উত্তর: ১৮০ কিলোমিটার প",
+     "prompt template text leaked into the answer"
+    ]
+   ]
+  }
+ }
+}

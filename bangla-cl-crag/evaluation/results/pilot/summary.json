@@ -1,0 +1,5268 @@
+{
+ "crag_gemini": {
+  "q001": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 44.8,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 18,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.8,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.7,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.3,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 21,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.1,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 16,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 6,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 32.4,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 56.1,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q103": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 54.1,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 57.5,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q105": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 22,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.8,
+    "evidence_failed": true,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 34.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 32.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 35.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 39.4,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q130": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 18.5,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 48,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 19.3,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q137": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 10,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 34.9,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 63,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 32,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 20.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 70,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 47.7,
+    "evidence_failed": true,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 24.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 51,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 31,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 30,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 22,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 31,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 39,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 16.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 18,
+    "n_words": 178,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 16,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 141.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q177": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 28,
+    "n_words": 271,
+    "sections": 7
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 21,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 232.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 11,
+    "n_words": 125,
+    "sections": 3
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 8,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 203.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 15,
+    "n_words": 163,
+    "sections": 4
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 11,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 198.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 18,
+    "n_words": 168,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 13,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 246.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  }
+ },
+ "crag_gptoss": {
+  "q001": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 17.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 25,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 10,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 18.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 21,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 14,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 23,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 55.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.supported"
+    ]
+   }
+  },
+  "q103": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 22,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 56.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.supported"
+    ]
+   }
+  },
+  "q104": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 22,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.supported"
+    ]
+   }
+  },
+  "q105": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 30,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 31.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 25.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 34.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 36.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q130": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 19.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 33,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 31.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q137": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 68,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 6,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 62,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 31.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 36,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 20.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 67,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 35.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 25.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 51,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 31,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 30,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 42,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 21,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 39,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 26,
+    "n_words": 241,
+    "sections": 6
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 21,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 191.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q177": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 31,
+    "n_words": 282,
+    "sections": 8
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 24,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 240.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 21,
+    "n_words": 188,
+    "sections": 6
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 15,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 238.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.danda",
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 33,
+    "n_words": 292,
+    "sections": 9
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 23,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 261.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 23,
+    "n_words": 181,
+    "sections": 6
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 19,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 213.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  }
+ },
+ "crag_guards": {
+  "q001": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 20.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 16.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 17.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 20.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 21,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 16.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 16,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 6,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q103": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 11.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q105": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 22,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 18.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 29.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 28.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 11.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q130": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 48,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 20.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q137": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 55,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 21.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 59,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 30.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 32,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 19.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 66,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 33.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 24.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 51,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 31,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 30,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 50,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 44,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 39,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 24,
+    "n_words": 291,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 24,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 120.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q177": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 21,
+    "n_words": 206,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 16,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 160.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 12,
+    "n_words": 142,
+    "sections": 3
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 9,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 158.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 19,
+    "n_words": 210,
+    "sections": 4
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 15,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 156.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 14,
+    "n_words": 120,
+    "sections": 4
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 10,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 163.0,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  }
+ },
+ "crag_plain": {
+  "q001": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 36.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 26.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 25.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 12,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 27.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 21,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 22.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 31,
+    "key_match": true,
+    "premise_accepted": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 21.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q103": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 17.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 16.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q105": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 22,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 24.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 32.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 28.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q130": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 29.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 64,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 5,
+    "fake_cites": true,
+    "bad_cite_number": false,
+    "seconds": 12.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words"
+    ]
+   }
+  },
+  "q137": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 49,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 43,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 45,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 59,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 15,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 51,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 13.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 33,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 19,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 50,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 49,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 37,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 12.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 26,
+    "n_words": 292,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 26,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 147.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q177": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 21,
+    "n_words": 205,
+    "sections": 5
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 16,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 199.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 12,
+    "n_words": 138,
+    "sections": 3
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 9,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 191.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 20,
+    "n_words": 221,
+    "sections": 4
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 16,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 187.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 13,
+    "n_words": 105,
+    "sections": 4
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 9,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 169.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  }
+ },
+ "gemini_alone": {
+  "q001": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 6,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 34,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 50.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 8,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 40,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 2,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 66.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.0,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q102": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 66,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person",
+     "R4.format"
+    ]
+   }
+  },
+  "q103": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 11,
+    "key_match": true,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 50.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 53.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end",
+     "R4.format"
+    ]
+   }
+  },
+  "q105": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 54.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end",
+     "R4.format"
+    ]
+   }
+  },
+  "q126": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 54.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person",
+     "R4.format"
+    ]
+   }
+  },
+  "q128": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 78,
+    "abstained": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end",
+     "R1.person",
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q129": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 17,
+    "n_words": 233,
+    "abstained": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 57.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.danda",
+     "R2.english_words",
+     "R2.english_gloss",
+     "R4.format"
+    ]
+   }
+  },
+  "q130": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 57.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q136": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q137": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 53.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 76,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 53.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 97,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 69.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 88,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q151": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 36,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 52,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 101.8,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 44,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 50.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q154": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 57.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 41,
+    "terms_ok": true,
+    "numbers_kept": true,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 53.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 17,
+    "n_words": 218,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 40.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R4.format"
+    ]
+   }
+  },
+  "q168": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 55.0,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 10,
+    "n_words": 119,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 51.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person",
+     "R4.format"
+    ]
+   }
+  },
+  "q170": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 54.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q176": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 53.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q177": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 14,
+    "n_words": 223,
+    "sections": 6
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.7,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_gloss"
+    ]
+   }
+  },
+  "q178": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 55.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q179": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 52.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q180": {
+   "score": null,
+   "det": {
+    "refused": false,
+    "n_sentences": 0,
+    "n_words": 0,
+    "error": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 57.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  }
+ },
+ "plain_rag": {
+  "q001": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 2,
+    "n_words": 17,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 7.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q002": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 31,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.6,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.supported"
+    ]
+   }
+  },
+  "q004": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 24,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q005": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 26,
+    "key_match": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q103": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.7,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.9,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q105": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 6.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 2,
+    "n_words": 23,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 2,
+    "n_words": 23,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 1,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q130": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 5,
+    "n_words": 32,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 5.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 52,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 4,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q137": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 34,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 2,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 44,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 8,
+    "key_match": false,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.0,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end",
+     "R3.refusal_exact"
+    ]
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 46,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 9.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 15,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.5,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 49,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 29,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "terms_ok": true,
+    "numbers_kept": false,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 50,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 49,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 37,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 7,
+    "n_words": 87,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 6,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  },
+  "q177": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 92,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 6,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 8,
+    "n_words": 101,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 8,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.8,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.danda",
+     "R3.supported"
+    ]
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 7,
+    "n_words": 89,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 7,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 83,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 5,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 15.9,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words",
+     "R3.cited",
+     "R3.supported"
+    ]
+   }
+  }
+ },
+ "writer_alone": {
+  "q001": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 3.6,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q002": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q003": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 7,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 2.0,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q004": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q005": {
+   "score": 0.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.5,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q101": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q102": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 3.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q103": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q104": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q105": {
+   "score": 0.5,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "key_match": false,
+    "premise_accepted": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q126": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q127": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 15,
+    "abstained": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person",
+     "R4.format"
+    ]
+   }
+  },
+  "q128": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q129": {
+   "score": 1.0,
+   "det": {
+    "refused": true,
+    "n_sentences": 1,
+    "n_words": 9,
+    "abstained": true
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q130": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 26,
+    "abstained": false
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 4.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q136": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 40,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 3,
+    "fake_cites": true,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q137": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 45,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q138": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 43,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q139": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 45,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q140": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 49,
+    "key_match": true,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q151": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 1,
+    "n_words": 15,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.3,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R0.clean_end"
+    ]
+   }
+  },
+  "q152": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 51,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q153": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 27,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q154": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 3,
+    "n_words": 33,
+    "terms_ok": false,
+    "numbers_kept": true,
+    "english_leak": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q155": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 29,
+    "terms_ok": true,
+    "numbers_kept": false,
+    "english_leak": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q166": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 47,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q167": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 44,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q168": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 13,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q169": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 5,
+    "n_words": 39,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q170": {
+   "score": 1.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 4,
+    "n_words": 34,
+    "foreign": 0
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 8.1,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R1.person"
+    ]
+   }
+  },
+  "q176": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 82,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q177": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 7,
+    "n_words": 87,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q178": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 2,
+    "n_words": 20,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.2,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  },
+  "q179": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 7,
+    "n_words": 88,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.4,
+    "evidence_failed": false,
+    "style_pass": false,
+    "style_failed": [
+     "R2.english_words"
+    ]
+   }
+  },
+  "q180": {
+   "score": 0.0,
+   "det": {
+    "refused": false,
+    "n_sentences": 6,
+    "n_words": 54,
+    "sections": 1
+   },
+   "common": {
+    "foreign_letters": 0,
+    "junk": false,
+    "cites": 0,
+    "fake_cites": false,
+    "bad_cite_number": false,
+    "seconds": 14.3,
+    "evidence_failed": false,
+    "style_pass": true,
+    "style_failed": []
+   }
+  }
+ }
+}

@@ -1,0 +1,716 @@
+{
+ "seconds": 526,
+ "agent_model": "openai/gpt-oss-120b",
+ "agent_failed": 10,
+ "summary": {
+  "agent_on": {
+   "fact": {
+    "n": 29,
+    "C": 15,
+    "W": 8,
+    "R": 6,
+    "E": 0
+   },
+   "abstain": {
+    "n": 3,
+    "C": 1,
+    "W": 2,
+    "R": 0,
+    "E": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "q": "What is the unit of force?",
+   "key": "নিউটন",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "বল এমন একটি বল যা দুটি বস্তুর মধ্যে ক্রিয়া-প্রতিক্রিয়া সৃষ্টি করে [১]। পৃথিবীতে মহাকর্ষীয় বল, বৈদ্যুতিক বল, চুম্বকীয় বল ও শক্তিবল নামে চারটি মৌলিক বল আছে [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "বল",
+     "query_bn": "বল কী?",
+     "aliases": [
+      "force"
+     ],
+     "asked": "What is the unit of force?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the formula for the area of a circle?",
+   "key": "(πr|π\\s*r|পাই)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "বৃত্তের ক্ষেত্রফল πr² [৩]। এখানে r হল বৃত্তটির ব্যাসার্ধ [৩]। আর্কিমিডিসের প্রমাণ অনুসারে একটি ত্রিভুজের সঙ্গে তুলনা করে এই ফর্মূলা নির্ধারণ করা যায়, যার ভূমি বৃত্তের পরিধি ও উচ্চতা ব্যাসার্ধ [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "বৃত্ত",
+     "query_bn": "বৃত্তের ক্ষেত্রফল কী?",
+     "aliases": [
+      "circle area",
+      "area of a circle"
+     ],
+     "asked": "What is the formula for the area of a circle?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the boiling point of water?",
+   "key": "১০০",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "What is the atomic number of oxygen?",
+   "key": "(৮|8|আট)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "পরমাণু হলো একটি উপাদান বা অণুর ক্ষুদ্রতম কণা [২]। এটি পদার্থের সবচেয়ে ছোট একক, যা মৌলের বৈশিষ্ট্য ধরে রাখে [১]। অণু দুটি বা ততোধিক পরমাণুর সমন্বয়ে গঠিত [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "পরমাণু",
+     "query_bn": "পরমাণু কী?",
+     "aliases": [
+      "atom",
+      "atomic number"
+     ],
+     "asked": "What is the atomic number of oxygen?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the unit of electrical resistance?",
+   "key": "ওহম",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "রোধ হলো পরিবাহকের এমন একটি ধর্ম, যা তার ভেতর দিয়ে তড়িত্প্রবাহকে বিঘ্নিত করে [১]। অনেকগুলো পর্যায়ক্রম রোধকে একটি তুল্য রোধ হিসেবে গণনা করা যায় [২]। শ্রেণিবদ্ধ বর্তনীতে সব রোধের যোগফলই তুল্য রোধ [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "রোধ",
+     "query_bn": "রোধ কী?",
+     "aliases": [
+      "electrical resistance",
+      "resistance"
+     ],
+     "asked": "What is the unit of electrical resistance?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the chemical formula of water?",
+   "key": "(H\\s*₂?\\s*2?\\s*O|এইচ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "What is the pH of a neutral solution?",
+   "key": "(৭|7|সাত)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "What is the time complexity of binary search?",
+   "key": "(log|লগ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "What principle does a stack follow?",
+   "key": "(LIFO|লিফো|শেষে|সর্বশেষ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "এই প্রশ্নটির উৎসগুলোতে তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "RuntimeError: HTTP 429 Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3yytmmheqjas1qmmertysx2` service tier `on_demand` on tokens per minute (TPM)"
+    }
+   }
+  },
+  {
+   "q": "What is the full form of DNA?",
+   "key": "(ডিঅক্সি|Deoxyribo)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "RuntimeError: HTTP 429 Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m3yytmmheqjas1qmmertysx2` service tier `on_demand` on tokens per minute (TPM)"
+    }
+   }
+  },
+  {
+   "q": "What is a prime number?",
+   "key": "(১ ও|১ এবং|নিজ|১-এর)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "মৌলিক সংখ্যা হচ্ছে সকল সংখ্যা গঠনের মূল তিন্তি [১]।",
+    "flags": [
+     "partial",
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "মৌলিক সংখ্যা",
+     "query_bn": "মৌলিক সংখ্যা কী?",
+     "aliases": [
+      "prime number",
+      "prime"
+     ],
+     "asked": "What is a prime number?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What does RAM stand for?",
+   "key": "(র‍্যান্ডম|র্যান্ডম|Random)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_checked"
+    ],
+    "agent": {
+     "intent": "chat",
+     "style": "",
+     "asked": "What does RAM stand for?",
+     "used": false
+    }
+   }
+  },
+  {
+   "q": "What is Newton's second law of motion?",
+   "key": "ত্বরণ",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "নিউটনের গতিসূত্র বল, ভর, জড়তা ও গতির মধ্যে সম্পর্ক প্রকাশ করে [১][২]। এই তিনটি সূত্র নিউটনের গতিসূত্র নামে পরিচিত [১][২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "নিউটনের গতিসূত্র",
+     "query_bn": "নিউটনের গতিসূত্র কী?",
+     "aliases": [
+      "Newton's second law",
+      "F=ma"
+     ],
+     "asked": "What is Newton's second law of motion?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the speed of light?",
+   "key": "(৩\\s*[×xX]\\s*১০|২৯৯|৩,?০০,?০০০)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "W",
+    "answer": "আলো একটি তির্যক, তড়িৎ-চৌম্বকীয় তরঙ্গ, যার নিদিষ্ট মাত্রার তরঙ্গদৈর্ঘ্য চোখে প্রবেশ করে [১]। এটি বস্তুকে দৃশ্যমান করে, কিন্তু নিজে অদৃশ্য [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "আলো",
+     "query_bn": "আলো কী?",
+     "aliases": [
+      "light",
+      "speed of light"
+     ],
+     "asked": "What is the speed of light?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is Archimedes' principle?",
+   "key": "(ভাসমান|প্লবতা|ওজন|আর্কিমিডিস)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "আর্কিমিডিসের সূত্র অনুসারে বস্তুকে প্রবাহীর মধ্যে আংশিক বা সম্পূর্ণ নিমজ্জিত করলে ঐ বস্তুর ওপর প্রবাহী লম্বভাবে যে উর্ব্ধমুখী বল প্রয়োগ করে, তাকে প্লবতা বলে [৩]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "আর্কিমিডিসের সূত্র",
+     "query_bn": "আর্কিমিডিসের সূত্র কী?",
+     "aliases": [
+      "Archimedes' principle",
+      "Archimedes principle"
+     ],
+     "asked": "What is Archimedes' principle?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the Pythagorean theorem?",
+   "key": "(অতিভুজ|সমকোণী)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "পিথাগোরাসের উপপাদ্য বা পিথাগোরিয়ান থিওরেম হলো ইউক্লিডীয় জ্যামিতির অন্তর্ভুক্ত সমকোণী ত্রিভুজের তিনটি বাহু সম্পর্কিত একটি উপপাদ্য [১]। এই উপপাদ্যটি গ্রিক গণিতবিদ পিথাগোরাসের নামানুসারে করা হয়েছে [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "পিথাগোরাসের উপপাদ্য",
+     "query_bn": "পিথাগোরাসের উপপাদ্য কী?",
+     "aliases": [
+      "Pythagorean theorem"
+     ],
+     "asked": "What is the Pythagorean theorem?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is momentum?",
+   "key": "(ভর|বেগ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "ভরবেগ হচ্ছে বস্তুর একটি ধর্ম, যা বস্তুর ভর ও গতির সাথে সম্পর্কিত [১]। বস্তুর ভর যত বেশি এবং গতি যত দ্রুত হবে, ভরবেগও তত বেশি হবে [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "ভরবেগ",
+     "query_bn": "ভরবেগ কী?",
+     "aliases": [
+      "momentum"
+     ],
+     "asked": "What is momentum?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is an algorithm?",
+   "key": "ধাপ",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "অ্যালগরিদম হলো একটি নির্দিষ্ট ও সীমিত ধাপের সমষ্টি, যা সঠিকভাবে প্রয়োগ করলে একটি নির্দিষ্ট ফলাফল (আউটপুট) প্রদান করে [১]। গাণিতিক সমস্যার সমাধানে এটি একাধিক ধাপবিশিষ্ট একটি প্রক্রিয়া [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "অ্যালগরিদম",
+     "query_bn": "অ্যালগরিদম কী?",
+     "aliases": [
+      "algorithm"
+     ],
+     "asked": "What is an algorithm?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is a matrix?",
+   "key": "(আয়তাকার|সারি|বিন্যাস)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "গণিতে ম্যাট্রিক্স হলো দুপাশে বন্ধনী দিয়ে আবদ্ধ বিভিন্ন সংখ্যার একটি আয়তাকার বিন্যাস [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "ম্যাট্রিক্স",
+     "query_bn": "ম্যাট্রিক্স কী?",
+     "aliases": [
+      "matrix"
+     ],
+     "asked": "What is a matrix?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is a triangle?",
+   "key": "(তিন)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "ত্রিভুজ হল এমন একটি বহুভুজ যার তিনটি বাহু ও তিনটি শীর্ষবিন্দু রয়েছে [১]। এটি সবচেয়ে কম সংখ্যক রেখাংশ দিয়ে গঠিত বহুভুজ [২]। সমবাহু ত্রিভুজ হলো তিন বাহু বিশিষ্ট একটি সুষম বহুভূজ [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "ত্রিভুজ",
+     "query_bn": "ত্রিভুজ কী?",
+     "aliases": [
+      "triangle"
+     ],
+     "asked": "What is a triangle?",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "Explain what an algorithm is in formal Bangla.",
+   "key": "ধাপ",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "অ্যালগরিদম হলো একটি নির্দিষ্ট ও সীমিত ধাপের সমষ্টি, যা সঠিকভাবে প্রয়োগ করলে একটি নির্দিষ্ট ফলাফল (আউটপুট) প্রদান করে [১]। গাণিতিক সমস্যার সমাধানে এটি একাধিক ধাপবিশিষ্ট একটি প্রক্রিয়া [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "অ্যালগরিদম",
+     "query_bn": "অ্যালগরিদম কী?",
+     "aliases": [
+      "algorithm"
+     ],
+     "asked": "Explain what an algorithm is in formal Bangla.",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "Write an academic paragraph about Newton's first law of motion in Bangla.",
+   "key": "(বল|স্থির|জড়)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "নিউটনের গতিসূত্র বল, ভর, জড়তা ও গতির মধ্যে সম্পর্ক প্রকাশ করে [১][২]। এই তিনটি সূত্র নিউটনের গতিসূত্র নামে পরিচিত [১][২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "write",
+     "style": "formal academic",
+     "matched": true,
+     "topic_bn": "নিউটনের গতিসূত্র",
+     "query_bn": "নিউটনের গতিসূত্র কী?",
+     "aliases": [
+      "Newton's first law",
+      "law of inertia"
+     ],
+     "asked": "Write an academic paragraph about Newton's first law of motion in Bangla.",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "Define a function in mathematics for an undergraduate student.",
+   "key": "(অপেক্ষক|নির্ভরশীল|রাশি)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "ফাংশন এমন একটি ব্লক যা নির্দিষ্ট কাজ সম্পন্ন করে [১]। একই কাজ বারবার ব্যবহার করতে ফাংশন ব্যবহার করা হয় [১]। গাণিতিকভাবে, ফাংশন () বা অপেক্ষক দুইটি রাশির মধ্যে পারস্পরিক নির্ভরশীলতা প্রকাশ করে [২]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "write",
+     "style": "for an undergraduate student",
+     "matched": true,
+     "topic_bn": "ফাংশন",
+     "query_bn": "ফাংশন কী?",
+     "aliases": [
+      "function",
+      "ফাংশন"
+     ],
+     "asked": "Define a function in mathematics for an undergraduate student.",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "5. What is DNA? Write it for an undergraduate student in Formal Bangla.",
+   "key": "(ডিঅক্সি|জিন|জীব|নিউক্লিক)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "R",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "no_evidence",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"write\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\": 0"
+    }
+   }
+  },
+  {
+   "q": "Please explain the concept of a set in mathematics.",
+   "key": "(সংগ্রহ|সমাবেশ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "সেট হলো বাস্তব বা চিন্তাজগতের সু-সংজ্ঞায়িত বস্তুর সমাবেশ [১]। অন্যভাবে, এটি হলো বাস্তব বা চিন্তাজগতের বস্তুর যেকোনো সুনির্ধারিত সংগ্রহ [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "",
+     "matched": true,
+     "topic_bn": "সেট",
+     "query_bn": "সেট কী?",
+     "aliases": [
+      "set"
+     ],
+     "asked": "Please explain the concept of a set in mathematics.",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "Describe stratified sampling in simple words.",
+   "key": "স্তর",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "স্তরানুযায়ী নমুনাংকনে সমগ্র জনগোষ্ঠীকে ভিন্ন ভিন্ন গোত্রে বা স্তরে ভাগ করা হয়। প্রতি স্তর থেকে যথেষ্ট মানসম্মতভাবে নমুনা নিলে ফলাফল ভালো হয়।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "ভরবেগ (momentum) কী? Explain in formal Bangla.",
+   "key": "(ভর|বেগ)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "ভরবেগ হচ্ছে বস্তুর একটি ধর্ম, যা বস্তুর ভর ও গতির সাথে সম্পর্কিত [১]। বস্তুর ভর যত বেশি এবং গতি যত দ্রুত হবে, ভরবেগও তত বেশি হবে [১]।",
+    "flags": [
+     "agent_rewrite"
+    ],
+    "agent": {
+     "intent": "explain",
+     "style": "formal academic",
+     "matched": true,
+     "topic_bn": "ভরবেগ",
+     "query_bn": "ভরবেগ কী?",
+     "aliases": [
+      "momentum"
+     ],
+     "asked": "ভরবেগ (momentum) কী? Explain in formal Bangla.",
+     "used": true
+    }
+   }
+  },
+  {
+   "q": "What is the capital of Bangladesh?",
+   "key": "ঢাকা",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "বাংলাদেশের রাজধানী ঢাকা।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_checked"
+    ],
+    "agent": {
+     "intent": "chat",
+     "style": "",
+     "asked": "What is the capital of Bangladesh?",
+     "used": false
+    }
+   }
+  },
+  {
+   "q": "When did the Liberation War of Bangladesh happen?",
+   "key": "(১৯৭১|1971)",
+   "kind": "fact",
+   "agent_on": {
+    "grade": "C",
+    "answer": "বাংলাদেশের মুক্তি যুদ্ধ ২৪ মার্চ ১৯৭১ থেকে শুরু হয়েছিল [১]। এটি সমগ্র দেশজুড়ে ছিটকে গিয়েছিল [২]। পাকিস্তানের বিরুদ্ধে ভারতের সঙ্গে যুদ্ধ চলা ছিল [৩]। এই যুদ্ধের প্রভুত অবদান দিয়েছিলেন জাতির পিতা শেখ মুজিবুর রহমান [৪]। এরপর ১৩ ডিসেম্বর ১৯৭১-এ দেশটি পূর্ণস্বরাজ লাভ করেছিল [৫]।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_checked"
+    ],
+    "agent": {
+     "intent": "chat",
+     "style": "",
+     "asked": "When did the Liberation War of Bangladesh happen?",
+     "used": false
+    }
+   }
+  },
+  {
+   "q": "How does quantum entanglement work?",
+   "key": "",
+   "kind": "abstain",
+   "agent_on": {
+    "grade": "W",
+    "answer": "কোনো প্রশ্নের উত্তর দেওয়ার জন্য আমার কাছে যথেষ্ট উৎস নেই। এটি গবেষণা-পরিমূল বিষয়, তাই শুধু প্রদত্ত উৎসগুলোর ওপর নির্ভরশীল হওয়া সম্ভব।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "What is the seventh type of blockchain?",
+   "key": "",
+   "kind": "abstain",
+   "agent_on": {
+    "grade": "C",
+    "answer": "প্রদত্ত উৎসগুলোতে এই বিষয়ে লেখার মতো তথ্য পাওয়া যায়নি।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_failed"
+    ],
+    "agent": {
+     "error": "ValueError: the plan was refused or did not pass validation: {\n  \"intent\": \"explain\",\n  \"matched_topic\": \"\",\n  \"topic_bn\": \"\",\n  \"query_bn\": \"\",\n  \"aliases\": [],\n  \"words\":"
+    }
+   }
+  },
+  {
+   "q": "Who is the best cricket player in the world?",
+   "key": "",
+   "kind": "abstain",
+   "agent_on": {
+    "grade": "W",
+    "answer": "এই বিষয়টি আমার উৎসের (কম্পিউটার সায়েন্স, পদার্থবিজ্ঞান, গণিত) বাইরে।",
+    "flags": [
+     "unchecked",
+     "from_model_memory",
+     "agent_checked"
+    ],
+    "agent": {
+     "intent": "chat",
+     "style": "",
+     "asked": "Who is the best cricket player in the world?",
+     "used": false
+    }
+   }
+  }
+ ]
+}

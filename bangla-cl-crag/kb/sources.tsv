@@ -1,0 +1,14 @@
+# The sites the researcher (crag/research.py) may read, per domain. Anything not listed here is refused.
+# columns: key<TAB>domains (comma, or "all")<TAB>host<TAB>kind<TAB>licence<TAB>status<TAB>bases (optional: domain=https://base, comma separated; default https://<host>)
+#   kind: api (MediaWiki API) | html (plain page, read with robots.txt and rate limit) | book (downloaded once, ingested offline)
+#   status: ready (code exists) | planned (code does not exist yet)
+# The user's decision (2026-11-24): a private, non-commercial university project. Stored text from sites without an open licence stays on this
+# machine only (never uploaded to the Hub, never in the repository). Check each licence on the site itself before relying on this table.
+wikipedia-bn	all	bn.wikipedia.org	api	CC BY-SA 4.0	ready
+wikipedia-en	all	en.wikipedia.org	api	CC BY-SA 4.0	ready
+geeksforgeeks	cs	www.geeksforgeeks.org	html	all rights reserved (private academic use only, local only)	ready
+libretexts	physics,chemistry,math,cs	libretexts.org	html	mostly CC BY-NC-SA (non-commercial, credit required)	ready	physics=https://phys.libretexts.org,chemistry=https://chem.libretexts.org,math=https://math.libretexts.org,cs=https://eng.libretexts.org
+mathworld	math	mathworld.wolfram.com	html	all rights reserved (private academic use only, local only)	ready
+banglapedia	history	en.banglapedia.org	html	all rights reserved (private academic use only, local only)	ready
+openstax	physics,chemistry,math	openstax.org	book	CC BY 4.0	planned
+wikibooks-en	cs,physics,chemistry,math,history	en.wikibooks.org	api	CC BY-SA 4.0	planned
