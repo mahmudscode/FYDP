@@ -1,76 +1,72 @@
-# FYDP: Bangla academic/technical LLM (Qwen3-8B-Base, QLoRA)
+# Training guide: Qwen3-8B-Base, two stages, QLoRA (updated 2026-12-07)
 
-**Read this first.** The active base model is `Qwen/Qwen3-8B-Base` (8.2B total parameters, about 6.95B excluding embeddings; this is the Qwen3 model closest to “7B”). Stage 1 and Stage 2 training run on Kaggle: use `notebooks/05k_stage1_kaggle.ipynb` and `notebooks/06k_stage2_kaggle.ipynb`. This file says what is already done, in what order to run the notebooks, and what to check at each step. Older Llama experiment notebooks and their recorded results remain historical; use the Qwen3 notebook path listed here.
+**Read this first.** The model is `Qwen/Qwen3-8B-Base` (8.2B parameters). The path that produced the served writer is: `05q` (Stage 1) → `11q` (check Stage 1) → `06q` (Stage 2) → `13q` (merge and GGUF). All four run on Kaggle (GPU T4, Internet On, `HF_TOKEN` in Kaggle Secrets for the private repos). Everything else in `notebooks/` is support work. `05k` and `06k` are earlier Qwen3 versions of Stage 1 and Stage 2 (Alpaca-style prompts, older instruction sets); they are kept for the record, **do not use them for a new run**. The Llama-3.1 notebooks were removed from the tree (git history, commit `4d7c8a2`).
 
-Run `00_environment_check`, `03_tokenizer_extension`, `04_evaluation`, and `07_generation_eval` locally when the model and data fit your PC. If 4-bit Qwen evaluation runs out of memory locally, use `08k_evaluation_kaggle` on Kaggle instead. Run `05k_stage1_kaggle`, `06k_stage2_kaggle`, and `08k_evaluation_kaggle` on Kaggle. Stage 1 and Stage 2 require a Kaggle GPU; set Internet On and add `HF_TOKEN` as a Kaggle Secret for the private dataset/checkpoint repo. The Kaggle setup uses Transformers 5.20.2, which supports Qwen3 (the model card requires Transformers 4.51 or newer).
+Results of this path are in [STATUS.md](STATUS.md). Final numbers: Stage 1 bits per character 1.268 → 1.190, MCQ unchanged (55.5% → 55.0%); Stage 2 trained 3 epochs on `pairs_v6.jsonl`.
 
-## 1. Where things stand
+## 1. The notebooks
 
-| Step | Notebook | Status |
-|---|---|---|
-| Environment check | `00_environment_check` | Run on every new PC |
-| Corpus audit | `01_corpus_audit` | Done (optional) |
-| Decontamination | `02_decontamination` | **Done.** 248 chunks flagged (about 0.12%), 184 of 4,235 SOMAJGYAAN questions (4.3%) have a matching 6-word phrase in the corpus. **Left in the data on purpose** (`WRITE_CLEAN = False`). BnMMLU was **not** checked (gated). Report this overlap in the write-up. Evidence: `data/decontam/flagged.csv` |
-| Tokenizer extension | `03_tokenizer_extension` | Rebuild for Qwen3. Output goes to `models/tokenizer_ext_qwen3-8b_8000/`; do not reuse the Llama tokenizer or embedding rows. |
-| Baseline evaluation | `04_evaluation` | **Check:** if `results/baseline_qwen3-8b.json` does not exist, run it first (see step 2 below) |
-| Stage 1 training | `05k_stage1_kaggle` | Run on Kaggle; first do the 20-step smoke test |
-| Stage 2 training | `06k_stage2_kaggle` | Run on Kaggle; first do the MEMTEST |
-| Generation quality | `07_generation_eval` | Written and tested on fake data only. 24 fixed prompts, automatic checks (repetition etc.), blind rating sheet and rubric. **Review the prompts and the rubric before the first real run** |
-| Final evaluation | `04_evaluation` again | After training |
-| Corpus rebuild | `10_corpus_pipeline` | Not needed. Only for rebuilding the corpus |
+| Step | Notebook | Where | What it does |
+|---|---|---|---|
+| Environment check | `00_environment_check` | local | Every line must say OK |
+| Corpus audit | `01_corpus_audit` | local | Optional |
+| Decontamination | `02_decontamination` | local | **Done.** 248 chunks flagged (about 0.12%); 184 of 4,235 SOMAJGYAAN questions (4.3%) have a matching 6-word phrase in the corpus. Left in the data on purpose (`WRITE_CLEAN = False`). BnMMLU was not checked (gated). Report the overlap. Evidence: `data/decontam/flagged.csv` |
+| Tokenizer extension | `03_tokenizer_extension` | local | Prototype only. **Not used in the final model:** Stage 1 ran with Qwen3's own tokenizer (the `_noext` run). Keep for the ablation story |
+| Baseline evaluation | `04_evaluation` | local | Base-model MCQ and bits per character (the "before" numbers) |
+| **Stage 1** | `05q_stage1_qwen3_kaggle` | Kaggle, about 7 to 8 h | LoRA on `batc_v5`, Qwen3 tokenizer, LR 1e-4, warmup 10%, mix 60/20/20 (core/general/web_tech), `TARGET_TOKENS = 3.3M`. Checkpoints are pushed to `mahmud1419/fydp-stage1-qwen3-ckpt-noext` |
+| **Check Stage 1** | `11q_evaluate_qwen3_kaggle` | Kaggle, about 2 to 3 h | Base vs Stage 1 adapter: MCQ, fair bits per character, generations. The decision rule is in the notebook. Writes `results/comparison_qwen3_stage1.json` |
+| **Stage 2** | `06q_stage2_chatml_kaggle` | Kaggle, about 7 h | Instruction tuning on top of the Stage 1 adapter (`START_FROM = 'noext'`) with `data/instruct/pairs_v6.jsonl` (ChatML, 3 epochs). Loss only on the assistant text and `<\|im_end\|>`. Output: `mahmud1419/fydp-stage2-qwen3-ckpt/stage2_qwen3_v6_chatml_from_noext` |
+| **Merge + GGUF** | `13q_merge_gguf_kaggle` | Kaggle, CPU only | Merges the adapter into bf16 `Qwen/Qwen3-8B-Base`, converts to GGUF (bf16 and Q4_K_M), tests three prompts with llama.cpp, uploads to `mahmud1419/fydp-stage2-qwen3-gguf`. Settings: Accelerator None, Internet On |
+| Generation eval | `07_generation_eval` | local | 24 fixed prompts, automatic checks (repetition etc.), blind rating sheet and rubric |
+| Kaggle evaluation | `08k_evaluation_kaggle` | Kaggle | Same as `04` when the local GPU is too small |
+| Rating analysis | `12_rating_analysis` | local | Reads the filled rating sheets |
+| Corpus rebuild | `10_corpus_pipeline` | local | Only for rebuilding the corpus |
+| Local Stage 2 | `06l_stage2_local` | local, 8 GB | Capped at 640 tokens; old Llama-era data. Not for the final model |
 
-Corpus used for training: `data/batc_v5` (200,012 train / 4,226 val chunks). Model: `Qwen/Qwen3-8B-Base` (public Hugging Face checkpoint).
+Kaggle uses Transformers 5.20.2, which supports Qwen3.
 
-## 2. What to do next, in order (for the current Kaggle workflow)
+## 2. Re-running the pipeline, in order
 
-**Before Kaggle Stage 1:** run `03_tokenizer_extension` locally, then upload its `models/tokenizer_ext_qwen3-8b_8000/` folder to the private `mahmud1419/fydp-project` dataset repo. Confirm that repo also contains `data/batc_v5/` and `data/benchmarks/`. Kaggle downloads those files in the Stage 1 setup cell.
+1. **Data on the Hub.** `mahmud1919/fydp-project` must contain `data/batc_v5/`, `data/benchmarks/` and `data/instruct/pairs_v6.jsonl`. After editing any data file, upload it before the Kaggle run (`scripts/hf_assets.py upload`, or `HfApi().upload_file`).
+2. **Baseline (once).** `04_evaluation` with `ADAPTER_DIR = None`. Writes `results/baseline_qwen3-8b.json`. Without it there is no "before" number.
+3. **Stage 1.** In `05q`, first `SMOKE_TEST = True` (20 steps). Read the last lines: peak GPU memory (well under 16 GB; if out of memory set `MICRO_BS = 2` and `GRAD_ACCUM = 32 // MICRO_BS`), tokens per second, and that the loss goes down and is not `nan`. Then `SMOKE_TEST = False`, Save & Run All. If the session dies, rerun all cells: it resumes from the Hub repo. Keep the session open until the last checkpoint is on the Hub.
+4. **Check Stage 1 with `11q`.** If MCQ accuracy or bits per character gets worse, stop and look at the numbers before Stage 2.
+5. **Stage 2.** In `06q`, first `MEMTEST = True` (3 steps on the longest conversations; prints memory and a time estimate; `MAX_LEN` is 2048), then `MEMTEST = False`, Save & Run All. fp16 on the T4: the notebook has a NaN guard after training.
+6. **Known behaviour of the Stage 2 model:** it trains fine but never emits its end token, so junk follows the answer. The app removes it with `crag/generator.cut_junk`. Retraining with `<|endoftext|>` as the end token (about 7 h) is optional.
+7. **Merge and serve.** Run `13q` (a local merge needs about 35 GB of disk). Download the 5 GB Q4_K_M file; the README shows the `lms import` and `lms load` commands.
+8. **Evaluate the whole system** with `bangla-cl-crag/evaluation/` (195 questions, resumable after a power cut) and `scripts/eval_e2e.py`. Notebook `07` is for the writer alone.
 
-1. **`00_environment_check`.** Every line must say OK. The base model is public. Kaggle still needs `HF_TOKEN` in Secrets for the private project-data repo. The Qwen base is public, so no gated-model approval is needed. If PyTorch cannot use the GPU locally, use the fix cell, restart the kernel, and rerun it.
-2. **`04_evaluation` (baseline), only if the baseline result is missing.** Keep `ADAPTER_DIR = None`, `BENCH = 'somajgyaan'`. It downloads the 16 GB model the first time. It writes `results/baseline_qwen3-8b.json`. Do this **before** training, otherwise there is no "before" number.
-3. **`05k_stage1_kaggle` smoke test.** Leave `SMOKE_TEST = True` and run all cells (20 steps). It selects a micro-batch based on the Kaggle GPU memory. Read the last lines it prints:
-   - `peak GPU memory`: must stay well under 16 GB. If you see a CUDA out-of-memory error, set `MICRO_BS = 2` and `GRAD_ACCUM = 32 // MICRO_BS`, restart the kernel, run again.
-   - `tokens/s` and `20M tokens would take ~X h`: decide from this whether the 20M-token default (`TARGET_TOKENS`) fits the time you have.
-   - The loss in the logs should go down, not stay flat or show `nan`.
-   - The three sample sentences at the end are only a sanity check after 20 steps. Gibberish is expected here.
-4. **`05k_stage1_kaggle` real run.** Set `SMOKE_TEST = False`, restart the kernel, run all cells. This is the long run. Checkpoints are pushed to the Qwen-specific private Hub repo every 50 steps. If the Kaggle session is interrupted, restart the notebook and run all cells again; it resumes from that repo. The final adapter is also saved under `models/stage1_qwen3-8b/final`. Keep the Kaggle session running until the checkpoint has reached the Hub. The result is `models/stage1_qwen3-8b/final` (adapter plus tokenizer).
-5. **Before `06`, make the instruction data (optional but strongly advised).** The Kaggle Stage 2 notebook uses your hand-written and reviewed instruction pairs plus the selected v2/v3 sets; review their status before training. Add hand-written pairs to `data/instruct/pairs_manual.jsonl`, one JSON object per line: `{"instruction": "...", "input": "", "output": "..."}`. Hand-check a sample.
-6. **`06k_stage2_kaggle` smoke test, then real run.** Run `MEMTEST = True` first, then `False` for training. By default this notebook instruction-tunes the Qwen base; change `START_FROM` to `noext` only if you ran the no-tokenizer-extension Stage 1 ablation. Its output is saved in the Qwen-specific Stage 2 repo.
-7. **Ablations (needed for the report).** The Stage 1 Kaggle notebook has two switches: `EXTEND_TOKENIZER = False` (plain base tokenizer, same amount of text) and `SHARE = {'core': 0.75, 'general': 0.25}` (no `web_tech`). Each gets its own folder (`_noext`, `_noweb`). Keep `TARGET_TOKENS`, `SEED` and `MAX_LEN` identical to the main run. These are two more full runs, so if time is short use a smaller `TARGET_TOKENS`, but the **same** value for all three runs.
-8. **`04_evaluation` on the trained model.** Set `ADAPTER_DIR = ROOT / 'models' / 'stage1_qwen3-8b' / 'final'` (or use `08k_evaluation_kaggle` for Kaggle evaluation) and change `RUN_NAME` (for example `stage1_qwen3-8b`) so it does not overwrite the baseline. The last cell lists all runs side by side: accuracy and bits per character. Compare with the baseline.
-9. **`07_generation_eval` for every model state** (base, Stage 1, Stage 2, each ablation). Change `RUN_NAME` and `ADAPTER_DIR` each time; it never overwrites a finished run. Then set `RUNS` and `BUILD_SHEET = True` to make the blind sheet, give a copy to at least **two raters** (`results/rating_sheet_<name>.csv`), and run the last cell. The rubric is inside the notebook. Technical Consistency = the `terminology` score.
+Instruction data is built by scripts, not by hand: `data/instruct/v6/build_v6.py` (rules in `data/instruct/v6/SPEC.md`). Earlier sets (`pairs_v2_claude.csv`, `pairs_full_v4.csv`) are kept but not used by the final model. Pairs written by Claude have not been reviewed pair by pair; the 2026-11-23 read-through of v3 is described in STATUS.md.
 
 ## 3. How to read the results
 
-- **Bits per character** is the fair comparison between the base and the extended tokenizer. Lower after training means the model fits Bangla academic text better.
-- **Accuracy** is on SOMAJGYAAN (social studies, so it is not a STEM test). Look at the `+/-` figure; small differences inside it mean nothing. Remember the 4.3% overlap noted above.
-- **Generation quality** (notebook 07) is the measure closest to the project goal. Look first at `distinct_4gram` (low means looping) and how many answers stopped by themselves.
-- Do not claim the model beats GPT-4o or TigerLLM. The honest claim is improvement over its own base on these measures.
-- If accuracy or bits per character gets **worse** after Stage 1, stop and send the numbers to Claude before running Stage 2.
+- **Bits per character** is the fair comparison between models with different tokenizers. Lower after training means a better fit to Bangla academic text.
+- **MCQ accuracy** is on SOMAJGYAAN (social studies, not STEM). Look at the paired test (McNemar) and the interval; small differences mean nothing. Remember the 4.3% overlap.
+- **Generation quality** is closest to the project goal. Look at `distinct_4gram` (low means looping) and how many answers stopped by themselves.
+- Do not claim the model beats GPT-4o or TigerLLM. The honest claim is improvement over its own base on these measures, and the RAG results in STATUS.md.
 
-## 4. When you are done
+## 4. When you are done on a borrowed PC
 
-1. Copy back to the HDD: `models/` (adapters and tokenizer), `results/`, and any notebook outputs you want to keep.
-2. Do not copy `.hf_cache/` (16 GB) unless you want it.
-3. **Log out of Hugging Face on the friend's PC.** In a notebook: `from huggingface_hub import logout; logout()`. Revoke the token at huggingface.co/settings/tokens if you will not use it again.
-4. Send the printed outputs (smoke test numbers, final loss, `results/*.json`) to Claude to check.
+1. Copy back `models/`, `results/` and any outputs you want. Do not copy `.hf_cache/` (16 GB).
+2. Log out of Hugging Face: `from huggingface_hub import logout; logout()`. Revoke the token at huggingface.co/settings/tokens if you will not use it again.
 
-## 5. Known gaps (not done)
+## 5. Known gaps
 
 - `web_tech` (34,959 docs) is noisy; only a 12-document spot check was done.
-- Only 164 journal/textbook records (about 17M characters) are real academic text. More is needed.
+- Only 164 journal and textbook records (about 17M characters) are real academic text.
 - BnMMLU contamination and evaluation need gated access (https://huggingface.co/datasets/samanjoy2/BnMMLU).
-- Instruction data does not exist yet apart from the templates. **Still to do by hand: 200 to 500 pairs** in `data/instruct/pairs_manual.jsonl`. Do not copy the notebook 07 prompts into it.
-- Raters for notebook 07 must be found, and the 24 prompts reviewed.
-- The Stage 1 recipe has never been run end to end, so treat the smoke test as the real test of the code.
+- The 24 generation prompts and the rubric in `07` have had one reader, and a second rater has not been found.
+- Stage 1 and Stage 2 ablations on the tokenizer extension and on dropping `web_tech` were not run (only the `_noext` run exists).
 
 ## 6. Where things are
 
 | What | Path |
 |---|---|
 | Training data | `data/batc_v5/train.jsonl`, `val.jsonl` |
+| Instruction pairs | `data/instruct/pairs_v6.jsonl` |
 | Data cards | `data/README.md`, `data/batc_v5/README.md` |
 | Benchmarks | `data/benchmarks/` |
-| Extended tokenizer | `models/tokenizer_ext_qwen3-8b_8000/` |
-| Stage 1 / Stage 2 outputs | Kaggle local outputs under `models/`; private Hub checkpoint repos `mahmud1419/fydp-stage1-qwen3-ckpt` and `mahmud1419/fydp-stage2-qwen3-ckpt` |
-| Evaluation results | `results/*.json`, `results/generations_*.json`, `results/rating_sheet*.csv` |
-| Pipeline and to-do list | `docs/PIPELINE.md` |
+| Checkpoint repos (private) | `mahmud1919/fydp-stage1-qwen3-ckpt-noext`, `mahmud1919/fydp-stage2-qwen3-ckpt`, `mahmud1919/fydp-stage2-qwen3-gguf` |
+| Served writer | `models/fydp-stage2-qwen3-gguf/` (from Hugging Face) |
+| Evaluation results | `results/`, and `bangla-cl-crag/evaluation/results/` for the RAG system |
+| Status and pipeline | `docs/STATUS.md`, `docs/PIPELINE.md` |

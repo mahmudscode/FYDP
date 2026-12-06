@@ -1,7 +1,7 @@
-# TB-LLM pipeline and to-do list
+# FYDP pipeline and to-do list
 
 Project: *Domain-Specific Fine-Tuned LLM for Bangla Academic and Technical Writing* (FYDP, Daffodil International University).
-Status as of 2026-10-22. Source for the plan: Title Phase and Phase-I reports; numbers below come from the repo and those reports.
+Status as of 2026-12-07. Numbers come from [STATUS.md](STATUS.md) and the repo. The RAG system has its own detailed pipeline description in `bangla-cl-crag/docs/PIPELINE.md`.
 
 ![pipeline](pipeline.png)
 
@@ -12,47 +12,42 @@ Status as of 2026-10-22. Source for the plan: Title Phase and Phase-I reports; n
 | # | Stage | Status | Evidence |
 |---|---|---|---|
 | 1-2 | Corpus (BATC) | Done, with gaps | `data/batc_v5/`: 200,012 train / 4,226 val chunks. See `data/README.md` |
-| 5 | Tokenizer extension | Prototype | 6,097 tokens added; technical-term fragmentation 11.40 -> 8.90 sub-tokens (Phase-I report) |
-| 7 | Continued pretraining (LoRA + embeddings) | Prototype | Qwen2.5-1.5B-Instruct, Colab T4, 3,246 steps; output not factually reliable |
-| 3, 4, 6, 8-11 | everything else | Not started | nothing in the repo |
+| 3 | Baseline | Done | Qwen3-8B base: MCQ 55.5%, 1.268 bits per character (Llama-3.1-8B: 45.6%, 1.288) |
+| 4 | Stage 1 | Done | Qwen3 + QLoRA (`05q`, `11q`): 1.190 bits per character, MCQ 55.0% (no change). Hurt Llama on every run, so the project moved to Qwen3 on 2026-11-23 |
+| 5-6 | Instruction data, Stage 2 | Done | `pairs_v6.jsonl` (2,062 ChatML pairs), `06q`, merged and converted with `13q` to a 5 GB GGUF |
+| 7 | CL-CRAG system | Done | `bangla-cl-crag/`, 251 unit tests |
+| 8 | Backend LLM | Done, limited by free-tier quota | Gemini chain and GPT-OSS on Groq; falls back to rules when the quota is gone |
+| 9 | Evaluation | Mostly done | 195 questions: full system 81.8% (85.9% corrected keys), reranked RAG 70.3%, plain RAG 41.6% |
+| 10 | Report and release | In progress | `report/` (73 pages, placeholders left), public Hugging Face repo and one-command setup |
+
+Tokenizer extension (6,097 then 8,000 added tokens, fragmentation 10.57 to 3.05 on held-out terms) is a finished prototype but **not part of the final model**.
 
 ## To do (in order)
 
-### A. Corpus (finish before training)
-- [ ] **Real academic text.** Only 95 journal and 69 textbook records exist (about 17M chars). Get more from the Bangla Academy journals portal (`https://journal.banglaacademy.gov.bd/`, cited in the Phase-I report) and Bangla theses. Get permission or confirm the licence first; BanglaJOL says copyright stays with each journal or author.
-- [ ] **Review `web_tech`.** Read about 100 random docs, then raise the classifier threshold (0.90 -> 0.95) or add a second filter for marketing and general news. Only a 12-doc spot check has been done.
-- [ ] **Decontaminate.** SOMAJGYAAN is built from national curriculum textbooks, and BATC contains NCTB textbooks. Check n-gram overlap against BnMMLU and SOMAJGYAAN items and remove or report overlaps.
-- [ ] **Coverage check.** Count CS, Physics and Research Methodology content in `core` (the declared scope). Unmeasured so far.
-- [ ] **Fill provenance TODOs** in `data/README.md` (dump dates, news outlets, licences).
-- [ ] **Update the Phase-I numbers.** The report says 486,969 records, 0.04% academic and 61.2% "technical-filtered" news. The stricter v4 filter rejected 261k of the 268k news records. Report the v5 figures.
+### A. Finish the report
+- [ ] Fill the placeholders in `report/` and rebuild (`report/run_build.sh`).
+- [ ] State the limits listed in STATUS.md (one-reader grading, regex keys, quota-dependent backend, SOMAJGYAAN overlap, BnMMLU unchecked).
+- [ ] Keep the claim measurable: improvement over the model's own base and over plain RAG. No claim of beating GPT-4o or TigerLLM.
 
-### B. Baseline before any training
-- [ ] Run the chosen base model (Llama-3.1-8B) on BnMMLU (STEM subset) and SOMAJGYAAN. These are the "before" numbers.
-- [ ] Measure perplexity of the base model on a held-out academic set (`val.jsonl`, `core` tier).
+### B. Evaluation
+- [ ] Clean re-run of false-premise, everyday and essay categories with a fresh backend quota (about 40 questions, 60,000 tokens per model).
+- [ ] Finish the `backend_alone` baseline (116 of 195 questions done).
+- [ ] Second human rater for the blind sheets (`results/rating_stage2/`); then run `12_rating_analysis`. Without it, report no rubric results.
+- [ ] Fill `bangla-cl-crag/data/eval/router_eval_template.csv` (44 rows) to test the router agent fairly.
 
-### C. Tokenizer
-- [ ] Scale the extension to the target model (Phase-I plan: 10-26). Try 16k-32k tokens; TituLM added 48k.
-- [ ] Measure fertility on **held-out** text and on general Bangla (tokens per word), not only on terms drawn from the training corpus.
-- [ ] Initialize new embeddings as the mean of each token's old sub-token embeddings, then check whether the frozen-body warm-start is still needed.
+### C. System weaknesses to fix or document
+- [ ] Essays: sections without evidence are skipped, so essays stay short (0 to 1 of 5 pass).
+- [ ] Translation of technical terms outside the reviewed glossary (129 rows).
+- [ ] Optional: retrain Stage 2 with `<|endoftext|>` as the end token (about 7 h on a T4) to remove the need for `cut_junk`.
+- [ ] Windows test of `setup.bat` and `run_app.bat` (not done).
 
-### D. Stage 1: continued pretraining (Phase-I plan: 11-26)
-- [ ] Move from the free T4 to a rented 24 GB GPU (QLoRA on 8B). Add the compute cost to the budget; the Phase-I budget shows 4,500 BDT total.
-- [ ] Train on the corpus mix (`core` + `web_tech` + a replay share of `general`). Train embeddings and LM head as well as LoRA.
-- [ ] Save checkpoints to the Hugging Face Hub (Drive already lost writes once). Log runs (loss, seed, config).
-
-### E. Stage 2: instruction tuning
-- [ ] Build 2-5k Bangla academic prompt/response pairs (summarize, rewrite formally, define terms, explain), generated from `core` documents. Hand-check a sample.
-- [ ] Train Stage 2 on top of the Stage 1 checkpoint.
-
-### F. Evaluation and report (Phase-I plan: 12-26)
-- [ ] BnMMLU-HARD and SOMAJGYAAN after training, compared against the baseline from B.
-- [ ] Define the "Technical Consistency" rubric (criteria, 1-5 scale, number of raters) and run it on a fixed prompt set.
-- [ ] Compare against GPT-4o and TigerLLM (API cost needs budgeting).
-- [ ] Reword the outcome claim to be measurable: improvement over the model's own base on the BnMMLU STEM subset, plus fewer terminology errors by the rubric. Beating GPT-4o by 15-20% is not a safe promise for a 7-8B QLoRA model.
-- [ ] Write up, with the corpus card and the limits (machine-translated `translated` tier, noisy `web_tech`).
+### D. Corpus gaps (carried over from the Phase-I plan)
+- [ ] More real academic text (only 164 journal and textbook records, about 17M characters). Check licences first.
+- [ ] Read about 100 random `web_tech` documents; raise the classifier threshold if needed.
+- [ ] Fill provenance TODOs in `data/README.md`.
+- [ ] BnMMLU decontamination once gated access is granted.
 
 ## Known risks
-- The Phase-I sample outputs show repetition and wrong facts. No quantitative result exists yet, so the Stage 1 recipe is not validated.
-- A larger vocabulary makes the embeddings and LM head expensive to train on 24 GB. Use 8-bit or paged optimizers and gradient checkpointing.
-- Continued pretraining on raw text can weaken chat behavior of an instruct base. Decide between the base and instruct checkpoints before Stage 1.
-- Free-tier sessions of 1-2 hours cannot finish an 8B run.
+- The fine-tuned writer alone invents facts. Answers are only as reliable as retrieval, the grader and the refusal rules.
+- Free-tier API quotas change; a demo should be rehearsed the day before, not run in full.
+- Continued pre-training can help or hurt depending on the base model (Llama worse, Qwen3 better on bits per character, flat on MCQ). Do not generalise.

@@ -100,7 +100,7 @@ FYDP/
 │   ├── kb/, data/         verified knowledge base and its sources
 │   ├── rag_corpus/        corpus build scripts; passages/ and index/ come from Hugging Face
 │   ├── evaluation/, reports/, scripts/   evaluation sets, measured results, helper scripts
-│   ├── tests/             228 unit tests
+│   ├── tests/             251 unit tests
 │   ├── docs/              architecture, verification, evaluation, deployment
 │   └── mac_bundle/        extra notes for a MacBook launcher
 ├── notebooks/             training and evaluation, in numbered order

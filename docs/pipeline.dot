@@ -3,28 +3,25 @@ digraph TBLLM {
   node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, margin="0.18,0.10"];
   edge [color="#555555", arrowsize=0.8];
 
-  title [shape=plaintext, style="", fontsize=16, label=<<b>TB-LLM pipeline: Domain-specific Bangla academic &amp; technical LLM</b><br/><font point-size="11">status as of 2026-10-22</font>>];
+  title [shape=plaintext, style="", fontsize=16, label=<<b>FYDP pipeline: Bangla academic &amp; technical writing helper</b><br/><font point-size="11">status as of 2026-12-07</font>>];
 
-  src [fillcolor="#d9ead3", label="1. Sources\nBangla Wikipedia/Wikibooks | NCTB textbooks\nBangla Academy journals | news (Kaggle) | TituLM corpus"];
-  corpus [fillcolor="#b6d7a8", label="2. BATC corpus build  [DONE]\nclean, OCR fix, dedupe, tier -> batc_v5\n(core 89M + general 445M + web_tech 160M chars)"];
-  gaps [fillcolor="#f4cccc", label="3. Corpus gaps  [TODO]\nmore real journals/theses | review web_tech by hand\ndecontaminate vs BnMMLU / SOMAJGYAAN"];
-  base [fillcolor="#f4cccc", label="4. Baseline evaluation  [TODO]\nbase model on BnMMLU + SOMAJGYAAN\nheld-out academic perplexity"];
-  tok [fillcolor="#fff2cc", label="5. Tokenizer extension  [PROTOTYPE]\n6,097 tokens, fragmentation 11.4 -> 8.9\nscale up, test on held-out text"];
-  init [fillcolor="#f4cccc", label="6. Embedding init  [TODO]\nnew tokens = mean of old sub-token embeddings"];
-  cpt [fillcolor="#fff2cc", label="7. Stage 1: continued pretraining  [PROTOTYPE]\nQLoRA + embeddings; done on Qwen2.5-1.5B (T4)\nscale to Llama-3.1-8B (24 GB GPU)"];
-  ins [fillcolor="#f4cccc", label="8. Instruction data  [TODO]\n2-5k Bangla academic prompt/response pairs\nhuman-checked sample"];
-  sft [fillcolor="#f4cccc", label="9. Stage 2: technical instruction tuning  [TODO]"];
-  ev [fillcolor="#f4cccc", label="10. Final evaluation  [TODO]\nBnMMLU-HARD | SOMAJGYAAN | Technical Consistency rubric\ncompare: own base model, GPT-4o, TigerLLM"];
-  rep [fillcolor="#d9d9d9", label="11. Report + release (model, tokenizer, corpus card)"];
+  src [fillcolor="#d9ead3", label="1. Sources\nBangla Wikipedia/Wikibooks | NCTB textbooks\nBangla Academy journals | news | TituLM corpus"];
+  corpus [fillcolor="#b6d7a8", label="2. BATC corpus  [DONE]\nclean, dedupe, tier -> batc_v5 (200,012 train chunks)\ndecontaminated vs SOMAJGYAAN (4.3% overlap reported)"];
+  base [fillcolor="#b6d7a8", label="3. Baseline evaluation  [DONE]\nQwen3-8B base: MCQ 55.5%, 1.268 bits/char\n(Llama-3.1-8B: 45.6%, 1.288)"];
+  s1 [fillcolor="#b6d7a8", label="4. Stage 1: continued pre-training  [DONE]\nQwen3-8B-Base + QLoRA, Qwen3 tokenizer (05q)\n1.268 -> 1.190 bits/char, MCQ unchanged (11q)"];
+  ins [fillcolor="#b6d7a8", label="5. Instruction data  [DONE]\npairs_v6: 2,062 ChatML conversations\nwrite from sources, refuse, translate"];
+  s2 [fillcolor="#b6d7a8", label="6. Stage 2: instruction tuning  [DONE]\n06q, 3 epochs; 13q merge -> GGUF Q4_K_M (5 GB)\nserved in LM Studio"];
+  rag [fillcolor="#b6d7a8", label="7. CL-CRAG system  [DONE]\nrouter | hybrid retriever (2.2M passages) | bge reranker\ngrader | writer | verifier | glossary | web research"];
+  be [fillcolor="#fff2cc", label="8. Backend LLM (Gemini / GPT-OSS)  [DONE, quota-limited]\npicks and checks quotes; never writes or supplies facts"];
+  ev [fillcolor="#fff2cc", label="9. Evaluation  [MOSTLY DONE]\n195 questions: full system 81.8%, reranked RAG 70.3%\nTODO: clean re-run, second human rater, rubric"];
+  rep [fillcolor="#fff2cc", label="10. Report + release  [IN PROGRESS]\n73-page report, placeholders to fill; HF repo + setup scripts"];
 
   title -> src [style=invis];
-  src -> corpus -> gaps;
-  gaps -> tok; gaps -> base;
-  tok -> init -> cpt; base -> cpt [style=dashed, label=" compare against"];
-  cpt -> sft; ins -> sft; gaps -> ins [style=dashed];
-  sft -> ev -> rep; base -> ev [style=dashed];
+  src -> corpus; corpus -> base; corpus -> s1; base -> s1 [style=dashed, label=" compare"];
+  s1 -> s2; ins -> s2; s2 -> rag; rag -> be [dir=both]; rag -> ev; be -> ev [style=dashed];
+  base -> ev [style=dashed]; ev -> rep;
 
   subgraph cluster_legend { label="Legend"; fontname="Helvetica"; fontsize=10; style=rounded; color="#999999";
-    l1 [fillcolor="#b6d7a8", label="done", fontsize=9]; l2 [fillcolor="#fff2cc", label="prototype only", fontsize=9];
-    l3 [fillcolor="#f4cccc", label="not started", fontsize=9]; l1 -> l2 -> l3 [style=invis]; }
+    l1 [fillcolor="#b6d7a8", label="done", fontsize=9]; l2 [fillcolor="#fff2cc", label="partly done / open items", fontsize=9];
+    l1 -> l2 [style=invis]; }
 }

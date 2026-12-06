@@ -1,8 +1,44 @@
-# FYDP status: done and to do (2026-11-21)
+# FYDP status (current as of 2026-12-07)
 
+**What the project is now:** a Bangla academic and technical **writing helper**, not a question-answering bot. A fine-tuned `Qwen/Qwen3-8B-Base` writer (QLoRA, two stages) sits inside a retrieval pipeline (CL-CRAG) that finds sources, grades them, writes with citations and refuses when the sources do not support the request. A backend LLM (Gemini or GPT-OSS on Groq) picks and checks quotes but never writes the answer or supplies a fact.
+Everything below the "Historical log" line is dated and kept as the record; the Llama-3.1 sections (old 1 to 4) are superseded.
+
+## Current state (one page)
+
+| Part | State | Where |
+|---|---|---|
+| Base model | `Qwen/Qwen3-8B-Base` (Llama-3.1-8B was dropped on 2026-11-23: Stage 1 hurt it on every run) | `notebooks/05q`, `06q`, `11q`, `13q` |
+| Stage 1 (continued pre-training) | Done. MCQ 55.5% to 55.0% (no change, p = 0.68); bits per character 1.268 to 1.190 (better on 298 of 300 documents) | `results/`, `mahmud1419/fydp-stage1-qwen3-ckpt-noext` |
+| Stage 2 (instruction tuning) | Done, `pairs_v6.jsonl` (2,062 ChatML pairs, 3 epochs, 354 steps). The model never emits its end token, so `crag/generator.cut_junk` cuts the junk after the answer | `mahmud1419/fydp-stage2-qwen3-ckpt` |
+| Served writer | GGUF Q4_K_M (5 GB) in LM Studio as `fydp-stage2-qwen3`; setup downloads it to `models/fydp-stage2-qwen3-gguf/` | README "Run the RAG app" |
+| RAG system | Built and running: router, hybrid retriever (index of 2.2M passages), bge-reranker-v2-m3 grader, writer client, verifier, term glossary for translation, web research with source allowlist, conversation history, FastAPI app and web page | `bangla-cl-crag/` (docs in `bangla-cl-crag/docs/`) |
+| Evaluation | 195 questions, keys reviewed by the user. Full system 81.8% (85.9% with corrected keys); reranked RAG 70.3%; plain RAG 41.6%. Reranking is most of the gain; corrective RAG over reranked RAG is not significant (p = 0.23); full system over reranked RAG +10.0 points (p = 0.0008) | `bangla-cl-crag/evaluation/`, `reports/` |
+| Tests | 251 unit tests collected in `bangla-cl-crag/tests` (no models or network needed) | `python -m pytest -q` |
+| Report | DIU template, 73 pages, with an interface walkthrough; placeholders still to fill | `report/` (docx, pdf, build scripts) |
+| Repo layout | Restructured 2026-12-02: clean tree, one-command setup (`setup.sh` / `.bat` / `.command`), large files on a public Hugging Face repo via `scripts/hf_assets.py` | README.md |
+
+### Known limits
+- The writer still invents facts from memory; RAG and the refusal rules are what keep answers grounded. Translation of technical terms outside the reviewed glossary (129 rows) is weak (4/7 with term suggestion against 2/7 without; net zero over the 30 items).
+- Essays: 0 to 1 of 5 pass the strict key (too short, sections without evidence are skipped).
+- Backend scores depend on free-tier quota (Groq 200,000 tokens a day per model, Gemini 20 requests a day for the newest model). A failing backend step silently falls back to the rule-based answer. Rehearse the day before a demo.
+- `backend_alone` baseline is only partly run (116 of 195 questions).
+- Answers have not been graded by a second human; the 24-prompt hand grading is one reader, not blind.
+- BnMMLU was never checked for contamination (gated). SOMAJGYAAN overlap: 184 of 4,235 questions (4.3%) left in the corpus on purpose; report it.
+
+### To do
+1. Fill the report placeholders and rebuild it (`report/run_build.sh`).
+2. Re-run the false-premise, everyday and essay categories with a fresh backend quota for clean numbers; finish `backend_alone`.
+3. Optional: retrain Stage 2 with `<|endoftext|>` as the end token (about 7 h on a T4) so `cut_junk` is not needed.
+4. Get a second human rater for blind grading (`results/rating_stage2/` holds the rubric and sheets).
+5. Fill the router evaluation template (`bangla-cl-crag/data/eval/router_eval_template.csv`, 44 rows).
+
+---
+
+# Historical log
+
+## Llama-3.1 phase (2026-11-21, superseded by Qwen3; kept for the record)
 Bangla academic LLM: **Llama-3.1-8B + QLoRA**. Stage 1 continues pre-training on Bangla text. Stage 2 is instruction tuning. RAG supplies the facts.
-Hub (all private, user `mahmud1419`): `fydp-project` (data), `fydp-results` (answers), `fydp-stage2-ckpt` (adapters), `fydp-stage1-*-ckpt`.
-
+Hub (all private, user `mahmud1419`): `fydp-project` (data), `fydp-results` (answers), `fydp-stage2-ckpt` (adapters), `fydp-stage1-*-ckpt`. Note: the Llama notebooks were removed from the tree on 2026-12-02 (git history, commit `4d7c8a2`); `05k`/`06k` now point at Qwen3 and the `q` notebooks are the ones that produced the final model.
 ---
 
 ## 1. Done
@@ -306,3 +342,8 @@ The user clarified: not a question-answering system. v5 trained extractive copyi
 - Report: new section 4.4.1 "Interface Walkthrough" with six real screenshots (`report/figures/ui_*.png`: factual answer with source panel, false-premise correction with trace, same question with backend off, translation with glossary and meaning-check flags, essay with source list) and a table of page elements; the report is now 73 pages. The report build environment lives in `report/.venv-build` (python-docx, defusedxml).
 - Essay changes made on 27 Nov (orchestrator/pipeline/outline): word count is read from the request, more sources per section, near-duplicate sentences removed, no fixed spare sections after a working outline, a topic-relevance check (too strict: it skipped a legitimate "causes of the war" section). Essay score stayed 0 of 5 with the strict key (240 words, 2 sections) in v2 and v3 (v3 averages 185 words and 12 sources); some sections still cite off-topic pages (see essay_v3).
 - Knowledge base: all 248 development entries were marked `ok` on the author's statement (`data/kb_dev.review_note.txt`, backup `data/kb_dev.before_review.jsonl`); the page banner is gone; evaluation numbers predate this change.
+
+## 2026-12-02: repo restructure
+- `Rag_llm/` replaced by `bangla-cl-crag/` (CL-CRAG system); Llama-era notebooks, logs and caches removed; old notebook guide moved to `docs/TRAINING_GUIDE.md`.
+- One-command setup (`setup.sh`, `setup.bat`, `setup.command`) and `run_app.sh` / `run_app.bat`. Large files (data, models, RAG passages and index) live on a public Hugging Face repo; `scripts/hf_assets.py upload` / `download` moves them, and no login is needed to download.
+- Docs refreshed on 2026-12-07: STATUS (this summary), TRAINING_GUIDE, PIPELINE and its diagram, CONTRIBUTIONS, README test count. `docs/rag_system/` is the 2026-11-21 design note and is historical; the current design is in `bangla-cl-crag/docs/ARCHITECTURE.md`.
