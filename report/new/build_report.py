@@ -277,6 +277,9 @@ def add_table(caption_label, caption, headers, rows, widths, size):
         trpr = t.rows[ri]._tr.get_or_add_trPr(); trpr.append(OxmlElement("w:cantSplit"))
         for ci, (v, w) in enumerate(zip(row, widths)):
             set_cell(t.rows[ri].cells[ci], refs(v), w, size=size, align="center" if (len(v) <= 8 and 0 < ci) else "left")
+    for ri in range(len(rows)):                                     # keep every row with the next one, so a table is never broken across pages (all rows but the last)
+        for cell in t.rows[ri].cells:
+            keep_next(cell.paragraphs[0]._p)
     tbl_el = t._tbl
     anchor.addprevious(tbl_el)                                      # python-docx appended it already before sectPr; keep order explicit
     gap = clone("body"); spacing(gap, before=0, after=60); fill(gap, ""); add(gap)
@@ -314,6 +317,7 @@ def numbered_heading(key, num, title, tab_pos):
         else:
             t = OxmlElement("w:t"); t.text = piece; t.set("{http://www.w3.org/XML/1998/namespace}space", "preserve"); r.append(t)
         h.append(r)
+    keep_next(h)                                                # a heading never stays alone at the bottom of a page
     return h
 
 
@@ -452,7 +456,7 @@ for k in kids[146:153]:
         body.remove(k)
 cur = lot_after
 for label, cap in tabs:
-    e = entry(f"{label}  {short(cap)}", page_of(f"t:{label}"), level=1, size=10, before=60); cur.addnext(e); cur = e
+    e = entry(f"{label}  {short(cap)}", page_of(f"t:{label}"), level=1, size=10, before=45); cur.addnext(e); cur = e      # 45 instead of 60 twips: 45 tables must still fit on the one page of the list
 
 doc.core_properties.title = TITLE
 doc.core_properties.author = "Final Year Design Project, Daffodil International University"
