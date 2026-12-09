@@ -134,3 +134,6 @@ Code changes go to GitHub with the usual `git add`, `git commit`, `git push`.
 - `.env` holds API keys and is never committed. `bangla-cl-crag/.env.example` shows the variables.
 - The earlier Llama-3.1 training notebooks were removed from the tree; they remain in the git history (commit `4d7c8a2`). Their recorded results are still under `results/`.
 - Do not claim the model beats larger models. The honest claim is improvement over its own base on the measures in `docs/STATUS.md`.
+
+
+[![Architecture diagram of mahmudscode/fydp](https://gitdiagram.com/mahmudscode/fydp/diagram.png)](https://gitdiagram.com/mahmudscode/fydp?utm_source=readme&utm_medium=picture)
